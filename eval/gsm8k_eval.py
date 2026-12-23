@@ -86,7 +86,7 @@ def load_model(model_name: str):
     tok.padding_side = "left"  # generation continues from the right edge, so pad on the left
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    model = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.float16).to("cuda")
+    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.float16).to("cuda")
     model.eval()
     return model, tok
 
@@ -98,13 +98,19 @@ def generate_all(prompts, model, tok, batch_size: int, max_new_tokens: int):
 
     # We build the generation settings ourselves instead of trusting the model's saved defaults.
     # (Instruct models ship with repetition_penalty=1.05 and sampling settings; we want none of that.)
-    gen_cfg = GenerationConfig(
-        do_sample=False,
-        max_new_tokens=max_new_tokens,
-        repetition_penalty=1.0,
-        pad_token_id=tok.pad_token_id,
-        eos_token_id=tok.eos_token_id,
-    )
+    def make_cfg(with_stop: bool):
+        kw = dict(
+            do_sample=False,
+            max_new_tokens=max_new_tokens,
+            repetition_penalty=1.0,
+            pad_token_id=tok.pad_token_id,
+            eos_token_id=tok.eos_token_id,
+        )
+        if with_stop:
+            kw["stop_strings"] = STOP_STRINGS  # kept INSIDE the config (passing both is deprecated)
+        return GenerationConfig(**kw)
+
+    gen_cfg = make_cfg(True)
     lengths = [len(tok(p).input_ids) for p in prompts]
     order = sorted(range(len(prompts)), key=lambda i: -lengths[i])  # longest first: OOM shows up early
     results = [None] * len(prompts)
@@ -113,17 +119,18 @@ def generate_all(prompts, model, tok, batch_size: int, max_new_tokens: int):
     for b in range(n_batches):
         ids = order[b * batch_size : (b + 1) * batch_size]
         enc = tok([prompts[i] for i in ids], return_tensors="pt", padding=True).to(model.device)
-        kwargs = dict(generation_config=gen_cfg)
-        if use_stop:
-            kwargs.update(stop_strings=STOP_STRINGS, tokenizer=tok)
         with torch.inference_mode():
             try:
-                out = model.generate(**enc, **kwargs)
+                if use_stop:
+                    out = model.generate(**enc, generation_config=gen_cfg, tokenizer=tok)  # tokenizer: needed for stop_strings
+                else:
+                    out = model.generate(**enc, generation_config=gen_cfg)
             except (TypeError, ValueError) as e:
                 if not use_stop:
                     raise
                 print(f"[eval] stop_strings not supported here ({e}); generating to the token limit instead")
                 use_stop = False
+                gen_cfg = make_cfg(False)
                 out = model.generate(**enc, generation_config=gen_cfg)
         gen = out[:, enc.input_ids.shape[1] :]
         for j, i in enumerate(ids):

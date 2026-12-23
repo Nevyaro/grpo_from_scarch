@@ -43,6 +43,13 @@ Qwen2.5-1.5B **base**. Fallback: Qwen2.5-1.5B-Instruct if the base model cannot 
 LoRA rank 32, learning rate 1e-5, 8 answers per question, 4 questions per step, KL weight 0.04, one update per rollout batch.
 **Why:** values inside the ranges in the roadmap; they are starting points, not recommendations proven for this setup.
 
-## Open items before Phase 1 is done
-- [ ] Parser checked by hand on 20 validation samples; every fix noted here.
-- [ ] Real dataset counts confirmed.
+## Phase 1 checks
+- [x] Dataset counts confirmed 2026-12-23: 7,473 train, 1,319 test; 500 of the train questions held out as validation.
+- [x] Parser hand-checked on 20 validation samples (2026-12-23): all 20 matched, no parser change. Cases that shaped the rules:
+  - An answer block holding a whole paragraph (several numbers) scores as no answer under strict (idx 207).
+  - "72 ounces of tea" reads as 72: one number plus words is accepted (idx 38).
+  - Right number inside the tags but the think block closed early: strict is correct, format is False. They are separate flags (idx 240).
+- [x] Smoke run (64 validation questions, zero-shot): strict 40.6, lenient 68.8, format 50%, 1.6% hit the token limit.
+  Too few questions to quote; it only shows that much of the strict/lenient gap is format.
+- Decision kept: no pre-filled `<think>` (format rate 50% is not "very low"), max_new_tokens stays 400 (mean 149 tokens).
+- Baselines to run: validation zero-shot and few-shot (Phase 4 compares against validation), then test zero-shot and few-shot, once each.
