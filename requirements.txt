@@ -1,0 +1,8 @@
+# Kaggle already has torch and transformers; versions used are recorded in every run summary.
+# Pin exact versions when the project ships (Phase 8).
+torch
+transformers
+datasets
+numpy
+pandas
+pytest
