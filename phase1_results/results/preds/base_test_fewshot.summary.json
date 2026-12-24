@@ -1,0 +1,27 @@
+{
+  "n": 1319,
+  "acc_strict": 0.645185746777862,
+  "ci_strict": [
+    0.6194086429112965,
+    0.6702047005307051
+  ],
+  "acc_lenient": 0.6459438968915845,
+  "ci_lenient": [
+    0.620166793025019,
+    0.6709628506444276
+  ],
+  "format_rate": 0.9939347990902199,
+  "token_limit_rate": 0.00530705079605762,
+  "mean_new_tokens": 102.49583017437453,
+  "run_name": "base_test_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "split": "test",
+  "prompt": "fewshot",
+  "max_new_tokens": 400,
+  "batch_size": 32,
+  "seconds": 719.7,
+  "new_tokens_per_second": 187.8,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}
