@@ -6,3 +6,4 @@ datasets
 numpy
 pandas
 pytest
+math-verify[antlr4_13_2]

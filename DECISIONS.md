@@ -53,3 +53,14 @@ LoRA rank 32, learning rate 1e-5, 8 answers per question, 4 questions per step, 
   Too few questions to quote; it only shows that much of the strict/lenient gap is format.
 - Decision kept: no pre-filled `<think>` (format rate 50% is not "very low"), max_new_tokens stays 400 (mean 149 tokens).
 - Baselines to run: validation zero-shot and few-shot (Phase 4 compares against validation), then test zero-shot and few-shot, once each.
+
+## D7. Training prompt: few-shot (decided 2026-12-25)
+Training, validation and final evaluation use the few-shot prompt (`build_fewshot_prompt`). This replaces the zero-shot default in D4.
+**Why:** on validation the three examples alone moved strict accuracy from 42.8 to 75.0 and format to 99.8%. With zero-shot training a gain
+could be mostly format, which a prompt already gives for free. Chosen on validation numbers, not test.
+**Cost:** less headroom, so the measured gain may be small; longer prompts.
+**Baselines to beat:** validation 75.0, test 64.5. Zero-shot rows stay in the log.
+
+## D8. MATH-500 scoring (2026-12-25)
+Same template and few-shot examples as GSM8K, greedy, **1024** new tokens (longer solutions), graded with `math-verify`.
+The examples are GSM8K-style, so this measures transfer. The same settings are used for every model compared.
