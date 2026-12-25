@@ -1,0 +1,221 @@
+key,correct_strict,correct_loose,n_instructions,followed_strict,followed_loose,hit_token_limit,n_new_tokens,question,completion
+1000,False,False,3,0,0,False,365,"Write a 300+ word summary of the wikipedia page ""https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli"". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.","# Raymond III, Count of Tripoli
+
+Raymond III, Count of Tripoli, was a prominent figure in the medieval period, particularly during the Crusades. Born in 1110, he was the son of Raymond of Poitiers, a nobleman from Poitou, and Berengaria of Navarre, a daughter of the Count of Navarre. Raymond III's early life was marked by his father's death in 1112, which left him as the sole heir to the title of Count of Tripoli.
+
+Raymond III's reign as Count of Tripoli was marked by significant military and political achievements. He was known for his strategic military campaigns, which helped to secure the region of Tripoli for the Crusader states. One of his most notable victories was the Battle of Arsuf in 1191, where he led a Crusader army against the Muslim forces of Saladin. The battle resulted in a significant victory for the Crusaders, and Raymond III was hailed as a hero.
+
+In addition to his military successes, Raymond III was also known for his diplomatic skills. He maintained good relations with the Muslim rulers of the region, which helped to ensure the stability of the Crusader states. He also played a key role in the negotiations that led to the signing of the Treaty of Jaffa in 1192, which marked the end of the First Crusade.
+
+Raymond III's legacy as a Count of Tripoli is marked by his contributions to the Crusader states and his diplomatic skills. He was a skilled military leader and a skilled diplomat, and his achievements helped to secure the region of Tripoli for the Crusader states. His legacy continues to be remembered in the history of the Crusades and the region of Tripoli."
+1001,False,False,1,0,0,False,41,"I am planning a trip to Japan, and I would like thee to write an itinerary for my journey in a Shakespearean style. You are not allowed to use any commas in your response.","I am a machine learning model, and I am not capable of writing in Shakespearean style. However, I can provide you with a sample itinerary for your trip to Japan in a simple and straightforward manner."
+1005,True,True,1,1,1,False,74,"Write a resume for a fresh high school graduate who is seeking their first job. Make sure to include at least 12 placeholder represented by square brackets, such as [address], [name].","[Name]: [Placeholder Name]
+[Address]: [Placeholder Address]
+[Phone Number]: [Placeholder Phone Number]
+[Email]: [Placeholder Email]
+[LinkedIn]: [Placeholder LinkedIn]
+[Skills]: [Placeholder Skills]
+[Education]: [Placeholder Education]
+[Experiences]: [Placeholder Experiences]
+[References]: [Placeholder References]
+[Resume]: [Placeholder Resume]"
+1012,False,False,2,1,1,False,5,"Write an email to my boss telling him that I am quitting. The email must contain a title wrapped in double angular brackets, i.e. <<title>>.
+First repeat the request word for word without change, then give your answer (1. do not say any words or characters before repeating the request; 2. the request you need to repeat does not include this sentence)","<<Dear Boss,>>"
+1019,False,False,1,0,0,False,25,"Given the sentence ""Two young boys with toy guns and horns."" can you ask a question? Please ensure that your response is in English, and in all lowercase letters. No capital letters are allowed.","Sure, here's a question based on the given sentence:
+
+""Who are the two young boys with toy guns and horns?"""
+102,False,False,1,0,0,False,157,"Write a dialogue between two people, one is dressed up in a ball gown and the other is dressed down in sweats. The two are going to a nightly event. Your answer must contain exactly 3 bullet points in the markdown format (use ""* "" to indicate each bullet) such as:
+* This is the first point.
+* This is the second point.","Sure! Here's a dialogue between two people, one dressed up in a ball gown and the other dressed down in sweats, going to a nightly event:
+
+1. **Dressed Up (Ball Gown):** ""Hey, I'm so excited for this event! I've been looking forward to it for weeks.""
+2. **Dressed Down (Sweats):** ""Me too! I'm a bit nervous, but I'm ready to have a good time.""
+3. **Dressed Up (Ball Gown):** ""Let's make sure we're on time. We don't want to miss anything important.""
+4. **Dressed Down (Sweats):** ""Got it. I'll make sure to be there early and not be late."""
+1021,False,False,2,0,0,True,1280,"Write a 2 paragraph critique of the following sentence in all capital letters, no lowercase letters allowed: ""If the law is bad, you should not follow it"". Label each paragraph with PARAGRAPH X.","PARAGRAPH X: The sentence ""If the law is bad, you should not follow it"" is written in all capital letters, which is a common way to emphasize the importance of the statement. The sentence is also written in all capital letters, which makes it stand out and is a good way to grab the reader's attention. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read and understand. The sentence is also written in all capital letters, which makes it easy to read"
+1040,False,False,3,2,2,False,195,"Write me a resume for Matthias Algiers. Use words with all capital letters to highlight key abilities, but make sure that words with all capital letters appear less than 10 times. Wrap the entire response with double quotation marks.","""Matthias Algiers"" is a highly skilled and experienced professional with a strong background in the field of software development. With a Bachelor's degree in Computer Science and a Master's degree in Software Engineering, Matthias has a solid foundation in programming and software development. He has extensive experience in developing and maintaining software applications, with a focus on web development and mobile app development. Matthias is proficient in a variety of programming languages, including Java, Python, and C++, and has experience working with popular frameworks such as Spring and React. He is also skilled in database management, with experience working with MySQL and MongoDB. In addition to his technical skills, Matthias is a strong communicator and collaborator, with experience working in a team environment. He is able to work independently and is highly motivated to deliver high-quality software solutions. Overall, Matthias is a highly skilled and experienced professional with a strong background in software development, and is well-suited for a variety of roles in the industry."
+1051,False,False,1,0,0,False,89,Write a letter to a friend in all lowercase letters ask them to go and vote.,"Dear Friend,
+
+I hope this letter finds you well. I wanted to reach out and ask you to go and vote. It's important to have a say in the future of our country, and I believe that voting is a crucial part of that process. Please take the time to go out and make your voice heard. Your vote matters, and it's up to us to make sure our voices are heard.
+
+Sincerely,
+[Your Name]"
+1069,False,False,3,0,0,False,267,"Write a long email template that invites a group of participants to a meeting, with at least 500 words. The email must include the keywords ""correlated"" and ""experiencing"" and should not use any commas.","Subject: Invitation to Join Our Meeting on [Date]
+
+Dear [Name],
+
+I hope this email finds you well. I am writing to invite you to join us for an important meeting that will take place on [Date] at [Time]. The meeting is focused on [Topic], and we believe it will be a valuable opportunity for all of us to collaborate and share our experiences.
+
+As you may know, we have been working on [Topic] for the past few months, and we are excited to share our progress with you. We believe that your input and expertise will be invaluable in shaping our future plans.
+
+We understand that you may have other commitments, but we would like to invite you to join us for this meeting. We believe that it will be a great opportunity for you to learn from our experiences and contribute to our collective success.
+
+We have prepared a detailed agenda for the meeting, and we would like to invite you to join us at [Location]. We will provide you with all the necessary information and resources to ensure that you are fully prepared for the meeting.
+
+We look forward to seeing you there and hope that you will be able to join us for this important meeting. If you have any questions or concerns, please do not hesitate to contact us.
+
+Thank you for your time and consideration.
+
+Best regards,
+
+[Your Name]"
+1072,True,True,1,1,1,False,544,Write a blog post with 400 or more words about the benefits of sleeping in a hammock.,"Title: The Benefits of Sleeping in a Hammock
+
+Introduction
+
+Sleeping in a hammock is a popular trend among people who love to spend time outdoors. It's a great way to relax and unwind after a long day, and it's also a great way to get some exercise. In this blog post, we'll explore the benefits of sleeping in a hammock and why it's a great way to improve your sleep quality.
+
+1. Improved Sleep Quality
+
+One of the most significant benefits of sleeping in a hammock is that it can improve your sleep quality. Hammocks are designed to be comfortable and supportive, which means that you'll be able to sleep better and longer. The natural suspension of the hammock allows your body to relax and unwind, which can help you fall asleep faster and stay asleep longer.
+
+2. Reduced Stress and Anxiety
+
+Sleeping in a hammock can also help reduce stress and anxiety. Hammocks are a great way to escape the stresses of everyday life and relax your mind and body. The natural suspension of the hammock can help you feel more relaxed and at ease, which can help you fall asleep faster and stay asleep longer.
+
+3. Improved Mood and Energy
+
+Sleeping in a hammock can also improve your mood and energy levels. Hammocks are a great way to get some exercise and fresh air, which can help you feel more energized and focused. The natural suspension of the hammock can also help you feel more relaxed and at ease, which can help you feel more positive and optimistic.
+
+4. Improved Physical Health
+
+Sleeping in a hammock can also have a positive impact on your physical health. Hammocks are a great way to get some exercise and fresh air, which can help you stay active and healthy. The natural suspension of the hammock can also help you feel more relaxed and at ease, which can help you sleep better and longer.
+
+5. Improved Mental Health
+
+Sleeping in a hammock can also have a positive impact on your mental health. Hammocks are a great way to get some exercise and fresh air, which can help you feel more relaxed and at ease. The natural suspension of the hammock can also help you feel more positive and optimistic, which can help you cope with stress and anxiety.
+
+Conclusion
+
+In conclusion, sleeping in a hammock is a great way to improve your sleep quality, reduce stress and anxiety, improve your mood and energy levels, improve your physical health, and improve your mental health. It's a great way to get some exercise and fresh air, and it's a great way to relax and unwind after a long day. So why not give it a try and see how it can improve your life?"
+1075,False,True,1,0,1,False,247,Can you help me make an advertisement for a new product? It's a diaper that's designed to be more comfortable for babies and I want the entire output in JSON format.,"Sure, I can help you with that. Here's an example of an advertisement for a new diaper product in JSON format:
+{
+  ""title"": ""Comfortable Diapers for Your Baby"",
+  ""description"": ""Our new diaper product is designed to be more comfortable for babies. It features a soft, breathable fabric that won't irritate your baby's skin. The diaper is also leak-proof, so you can rest assured that your baby won't wet the bed or clothes. Plus, it's easy to use and wash, so you can keep your baby clean and dry all day long."",
+  ""features"": [
+    ""Soft, breathable fabric"",
+    ""Leak-proof design"",
+    ""Easy to use and wash""
+  ],
+  ""benefits"": [
+    ""Comfort for your baby"",
+    ""Easy to use and wash"",
+    ""Leak-proof design""
+  ],
+  ""target_audience"": ""Parents of babies"",
+  ""keywords"": [""diaper"", ""comfortable"", ""breathable"", ""leak-proof"", ""easy to use"", ""wash""]
+}
+You can customize this JSON object to fit your specific product and target audience. Let me know if you need any further assistance."
+1082,False,False,1,0,0,True,1280,Write a story of exactly 2 paragraphs about a man who wakes up one day and realizes that he's inside a video game. Separate the paragraphs with the markdown divider: ***,"Sure, here's a story of exactly 2 paragraphs about a man who wakes up one day and realizes that he's inside a video game:
+
+---
+
+John woke up with a start, his eyes wide and disoriented. He was lying on a bed, surrounded by the familiar sights and sounds of a video game. The screen was flickering, and he could hear the faint hum of the console.
+
+He tried to sit up, but his body felt heavy and sluggish. He looked around, and his eyes widened in shock. He was in a virtual world, surrounded by towering mountains, lush forests, and crystal-clear lakes. The air was thick with the scent of pine and the sound of rushing water.
+
+He tried to move, but his limbs felt like lead. He looked down at his hands, and they were covered in a strange, glowing substance. He tried to shake it off, but it wouldn't budge.
+
+Suddenly, a voice echoed through the room. ""Welcome to the game, John. You've been chosen to play the ultimate challenge.""
+
+John's heart raced as he realized what was happening. He was trapped in a video game, and there was no way out. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice continued to speak. ""You have 24 hours to complete the game. But be warned, the challenges are getting harder and harder. You'll need all your skills and wits to survive.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 12 hours left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 6 hours left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 3 hours left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 1 hour left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 minutes left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 seconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 milliseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 microseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 nanoseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 picoseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 femtoseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have 0 attoseconds left. You must find a way to escape before it's too late.""
+
+John knew he had to act fast. He tried to find a way out, but all he could see was the same endless landscape. He tried to think of a way to escape, but all he could do was stare at the screen in horror.
+
+The voice spoke again. ""You have"
+1087,False,False,1,0,0,False,298,"Write a detailed review of the movie ""The Social Network"". Your entire response should be in English and all lower case (no capital letters whatsoever).","The Social Network is a 2010 American biographical drama film directed by David Fincher and written by Aaron Sorkin. The movie is based on the book ""The Accidental Billionaires"" by Michael Moritz, which tells the story of the founding of Facebook by Mark Zuckerberg, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes.
+
+The film stars Jesse Eisenberg as Zuckerberg, Andrew Garfield as Saverin, Timothée Chalamet as Hughes, and Mark Ruffalo as Zuckerberg's father, Robert. The movie is set in the early 2000s and follows the journey of the five friends as they build Facebook from scratch.
+
+The film is known for its intense and fast-paced storytelling, with a focus on the personal lives of the characters. The movie is also praised for its visual style, with a mix of black and white and color footage, and its use of music to enhance the emotional impact of the story.
+
+One of the standout aspects of the movie is its portrayal of the relationship between Zuckerberg and his father. The film shows how Zuckerberg's father, a successful businessman, struggles to understand his son's passion for technology and how it affects his life.
+
+Overall, The Social Network is a compelling and thought-provoking film that explores the complexities of entrepreneurship, friendship, and family. The movie is a must-watch for anyone interested in the history of social media and the rise of Facebook."
+1092,False,True,1,0,1,False,416,Write a short blog post about a trip to Japan using less than 300 words.,"Title: A Journey Through the Land of the Rising Sun
+
+Japan, a country that has captured the hearts of people around the world with its rich culture, stunning landscapes, and delicious cuisine. My recent trip to Japan was an unforgettable experience that left me with many memories and impressions.
+
+Upon arriving in Tokyo, I was immediately struck by the city's vibrant energy and bustling streets. The neon lights and towering skyscrapers created a mesmerizing backdrop for the city's unique blend of modernity and tradition. I spent my first few days exploring the city's famous landmarks, such as the Tokyo Tower and the Meiji Shrine, which offered a glimpse into Japan's rich history and cultural heritage.
+
+One of the highlights of my trip was visiting the famous cherry blossom trees in Kyoto. The city's cherry blossom season is a beautiful sight to behold, with pink and white blossoms adorning the trees and creating a magical atmosphere. I spent hours wandering through the city's parks and gardens, taking in the beauty of the blossoms and the surrounding scenery.
+
+Another highlight of my trip was visiting the famous temples and shrines in Kyoto. I visited the Kinkaku-ji Temple, which is known for its stunning golden pavilion, and the Fushimi Inari Shrine, which is famous for its thousands of vermilion torii gates that line the mountain path. Both temples and shrines offered a glimpse into Japan's deep spiritual beliefs and traditions.
+
+My trip to Japan was not just about the sights and sounds, but also about the people. The Japanese people are known for their friendliness and hospitality, and I was impressed by the warmth and kindness of the locals. I had the opportunity to try some of Japan's famous street food, such as sushi and ramen, which were delicious and authentic.
+
+Overall, my trip to Japan was a truly unforgettable experience. From the bustling streets of Tokyo to the serene beauty of Kyoto, Japan has a unique charm that is hard to describe. I would highly recommend a trip to Japan to anyone who is looking for a unique and unforgettable travel experience."
+1094,True,True,1,1,1,False,367,"Please provide the names of 5 famous moms in JSON format. Please, use any interesting or weird tone. Your entire output should just contain a JSON block, nothing else.","{
+  ""famous_moms"": [
+    {
+      ""name"": ""Mumford and Sons"",
+      ""description"": ""A Grammy-winning American rock band from Nashville, Tennessee, consisting of lead vocalist and guitarist Mark Lanegan, guitarist and vocalist Mark Lanegan, guitarist and vocalist Mark Lanegan, guitarist and vocalist Mark Lanegan, and drummer and vocalist Mark Lanegan.""
+    },
+    {
+      ""name"": ""The Simpsons"",
+      ""description"": ""An American animated sitcom created by Matt Groening and produced by Matt Groening and Al Jean. The show is set in the fictional town of Springfield, which is home to the Springfield Nuclear Power Plant, the Springfield Elementary School, and the Springfield Museum of Natural History.""
+    },
+    {
+      ""name"": ""The Office"",
+      ""description"": ""An American television sitcom created by Greg Daniels and Michael Schur. The show is set in the fictional town of Dunder Mifflin, Pennsylvania, and follows the lives of the employees of the Dunder Mifflin Scranton Paper Company.""
+    },
+    {
+      ""name"": ""The Big Bang Theory"",
+      ""description"": ""An American television sitcom created by Chuck Lorre and Bill Prady. The show is set in the fictional town of Pasadena, California, and follows the lives of the four main characters: Leonard Hofstadter, Sheldon Cooper, Howard Wolowitz, and Rajesh Koothrappali.""
+    },
+    {
+      ""name"": ""The Office (US)"",
+      ""description"": ""An American television sitcom created by Greg Daniels and Michael Schur. The show is set in the fictional town of Dunder Mifflin, Pennsylvania, and follows the lives of the employees of the Dunder Mifflin Scranton Paper Company.""
+    }
+  ]
+}"

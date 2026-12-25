@@ -1,0 +1,26 @@
+{
+  "n": 541,
+  "acc_strict": 0.26062846580406657,
+  "ci_strict": [
+    0.22365988909426987,
+    0.2975970425138632
+  ],
+  "inst_strict": 0.381294964028777,
+  "acc_loose": 0.2902033271719039,
+  "ci_loose": [
+    0.25318853974121996,
+    0.3290203327171904
+  ],
+  "inst_loose": 0.41606714628297364,
+  "token_limit_rate": 0.15157116451016636,
+  "run_name": "base_ifeval",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "split": "ifeval",
+  "prompt": "wrapper",
+  "max_new_tokens": 1280,
+  "batch_size": 16,
+  "seconds": 2071.3,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

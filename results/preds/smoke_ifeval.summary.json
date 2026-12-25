@@ -1,0 +1,26 @@
+{
+  "n": 16,
+  "acc_strict": 0.1875,
+  "ci_strict": [
+    0.0,
+    0.375
+  ],
+  "inst_strict": 0.25,
+  "acc_loose": 0.3125,
+  "ci_loose": [
+    0.125,
+    0.5625
+  ],
+  "inst_loose": 0.3333333333333333,
+  "token_limit_rate": 0.125,
+  "run_name": "smoke_ifeval",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "split": "ifeval",
+  "prompt": "wrapper",
+  "max_new_tokens": 1280,
+  "batch_size": 16,
+  "seconds": 64.6,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}
