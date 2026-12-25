@@ -1,0 +1,17 @@
+# Results log
+
+One row per run, failed runs included. Every number on the resume must trace back to a row here.
+Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<answer>` tags (the number that counts).
+"lenient" = last number anywhere (diagnostic only). "format" = exactly one think block then one answer block.
+"limit" = share of completions that used all their tokens.
+
+| date | run | model | split | prompt | n | strict acc | lenient acc | format | limit | settings |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | smoke_val_zero | Qwen/Qwen2.5-1.5B | val | zero | 64 | 40.6 [28.1, 53.1] | 68.8 [57.8, 79.7] | 50.0 | 1.6 | greedy, max_new_tokens=400, fp16, batch 32; SMOKE RUN (first 64 val questions), not for resume |
+| 2026-12-24 | base_val_zero | Qwen/Qwen2.5-1.5B | val | zero | 500 | 42.8 [38.4, 47.0] | 69.6 [65.6, 73.6] | 45.4 | 1.0 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-24 | base_val_fewshot | Qwen/Qwen2.5-1.5B | val | fewshot | 500 | 75.0 [71.2, 78.8] | 75.0 [71.2, 78.8] | 99.8 | 0.2 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-24 | base_test_zero | Qwen/Qwen2.5-1.5B | test | zero | 1319 | 32.4 [29.9, 35.0] | 57.6 [55.0, 60.3] | 41.0 | 1.9 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-24 | base_test_fewshot | Qwen/Qwen2.5-1.5B | test | fewshot | 1319 | 64.5 [61.9, 67.0] | 64.6 [62.0, 67.1] | 99.4 | 0.5 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-25 | base_math500_fewshot | Qwen/Qwen2.5-1.5B | math500 | fewshot | 500 | 34.4 [30.4, 38.6] | 34.8 [30.8, 39.0] | 92.0 | 6.6 | greedy, max_new_tokens=1024, fp16, batch 16, math-verify |
+| 2026-12-25 | base_ifeval | Qwen/Qwen2.5-1.5B | ifeval | wrapper | 541 | 26.1 [22.4, 29.8] | 29.0 [25.3, 32.9] | - | 15.2 | greedy, max_new_tokens=1280, fp16, batch 16, inst-level 38.1/41.6 |
+| 2026-12-25 | crosscheck_lm_eval | Qwen/Qwen2.5-1.5B | test (first 400) | lm_eval gsm8k default | 400 | 60.8 (SE 2.4) | 60.8 (SE 2.4) | - | - | lm_eval 0.4.13, max_gen_toks=400, fp16, batch 16; cross-check only, not for resume |

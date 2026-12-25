@@ -1,0 +1,27 @@
+{
+  "n": 500,
+  "acc_strict": 0.75,
+  "ci_strict": [
+    0.712,
+    0.788
+  ],
+  "acc_lenient": 0.75,
+  "ci_lenient": [
+    0.712,
+    0.788
+  ],
+  "format_rate": 0.998,
+  "token_limit_rate": 0.002,
+  "mean_new_tokens": 99.26,
+  "run_name": "base_val_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "split": "val",
+  "prompt": "fewshot",
+  "max_new_tokens": 400,
+  "batch_size": 32,
+  "seconds": 239.6,
+  "new_tokens_per_second": 207.2,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

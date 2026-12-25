@@ -75,3 +75,9 @@ These numbers are only comparable with our own runs, not with published instruct
 **Action:** drop the 11 affected training questions (`train_idx_to_drop` in `results/contamination.json`) in the training loop.
 Test sets and `data/splits.json` are unchanged, so the baselines stay valid.
 **Limits:** near-duplicates with fewer than 13 identical words in a row are not caught; Qwen's pretraining data cannot be checked.
+
+## D11. Cross-check with lm-evaluation-harness (2026-12-25)
+First 400 GSM8K test questions, base model: lm_eval (its own prompt) 60.8, our evaluator (few-shot) 67.5 on the same questions.
+**Reading:** same general range; the prompts and answer extraction differ, but how much of the 6.7-point gap each explains was not tested.
+**Note:** Qwen's generation_config sets max_new_tokens=2048, which silently overrides lm_eval's `max_gen_toks`. Clear it before running.
+Our own evaluator sets its generation settings explicitly.
