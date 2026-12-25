@@ -12,3 +12,4 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | 2026-12-24 | base_val_fewshot | Qwen/Qwen2.5-1.5B | val | fewshot | 500 | 75.0 [71.2, 78.8] | 75.0 [71.2, 78.8] | 99.8 | 0.2 | greedy, max_new_tokens=400, fp16, batch 32 |
 | 2026-12-24 | base_test_zero | Qwen/Qwen2.5-1.5B | test | zero | 1319 | 32.4 [29.9, 35.0] | 57.6 [55.0, 60.3] | 41.0 | 1.9 | greedy, max_new_tokens=400, fp16, batch 32 |
 | 2026-12-24 | base_test_fewshot | Qwen/Qwen2.5-1.5B | test | fewshot | 1319 | 64.5 [61.9, 67.0] | 64.6 [62.0, 67.1] | 99.4 | 0.5 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-25 | base_math500_fewshot | Qwen/Qwen2.5-1.5B | math500 | fewshot | 500 | 34.4 [30.4, 38.6] | 34.8 [30.8, 39.0] | 92.0 | 6.6 | greedy, max_new_tokens=1024, fp16, batch 16, math-verify |
