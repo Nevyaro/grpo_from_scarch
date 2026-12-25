@@ -81,3 +81,9 @@ First 400 GSM8K test questions, base model: lm_eval (its own prompt) 60.8, our e
 **Reading:** same general range; the prompts and answer extraction differ, but how much of the 6.7-point gap each explains was not tested.
 **Note:** Qwen's generation_config sets max_new_tokens=2048, which silently overrides lm_eval's `max_gen_toks`. Clear it before running.
 Our own evaluator sets its generation settings explicitly.
+
+## D12. Reward (2026-12-25)
+1.0 for a correct number inside `<answer>`, plus 0.1 for exact format. Truncated without `</answer>` gets 0. No length penalty at first.
+Only the first `<answer>` block counts, the same as the evaluator.
+**Watch:** GRPO divides by the group's spread, so in a group where every answer is wrong, the 0.1 format difference alone produces
+full-size advantages. Log how often this happens; compare with removing the division (Dr. GRPO) in Phase 7.
