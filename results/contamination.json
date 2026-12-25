@@ -1,0 +1,140 @@
+{
+ "n_words": 13,
+ "n_train": 6973,
+ "train_idx_to_drop": [
+  20,
+  295,
+  406,
+  1067,
+  1314,
+  1461,
+  2228,
+  2527,
+  4051,
+  5162,
+  5681
+ ],
+ "sets": {
+  "gsm8k_val": {
+   "n_test": 500,
+   "n_overlapping": 7,
+   "n_shorter_than_13_words": 0,
+   "hits": [
+    {
+     "test_i": 2,
+     "train_idx": [
+      4051
+     ],
+     "test_question": "Five friends eat at a fast-food chain and order the following: 5 pieces of hamburger that cost $3 each; 4 sets of French fries that cost $1.20; 5 cups of soda that cost $0.5 each; and 1 platter of spaghetti that cost $2.7. How much will each of them pay if they will split the bill equally?"
+    },
+    {
+     "test_i": 14,
+     "train_idx": [
+      5681
+     ],
+     "test_question": "Kate bought 7 packs of red bouncy balls and 6 packs of yellow bouncy balls. Each pack contained 18 bouncy balls. How many more red bouncy balls than yellow bouncy balls did Kate buy?"
+    },
+    {
+     "test_i": 52,
+     "train_idx": [
+      295
+     ],
+     "test_question": "Pam has 10 bags of apples. Each of her bags has as many apples as 3 of Gerald's bags. If Gerald's bags have 40 apples each, how many apples does Pam have?"
+    },
+    {
+     "test_i": 99,
+     "train_idx": [
+      1461
+     ],
+     "test_question": "You draw a rectangle that is 7 inches wide. It is 4 times as long as it is wide. What is the area of the rectangle?"
+    },
+    {
+     "test_i": 236,
+     "train_idx": [
+      2527
+     ],
+     "test_question": "The bakery has 8 indoor tables and 12 outdoor tables. Each indoor table has 3 chairs and each outdoor table has 3 chairs. How many chairs are there in total?"
+    },
+    {
+     "test_i": 332,
+     "train_idx": [
+      1067
+     ],
+     "test_question": "There are 42 apples in a crate. 12 crates of apples were delivered to a factory. 4 apples were rotten and had to be thrown away. The remaining apples were packed into boxes that could fit 10 apples each. How many boxes of apples were there?"
+    },
+    {
+     "test_i": 397,
+     "train_idx": [
+      2228
+     ],
+     "test_question": "Peter has four horses. Each one eats 4 pounds of oats, twice a day, and 3 pounds of grain once a day. How many pounds of food does he need to feed his horses for 3 days?"
+    }
+   ]
+  },
+  "gsm8k_test": {
+   "n_test": 1319,
+   "n_overlapping": 3,
+   "n_shorter_than_13_words": 0,
+   "hits": [
+    {
+     "test_i": 581,
+     "train_idx": [
+      406
+     ],
+     "test_question": "Max plans to watch two movies this weekend. The first movie is 1 hour and 30 minutes long while the second movie is 2 hours and 5 minutes long. How many minutes will it take Max to watch the two movies?"
+    },
+    {
+     "test_i": 602,
+     "train_idx": [
+      1314,
+      5162
+     ],
+     "test_question": "A plane travels 1200 miles in 3 hours. At the same rate, how many additional hours would it take to travel an additional 2000 miles?"
+    },
+    {
+     "test_i": 632,
+     "train_idx": [
+      20
+     ],
+     "test_question": "Max bought stamps at the post office. Some of the stamps had a snowflake design, some had a truck design, and some had a rose design. Max bought 16 snowflake stamps. He bought 3 more truck stamps than snowflake stamps, and 9 fewer rose stamps than truck stamps. How many stamps did Max buy in all?"
+    }
+   ]
+  },
+  "math500": {
+   "n_test": 500,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 51,
+   "hits": []
+  },
+  "ifeval": {
+   "n_test": 541,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 2,
+   "hits": []
+  },
+  "fewshot_examples": {
+   "n_test": 3,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 0,
+   "hits": []
+  },
+  "fewshot_vs_gsm8k_test": {
+   "n_test": 1319,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 0,
+   "hits": []
+  },
+  "fewshot_vs_math500": {
+   "n_test": 500,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 51,
+   "hits": []
+  },
+  "fewshot_vs_ifeval": {
+   "n_test": 541,
+   "n_overlapping": 0,
+   "n_shorter_than_13_words": 2,
+   "hits": []
+  }
+ }
+}

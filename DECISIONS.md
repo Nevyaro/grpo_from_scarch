@@ -64,3 +64,14 @@ could be mostly format, which a prompt already gives for free. Chosen on validat
 ## D8. MATH-500 scoring (2026-12-25)
 Same template and few-shot examples as GSM8K, greedy, **1024** new tokens (longer solutions), graded with `math-verify`.
 The examples are GSM8K-style, so this measures transfer. The same settings are used for every model compared.
+
+## D9. IFEval scoring (2026-12-25)
+Instruction wrapped as `User: ... / Assistant:` with no maths system text or examples (they would distort an instruction test).
+Greedy, 1280 new tokens (the lm_eval default for this task), official IFEval checkers from `lm_eval`. Same settings for every model compared.
+These numbers are only comparable with our own runs, not with published instruct-model scores.
+
+## D10. Train/test overlap (measured 2026-12-25 on Kaggle)
+13-word sequence check: GSM8K validation 7/500, GSM8K test 3/1319, MATH-500 0/500, IFEval 0/541 overlap with the training split.
+**Action:** drop the 11 affected training questions (`train_idx_to_drop` in `results/contamination.json`) in the training loop.
+Test sets and `data/splits.json` are unchanged, so the baselines stay valid.
+**Limits:** near-duplicates with fewer than 13 identical words in a row are not caught; Qwen's pretraining data cannot be checked.
