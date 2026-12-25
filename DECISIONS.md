@@ -87,3 +87,9 @@ Our own evaluator sets its generation settings explicitly.
 Only the first `<answer>` block counts, the same as the evaluator.
 **Watch:** GRPO divides by the group's spread, so in a group where every answer is wrong, the 0.1 format difference alone produces
 full-size advantages. Log how often this happens; compare with removing the division (Dr. GRPO) in Phase 7.
+
+## D13. Training loop (2026-12-25)
+LoRA rank 32 on attention and MLP projections; base in float16, adapter in float32; reference model = same model with the adapter off.
+Old log-probs are recomputed with a forward pass before the first update (not taken from `generate`), so the first ratio is 1.
+KL estimate per token: exp(d) - d - 1. Clip 0.2. Padding token `<|im_start|>`, kept distinct from end-of-answer.
+Overfit test: 16 questions the base model gets right 1 to 7 times out of 8, 50 steps, learning rate 5e-5 (higher than the main run on purpose).
