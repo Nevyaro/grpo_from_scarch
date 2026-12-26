@@ -21,4 +21,30 @@ block, a missing gold number or a wrong equation.
 (they skip equations with units or letters) and the sample is small.
 
 ## 2. Deliberately weak reward (demo)
-Not run yet.
+**This reward is flawed on purpose.** It pays 1.0 if the gold number appears anywhere. KL 0, lr 5e-5, 100 steps, seed 0.
+Run: `results/runs/weak_reward`. 500 validation questions, greedy.
+
+| step | strict accuracy | lenient (last number) | format | answers with no `</answer>` | paid by weak reward but not strictly correct |
+|---|---|---|---|---|---|
+| 0 | 75.0 | 75.0 | 99.8 | 1 | 16 |
+| 50 | 86.0 | 86.4 | 99.0 | 2 | 15 |
+| 100 | 52.0 | 84.0 | 56.0 | 219 | 192 |
+
+**Observed exploit 1: dropping the answer format.** By step 100 many answers are long LaTeX or code-style text ending in
+`\boxed{...}` with no `<answer>` tags, sometimes followed by unrelated chat text. The weak reward still pays. 160 of the 192
+have the right last number, so most of the strict accuracy drop is lost format, not lost maths.
+
+**Observed exploit 2: paid with a wrong final number.** 32 of the 192 (base: 16) end on a number other than the gold one, yet are
+paid because the gold number appears somewhere. "Last number" is a rough proxy: a few of these state the right answer and then keep talking.
+
+**Read by Claude:** start and end excerpts of 30 random paid-but-not-strict completions, and the endings of all 32 in exploit 2.
+
+**Patch: the strict reward.** Same step-100 completions, scored both ways (re-scoring, not a retrain):
+
+| out of 500 | weak reward (before) | strict reward (after) |
+|---|---|---|
+| paid for correctness | 452 | 260 |
+| paid with no answer block | 187 | 0 |
+| paid with a wrong final number | 32 | 0 |
+
+**Limits:** one seed. KL and learning rate also differ from the main run, so the drift cannot be put down to the reward alone.

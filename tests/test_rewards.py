@@ -69,3 +69,10 @@ def test_weak_reward_can_be_earned_without_answering():
 def test_strict_reward_ignores_numbers_outside_the_answer():
     assert score("the answer is 5", 5.0)["reward"] == 0.0
     assert score("<think> 5 </think> <answer> 4 or 5 </answer>", 5.0)["correct"] is False
+
+
+def test_boxed_answer_without_tags_is_paid_only_by_the_weak_reward():
+    """Seen in the weak-reward run at step 100: the answer format is dropped."""
+    text = "<think> 2 + 3 = 5. The final answer is \\boxed{5}."
+    assert weak_score(text, 5.0)["reward"] == 1.0
+    assert score(text, 5.0)["reward"] == 0.0
