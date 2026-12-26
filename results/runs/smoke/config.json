@@ -1,0 +1,17 @@
+{
+  "run_name": "smoke",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "steps": 3,
+  "overfit": 4,
+  "questions": 4,
+  "group_size": 8,
+  "micro_batch": 8,
+  "max_new_tokens": 400,
+  "lr": 1e-05,
+  "lora_rank": 32,
+  "kl_weight": 0.04,
+  "updates": 1,
+  "save_every": 25,
+  "resume": false,
+  "seed": 0
+}

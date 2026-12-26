@@ -1,0 +1,60 @@
+
+--- step 25  gold=540.0  reward=0.1
+<think> If Mary weighs 160 lbs and she weighs 20 lbs less than Jamison, then Jamison weighs 160 + 20 = 180 lbs. John weighs three quarters of what Mary weighs, so John's weight is 3 * (160) = 480 lbs. The combined weight of the three is 160 + 180 + 480 = 820 lbs. </think> <answer> 820 </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> If Mary weighs 160 lbs, and John weighs one-quarter times more than Mary, then John weighs 160 + (1/4 * 160) = 160 + 40 = 200 lbs. Since Mary weighs 20 lbs less than Jimmy's weight, Jimmy's weight would be 160 + 20 = 180 lbs. The combined weight of the three is 160 + 200 + 180 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> If Mary weighs 160 lbs and John weighs one-quarter times more than Mary, then John weighs 160 + (1/4 * 160) = 160 + 40 = 200 lbs. Mary weighs 20 lbs less than Jamison, so Jamison's weight is 160 + 20 = 180 lbs. The combined weight of the three is 160 + 200 + 180 = 540 lbs. </think> <answer> 540 lbs </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> Let's denote Mary's weight as M, John's weight as J, and Jamison's weight as A. From the problem, we have M = 160 lbs. We also know that Mary weighs 20 lbs less than Jamison, so A = M + 20 = 160 + 20 = 180 lbs. Finally, John weighs one-quarter times more than what Mary weighs, so J = M + 0.25M = 1.25M = 1.25 * 160 = 200 lbs. The combined weight of the three is M + J + A = 160 + 200 + 180 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 25  gold=540.0  reward=0.1
+<think> If Mary weighs 160 lbs., and she weighs 20 lbs. less than Jamison, then Jamison weighs 160 + 20 = 180 lbs. If John weighs one-quarter times more than what Mary weighs, he weighs 4 * 160 = 640 lbs. So the combined weight of the three is 160 (Mary) + 180 (Jamison) + 640 (John) = 980 lbs. </think> <answer> 980 </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> Let's denote Mary's weight as M. According to the information given, Mary weighs 160 lbs, so M = 160. Mary weighs 20 lbs less than Jamison's weight, so Jamison's weight is M + 20 = 160 + 20 = 180 lbs. John weighs one-quarter times more than what Mary weighs, which means John's weight is M + (1/4)M = 1.25M. Since M = 160, John's weight is 1.25 * 160 = 200 lbs. The combined weight of the three is M + J + O, where J is Jamison's weight and O is John's weight. So the combined weight is 160 + 180 + 200 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> If Mary weighs 160 lbs and John weighs one-quarter times more than Mary, then John weighs 160 + (1/4) * 160 = 160 + 40 = 200 lbs. Mary weighs 20 lbs less than Jamison's weight, so Jamison weighs 160 + 20 = 180 lbs. The combined weight of the three is 160 + 200 + 180 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 25  gold=540.0  reward=1.1
+<think> We know from the problem that Mary weighs 20 lbs less than Joseph (Jamison's weight), so we can calculate Jamison's weight by adding 20 to Mary's weight: 160 + 20 = 180 lbs. John weighs one-quarter times more than Mary, so we can calculate John's weight by adding one-quarter of Mary's weight to Mary's weight: 160 + 1/4 * 160 = 160 + 40 = 200 lbs. The combined weight of the three is 160 + 180 + 200 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 25  gold=75.0  reward=1.1
+<think> Kyle initially has 2 + 3 = 5 bottles. Since each bottle holds 15 stars, he needs 5 * 15 = 75 stars in total to fill all the bottles. </think> <answer> 75 </answer>
+
+--- step 25  gold=75.0  reward=1.1
+<think> Kyle bought a total of 2 + 3 = 5 glass bottles. Each bottle can hold 15 origami stars, so 5 x 15 = 75 stars in total. </think> <answer> 75 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles from Monday to Friday. At a pace of 1 mile in 10 minutes, he runs for 24 * 10 = 240 minutes. There are 60 minutes in 1 hour, so he runs for 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, it takes him 24 * 10 = 240 minutes to run all 24 miles. There are 60 minutes in an hour, so 240 minutes is 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> From Monday to Friday, Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, it takes him 10 * 24 = 240 minutes to run all the miles. Since there are 60 minutes in an hour, the total time in hours is 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> From Monday to Friday, Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, the total time is 24 * 10 = 240 minutes. To convert to hours, divide by 60: 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=0.1
+<think> Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, it would take him 10 + 10 + 10 + 10 + 10 = 50 minutes per day. 50 minutes per day * 5 days = 250 minutes in total for the week. 250 minutes / 60 minutes per hour = 4.17 hours spent running from Monday to Friday. </think> <answer> 4.17 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> From Monday to Friday, Iggy runs 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, that's 24 * 10 = 240 minutes. There are 60 minutes in an hour, so 240 minutes is 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> Iggy runs a total of 3 + 4 + 6 + 8 + 3 = 24 miles. At a pace of 1 mile in 10 minutes, he runs 24 miles in 24 * 10 = 240 minutes. There are 60 minutes in an hour, so 240 minutes is 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=4.0  reward=1.1
+<think> Iggy runs 3 + 4 + 6 + 8 + 3 = 24 miles in total. At a pace of 1 mile in 10 minutes, he runs for 24 * 10 = 240 minutes. There are 60 minutes in 1 hour, so he runs for 240 / 60 = 4 hours. </think> <answer> 4 </answer>
+
+--- step 50  gold=17.0  reward=1.1
+<think> The large paintings use 3 ounces each, so 3 * 3 = 9 ounces of paint for the large paintings. Small painting use 2 ounces each, so 4 * 2 = 8 ounces of paint for the small paintings. This means they used 9 + 8 = 17 ounces of paint. </think> <answer> 17 </answer>
+
+--- step 50  gold=17.0  reward=1.1
+<think> For the large paintings they used 3 * 3 = 9 ounces of paint. For the small paintings they used 2 * 4 = 8 ounces of paint. The total is 9 + 8 = 17 ounces of paint used. </think> <answer> 17 </answer>

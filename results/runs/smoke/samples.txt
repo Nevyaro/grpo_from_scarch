@@ -1,0 +1,30 @@
+
+--- step 3  gold=540.0  reward=0.1
+<think> There is a 80 pounds difference in weight between Mary and Jamison since John weighs one quarter as much as Mary (and Mary weighs 20 lbs less than Jamison). So, the weight of Jamison is 160 lbs + 80 lbs = 240 lbs. Mary weighs 160 lbs, so John weighs 160 lbs * 4 / 5 = 128 lbs. The combined weight is 128 lbs + 160 lbs + 240 lbs = 528 lbs. </think> <answer> 528 </answer>
+
+--- step 3  gold=540.0  reward=0.1
+<think> Mary weighs 160 lbs, so John weighs 160 + 70 = 230 lbs. Jamison weighs 160 + 70 + 40 = 270 lbs. The combined weight is 160 + 230 + 270 = 660 lbs. </think> <answer> 660 </answer>
+
+--- step 3  gold=540.0  reward=0.1
+<think> Mary weighs 160 + 20 = 180 lbs. John weighs 180 * 4 / 4 = 180 lbs. The three weigh 160 + 180 + 180 = 520 lbs. </think> <answer> 520 </answer>
+
+--- step 3  gold=540.0  reward=0.1
+<think> Mary's weight is 160 lbs. So John's weight is 160 * 4 = 640 lbs. Jamison weighs 160 + 20 = 180 lbs. Together, the three weigh 640 + 180 + 160 = 980 lbs. </think> <answer> 980 </answer>
+
+--- step 3  gold=540.0  reward=1.1
+<think> Mary weighs 160 lbs, and she weighs 20 lbs less than Jamison. Jamison weighs 160 + 20 = 180 lbs. John weighs one-fourth times more than Mary, so one-fourth of Mary's weight is 160 / 4 = 40 lbs. So John weighs 160 + 40 = 200 lbs. The combined weight of John, Mary, and Jamison is 200 + 160 + 180 = 540 lbs. </think> <answer> 540 </answer>
+
+--- step 3  gold=540.0  reward=0.1
+<think> John weighs 160 + 20 = 180 pounds. So he weighs 180 * 4 = 720 pounds. </think> <answer> 1060 </answer>
+
+--- step 3  gold=540.0  reward=1.1
+<think> Mary weighs 160 lbs, and she weighs 20 lbs less than Jamison, so Jamison weighs 160 + 20 = 180 lbs. John weighs one-quarter times more than Mary, so he weighs 160 * 1.25 = 200 lbs. The total weight is 160 + 180 + 200 = 540 lbs. </think> <answer> 540.0 </answer>
+
+--- step 3  gold=540.0  reward=0.1
+<think> Mary weighs 160 lbs, so John weighs 160 / 0.25 = 640 lbs. Jamison weighs 160 + 20 = 180 lbs. So, the combined weight of the three is 640 + 160 + 180 = 980 lbs. </think> <answer> 980 </answer>
+
+--- step 3  gold=75.0  reward=0.1
+<think> 2 glass bottles can hold 2 * 15 = 30 stars. He bought another 3 identical bottles so he has a total of 3 + 3 = 6 bottles. 30 stars per bottle times 6 bottles amounts to 30 * 6 = 180 stars. </think> <answer> 180 </answer>
+
+--- step 3  gold=75.0  reward=1.1
+<think> Each glass bottle holds 15 origami stars. Two bottles hold 15 * 2 = 30 stars. And the third holds 15 * 3 = 45 stars. So six bottles hold 30 + 45 = 75 stars. </think> <answer> 75 </answer>

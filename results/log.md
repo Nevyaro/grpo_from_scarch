@@ -15,3 +15,4 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | 2026-12-25 | base_math500_fewshot | Qwen/Qwen2.5-1.5B | math500 | fewshot | 500 | 34.4 [30.4, 38.6] | 34.8 [30.8, 39.0] | 92.0 | 6.6 | greedy, max_new_tokens=1024, fp16, batch 16, math-verify |
 | 2026-12-25 | base_ifeval | Qwen/Qwen2.5-1.5B | ifeval | wrapper | 541 | 26.1 [22.4, 29.8] | 29.0 [25.3, 32.9] | - | 15.2 | greedy, max_new_tokens=1280, fp16, batch 16, inst-level 38.1/41.6 |
 | 2026-12-25 | crosscheck_lm_eval | Qwen/Qwen2.5-1.5B | test (first 400) | lm_eval gsm8k default | 400 | 60.8 (SE 2.4) | 60.8 (SE 2.4) | - | - | lm_eval 0.4.13, max_gen_toks=400, fp16, batch 16; cross-check only, not for resume |
+| 2026-12-25 | overfit16 | Qwen/Qwen2.5-1.5B | 16 train questions | fewshot | 16 | first 10 steps 71.3 | last 10 steps 83.8 | - | - | GRPO 50 steps, lr 5e-5, group 8; loop test only, not for resume |
