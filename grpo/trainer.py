@@ -9,13 +9,14 @@ from grpo.rewards import score
 
 def train_step(model, tok, optimizer, scaler, prompts, golds, *, group_size=8, micro_batch=8,
                max_new_tokens=400, clip=0.2, kl_weight=0.04, updates=1, average="per_answer",
-               divide_by_std=True, temperature=1.0):
+               divide_by_std=True, temperature=1.0, scorer=None):
     device = next(model.parameters()).device
     amp = lambda: torch.autocast(device.type, dtype=torch.float16, enabled=scaler.is_enabled())
 
     ro = rollout(model, tok, prompts, group_size, max_new_tokens, temperature)
     golds_per_answer = [g for g in golds for _ in range(group_size)]
-    scored = [score(t, g, bool(h)) for t, g, h in zip(ro["texts"], golds_per_answer, ro["hit_limit"])]
+    scorer = scorer or score
+    scored = [scorer(t, g, bool(h)) for t, g, h in zip(ro["texts"], golds_per_answer, ro["hit_limit"])]
     adv, zero_spread = group_advantages([s["reward"] for s in scored], group_size, divide_by_std=divide_by_std)
     adv = adv.to(device)
 

@@ -1,6 +1,6 @@
 import pytest
 
-from grpo.rewards import reward
+from grpo.rewards import reward, score, weak_score
 
 
 def a(x, think="work"):
@@ -55,3 +55,17 @@ def test_truncated_without_answer_gets_zero():
 
 def test_token_limit_after_a_closed_answer_still_counts():
     assert reward(a("22"), 22, hit_token_limit=True) == pytest.approx(1.1)
+
+
+def test_weak_reward_can_be_earned_without_answering():
+    """The exploit the Phase 5 demo is built around: list many numbers, include the gold one."""
+    spam = "<think> maybe 1, 2, 3, 4, 5, 6 </think> <answer> 99 </answer>"
+    weak, strict = weak_score(spam, 5.0), score(spam, 5.0)
+    assert weak["reward"] == 1.0
+    assert weak["correct"] is False
+    assert strict["correct"] is False and strict["reward"] < 1.0
+
+
+def test_strict_reward_ignores_numbers_outside_the_answer():
+    assert score("the answer is 5", 5.0)["reward"] == 0.0
+    assert score("<think> 5 </think> <answer> 4 or 5 </answer>", 5.0)["correct"] is False

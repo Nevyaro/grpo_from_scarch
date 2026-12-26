@@ -15,7 +15,7 @@ import torch
 from grpo.data import REPO, load_gsm8k
 from grpo.policy import load_policy, rollout
 from grpo.prompt import build_fewshot_prompt
-from grpo.rewards import score
+from grpo.rewards import SCORERS, score
 from grpo.trainer import train_step
 from grpo.validate import validate
 
@@ -53,6 +53,8 @@ def main():
     ap.add_argument("--max-new-tokens", type=int, default=400)
     ap.add_argument("--lr", type=float, default=1e-5)
     ap.add_argument("--lora-rank", type=int, default=32)
+    ap.add_argument("--reward", choices=sorted(SCORERS), default="strict",
+                    help="gold_anywhere is deliberately weak (Phase 5 demo only)")
     ap.add_argument("--kl-weight", type=float, default=0.04)
     ap.add_argument("--updates", type=int, default=1)
     ap.add_argument("--save-every", type=int, default=25)
@@ -116,7 +118,8 @@ def main():
         stats, samples = train_step(
             model, tok, optimizer, scaler, [build_fewshot_prompt(r["question"]) for r in batch],
             [r["gold"] for r in batch], group_size=args.group_size, micro_batch=args.micro_batch,
-            max_new_tokens=args.max_new_tokens, kl_weight=args.kl_weight, updates=args.updates)
+            max_new_tokens=args.max_new_tokens, kl_weight=args.kl_weight, updates=args.updates,
+            scorer=SCORERS[args.reward])
         stats.update(step=step + 1, seconds=round(time.time() - t0, 1),
                      peak_gb=round(torch.cuda.max_memory_allocated() / 1e9, 2))
         with open(run / "log.jsonl", "a") as f:

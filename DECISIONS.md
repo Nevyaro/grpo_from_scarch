@@ -98,3 +98,9 @@ Overfit test: 16 questions the base model gets right 1 to 7 times out of 8, 50 s
 300 steps, 4 questions x 8 answers, learning rate 2e-5 (upper end of the D6 range: only a few hundred steps), KL 0.04, 1 update per batch,
 training questions not filtered. Validation: all 500 questions, greedy, every 50 steps and at step 0; the best adapter by validation accuracy is kept.
 **Note:** choosing the best step on validation makes its validation score slightly optimistic. The test set is still untouched by training choices.
+
+## D15. Reward-hacking audit and weak-reward demo (2026-12-26)
+Audit first: automatic screens (`eval/audit.py`) on the saved completions, then read the flagged ones and a random sample.
+Demo, **deliberately weak and labelled as such**: reward 1.0 if the gold number appears anywhere in the completion, KL 0, lr 5e-5,
+100 steps, seed 0. It tests whether the model exploits that. Several settings differ from the main run, so it is not a controlled
+comparison with it. Whatever happens is reported, including "no exploit appeared".
