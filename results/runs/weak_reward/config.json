@@ -1,0 +1,21 @@
+{
+  "run_name": "weak_reward",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "steps": 100,
+  "overfit": 0,
+  "questions": 4,
+  "group_size": 8,
+  "micro_batch": 8,
+  "max_new_tokens": 400,
+  "lr": 5e-05,
+  "lora_rank": 32,
+  "reward": "gold_anywhere",
+  "kl_weight": 0.0,
+  "updates": 1,
+  "save_every": 25,
+  "resume": false,
+  "val_every": 50,
+  "val_size": 500,
+  "max_hours": 11.0,
+  "seed": 0
+}
