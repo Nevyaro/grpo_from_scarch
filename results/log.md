@@ -16,3 +16,4 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | 2026-12-25 | base_ifeval | Qwen/Qwen2.5-1.5B | ifeval | wrapper | 541 | 26.1 [22.4, 29.8] | 29.0 [25.3, 32.9] | - | 15.2 | greedy, max_new_tokens=1280, fp16, batch 16, inst-level 38.1/41.6 |
 | 2026-12-25 | crosscheck_lm_eval | Qwen/Qwen2.5-1.5B | test (first 400) | lm_eval gsm8k default | 400 | 60.8 (SE 2.4) | 60.8 (SE 2.4) | - | - | lm_eval 0.4.13, max_gen_toks=400, fp16, batch 16; cross-check only, not for resume |
 | 2026-12-25 | overfit16 | Qwen/Qwen2.5-1.5B | 16 train questions | fewshot | 16 | first 10 steps 71.3 | last 10 steps 83.8 | - | - | GRPO 50 steps, lr 5e-5, group 8; loop test only, not for resume |
+| 2026-12-26 | grpo_main_step200 | Qwen2.5-1.5B + GRPO LoRA | val | fewshot | 500 | 83.8 [80.4, 87.0] | 83.8 [80.4, 87.0] | 99.4 | 0.6 | GRPO 300 steps, 4x8, lr 2e-5, KL 0.04, seed 0; best of 6 checkpoints picked on val (optimistic); not for resume |
