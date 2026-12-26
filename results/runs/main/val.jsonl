@@ -1,0 +1,7 @@
+{"n": 500, "acc": 0.75, "format": 0.998, "base_acc": 0.75, "diff": 0.0, "diff_lo": 0.0, "diff_hi": 0.0, "step": 0}
+{"n": 500, "acc": 0.79, "format": 0.998, "base_acc": 0.75, "diff": 0.04, "diff_lo": 0.01, "diff_hi": 0.07, "step": 50}
+{"n": 500, "acc": 0.806, "format": 0.998, "base_acc": 0.75, "diff": 0.056, "diff_lo": 0.024, "diff_hi": 0.08604999999999927, "step": 100}
+{"n": 500, "acc": 0.81, "format": 0.998, "base_acc": 0.75, "diff": 0.06, "diff_lo": 0.03195000000000005, "diff_hi": 0.09, "step": 150}
+{"n": 500, "acc": 0.838, "format": 0.994, "base_acc": 0.75, "diff": 0.088, "diff_lo": 0.056, "diff_hi": 0.12, "step": 200}
+{"n": 500, "acc": 0.828, "format": 0.998, "base_acc": 0.75, "diff": 0.078, "diff_lo": 0.044, "diff_hi": 0.112, "step": 250}
+{"n": 500, "acc": 0.832, "format": 0.998, "base_acc": 0.75, "diff": 0.082, "diff_lo": 0.05, "diff_hi": 0.114, "step": 300}

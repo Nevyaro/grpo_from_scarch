@@ -1,0 +1,20 @@
+{
+  "run_name": "main",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "steps": 300,
+  "overfit": 0,
+  "questions": 4,
+  "group_size": 8,
+  "micro_batch": 8,
+  "max_new_tokens": 400,
+  "lr": 2e-05,
+  "lora_rank": 32,
+  "kl_weight": 0.04,
+  "updates": 1,
+  "save_every": 25,
+  "resume": false,
+  "val_every": 50,
+  "val_size": 500,
+  "max_hours": 11.0,
+  "seed": 0
+}
