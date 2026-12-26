@@ -2,6 +2,7 @@
 
   Smoke run    : python -m grpo.train --run-name smoke --overfit 16 --steps 3
   Overfit test : python -m grpo.train --run-name overfit16 --overfit 16 --steps 50 --lr 5e-5
+  Main run     : python -m grpo.train --run-name main --steps 300 --lr 2e-5 --val-every 50
 """
 import argparse
 import json
@@ -16,6 +17,7 @@ from grpo.policy import load_policy, rollout
 from grpo.prompt import build_fewshot_prompt
 from grpo.rewards import score
 from grpo.trainer import train_step
+from grpo.validate import validate
 
 
 def training_rows():
@@ -55,6 +57,9 @@ def main():
     ap.add_argument("--updates", type=int, default=1)
     ap.add_argument("--save-every", type=int, default=25)
     ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--val-every", type=int, default=0, help="0 = no validation")
+    ap.add_argument("--val-size", type=int, default=500)
+    ap.add_argument("--max-hours", type=float, default=11.0, help="save and stop before the session limit")
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
 
@@ -80,6 +85,31 @@ def main():
         rows = pick_informative(model, tok, rows, args.overfit, args.group_size, args.max_new_tokens)
     (run / "config.json").write_text(json.dumps(vars(args), indent=2))
 
+    val_rows = load_gsm8k("val")[: args.val_size] if args.val_every else []
+    done = [json.loads(l) for l in open(run / "val.jsonl")] if (run / "val.jsonl").exists() else []
+    best = max((v["acc"] for v in done), default=-1.0)
+
+    def run_validation(step):
+        nonlocal best
+        v, df = validate(model, tok, val_rows, max_new_tokens=args.max_new_tokens)
+        v["step"] = step
+        with open(run / "val.jsonl", "a") as f:
+            f.write(json.dumps(v) + "\n")
+        df.to_csv(run / f"val_step{step}.csv", index=False)
+        line = f"VAL step {step}: accuracy {100 * v['acc']:.1f}  format {100 * v['format']:.1f}"
+        if "diff" in v:
+            line += (f"  | base {100 * v['base_acc']:.1f}, difference {100 * v['diff']:+.1f} "
+                     f"[{100 * v['diff_lo']:+.1f}, {100 * v['diff_hi']:+.1f}]")
+        print(line, flush=True)
+        if step > 0 and v["acc"] > best:
+            best = v["acc"]
+            model.save_pretrained(ckpt / "best")
+            print(f"  new best, saved to {ckpt / 'best'}", flush=True)
+
+    if args.val_every and start == 0:
+        run_validation(0)  # before any update: should match the baseline
+
+    began = time.time()
     for step in range(start, args.steps):
         t0 = time.time()
         batch = [rows[(step * args.questions + i) % len(rows)] for i in range(args.questions)]
@@ -94,13 +124,21 @@ def main():
         print("step {step:>4}  reward {reward:.3f}  correct {correct:.2f}  zero-spread {zero_spread:.2f}  "
               "kl {kl:.4f}  ratio {ratio:.3f}  len {length:.0f}  grad {grad_norm:.3f}  {seconds}s  {peak_gb}GB".format(**stats), flush=True)
 
-        if (step + 1) % args.save_every == 0 or step + 1 == args.steps:
+        out_of_time = time.time() - began > args.max_hours * 3600
+        last = step + 1 == args.steps or out_of_time
+        if (step + 1) % args.save_every == 0 or last:
             model.save_pretrained(ckpt)
             torch.save({"step": step + 1, "optimizer": optimizer.state_dict(), "scaler": scaler.state_dict(),
                         "rows": rows}, ckpt / "state.pt")
             with open(run / "samples.txt", "a") as f:
                 for text, gold, r in samples[:10]:
                     f.write(f"\n--- step {step + 1}  gold={gold}  reward={r}\n{text}\n")
+
+        if args.val_every and ((step + 1) % args.val_every == 0 or last):
+            run_validation(step + 1)
+        if out_of_time:
+            print(f"time limit reached at step {step + 1}; rerun with --resume to continue")
+            break
 
     log = [json.loads(l) for l in open(run / "log.jsonl")]
     k = min(10, len(log))

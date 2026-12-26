@@ -72,3 +72,18 @@ def test_step_with_a_reward_signal_changes_the_adapter(tiny, monkeypatch):
     stats, _ = train_step(model, tok, opt, scaler, ["abc"], [1.0], group_size=4, micro_batch=2, max_new_tokens=8)
     assert stats["grad_norm"] > 0
     assert any(not torch.equal(p, before[n]) for n, p in model.named_parameters() if n in before)
+
+
+def test_validation_compares_with_baseline_question_by_question(tiny, tmp_path):
+    import pandas as pd
+
+    from grpo.validate import validate
+
+    model, tok = tiny
+    rows = [{"idx": i, "question": f"q{i}", "gold": 1.0} for i in range(3)]
+    base = tmp_path / "base.csv"
+    pd.DataFrame({"idx": [2, 0, 1], "correct_strict": [True, True, False]}).to_csv(base, index=False)
+    summary, df = validate(model, tok, rows, batch_size=2, max_new_tokens=4, baseline_csv=base)
+    assert df["idx"].tolist() == [0, 1, 2]
+    assert summary["acc"] == 0.0 and summary["base_acc"] == pytest.approx(2 / 3)
+    assert summary["diff"] == pytest.approx(-2 / 3)

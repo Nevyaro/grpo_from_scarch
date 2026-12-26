@@ -93,3 +93,8 @@ LoRA rank 32 on attention and MLP projections; base in float16, adapter in float
 Old log-probs are recomputed with a forward pass before the first update (not taken from `generate`), so the first ratio is 1.
 KL estimate per token: exp(d) - d - 1. Clip 0.2. Padding token `<|im_start|>`, kept distinct from end-of-answer.
 Overfit test: 16 questions the base model gets right 1 to 7 times out of 8, 50 steps, learning rate 5e-5 (higher than the main run on purpose).
+
+## D14. Main run (2026-12-26)
+300 steps, 4 questions x 8 answers, learning rate 2e-5 (upper end of the D6 range: only a few hundred steps), KL 0.04, 1 update per batch,
+training questions not filtered. Validation: all 500 questions, greedy, every 50 steps and at step 0; the best adapter by validation accuracy is kept.
+**Note:** choosing the best step on validation makes its validation score slightly optimistic. The test set is still untouched by training choices.
