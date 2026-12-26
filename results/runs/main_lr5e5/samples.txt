@@ -1,0 +1,362 @@
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel saved enough money to buy 15 Russian dolls at $4 each, which totals 15 * 4 = $60. With the price drop to $3 each, he can buy 60 / 3 = 20 dolls now. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel initially saved enough to buy 15 Russian dolls at $4 each. This means he has 15 * $4 = $60. The price drops to $3 per doll. With $60, he can now buy $60 / $3 = 20 dolls at the discounted price. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=0.1
+<think> Daniel has €50 saved. The original price of each Russian doll was €4, so with his €50, he could buy €50 / €4 = 12.5. Since the price drops to €3, he can only buy whole dolls, so he can now buy 12 dolls at the discounted price. </think> <answer> 12 </answer>
+
+--- step 25  gold=20.0  reward=0.1
+<think> Originally, Daniel could buy 15 Russian dolls * 4 dollars each = 60 dollars. With the discount, he can now spend 60 dollars * 3 dollars each = 180 dollars on Russian dolls. Given his savings, he can buy 180 dollars / 3 dollars each = 60 Russian dolls. </think> <answer> 60 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> First, let's calculate how much money Daniel saved to buy 15 Russian dolls. At $4 each, he saved 15 * 4 = 60 dollars. Now, with the discounted price of $3 each, he can buy 60 / 3 = 20 Russian dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Before the price drop, Daniel saved enough to buy 15 Russian dolls at $4 each. That means he saved 15 * 4 = 60 dollars. After the price drop, each doll costs $3. With his saved money, he can now buy 60 / 3 = 20 Russian dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel saves enough to buy 15 Russian dolls at $4 each, so he has 15 * 4 = 60 dollars saved. The new price is $3 each, so he can now buy 60 / 3 = 20 Russian dolls at the discounted price. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> He saved enough money to buy 15 Russian dolls at $4 each, which makes a total of 15 * 4 = $60. Now, the price drops to $3 each, so with his savings he can buy 60 / 3 = 20 Russian dolls at the discounted price. </think> <answer> 20 </answer>
+
+--- step 25  gold=400.0  reward=1.1
+<think> There are two-thirds of cats, so there are 2/3 * 300 = 200 cats on the street. The rest are dogs, so there are 100 dogs on the street. Each dog has 4 legs, so the total number of dog legs is 100 * 4 = 400 legs. </think> <answer> 400 </answer>
+
+--- step 25  gold=400.0  reward=0.1
+<think> Half of the animals are cats and the other half are dogs, so there are 300 / 2 = 150 dogs. Dogs have 4 legs, so the total number of dog legs is 150 * 4 = 600 legs. </think> <answer> 600 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years old. Since Ral is twice as old as Suri, Ral's current age is 13 * 2 = 26 years old. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Ral is twice as old, so Ral's current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Ral is twice as old as Suri, so Ral is 13 * 2 = 26 years old. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> If Suri will be 16 in 3 years, then she is 16 - 3 = 13 years old now. Since Ral is twice as old as Suri, Ral is 13 * 2 = 26 years old currently. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> We know that Suri's age will be 16 in 3 years, so currently, she is 16 - 3 = 13 years old. Ral is twice as old as Suri, so Ral's current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Since Ral is twice as old as Suri, his current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri is 16 - 3 = 13 years old now. Ral is twice as old as Suri, so Ral is 13 * 2 = 26 years old now. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> In 3 years, Suri's age will be 16. So currently, she is 16 - 3 = 13 years old. Ral is twice as old as Suri now, so Ral's current age is 13 * 2 = 26 years old. </think> <answer> 26 </answer>
+
+--- step 50  gold=21000.0  reward=0.1
+<think> The number of cases increased by four times more per day, so it became 300 * 4 = 1200 infections. In a week, there are 7 days, so for 2 weeks, there are 14 days. That means the total number of infections in 2 weeks is 1200 * 14 = 16,800 infections. </think> <answer> 16800 </answer>
+
+--- step 50  gold=21000.0  reward=0.1
+<think> In the first wave, there were 300 infections per day. In the second wave, the number increased by four times, so 300 * 4 = 1200 infections per day. For two weeks, there are 14 days. So in the second wave, there are 1200 * 14 = 16,800 infections in total. </think> <answer> 16800 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket has 12 bananas + 4 apples = 16 fruits. The red basket holds half as many fruits as the blue basket, so it has 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples = 16 fruits. The red basket holds half of that, so 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket has 12 bananas and 4 apples, totaling to 12 + 4 = 16 fruits. The red basket holds half that amount, therefore 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> First, we find how many fruits are in the blue basket. 12 bananas + 4 apples = 16 fruits. Then, dividing the blue basket’s total number of fruits by two gives us the number of fruits in the red basket. So, 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The total number of fruits in the blue basket is 12 bananas + 4 apples = 16 fruits. The red basket contains half of that, so 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples, which equals 16 fruits. The red basket holds half of the blue basket, so it has 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples = 16 fruits. The red basket holds half as many, so 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples = 16 fruits. The red basket holds half as many fruits, so 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=308.0  reward=1.1
+<think> There are 35 children, 5 chaperones, and Janet, so a total of 35 + 5 + 1 = 41 people. Adding the three additional lunches makes it 41 + 3 = 44 lunches. Each lunch costs $7, so 44 lunches cost 44 * 7 = $308. </think> <answer> 308 </answer>
+
+--- step 75  gold=308.0  reward=1.1
+<think> There are 35 children, 5 chaperones, and 1 teacher, so that's 35 + 5 + 1 = 41 people. Adding the 3 extra lunches makes a total of 41 + 3 = 44 lunches. At $7 each, 44 lunches cost 44 * 7 = $308. </think> <answer> 308 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> In one hour, Stanley sells 4 cups and Carl sells 7 cups. In 3 hours, Stanley sells 4 * 3 = 12 cups. In 3 hours, Carl sells 7 * 3 = 21 cups. The difference is 21 - 12 = 9 cups. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups an hour, in 3 hours he sold 4 * 3 = 12 cups. Carl sold 7 cups an hour, in 3 hours he sold 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley in 3 hours. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups an hour for 3 hours is 4 * 3 = 12 cups. Carl sold 7 cups an hour for 3 hours is 7 * 3 = 21 cups. The difference is 21 - 12 = 9 cups. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups per hour, so in 3 hours, he sold 4 * 3 = 12 cups. Carl sold 7 cups per hour, so in 3 hours, he sold 7 * 3 = 21 cups. The difference is 21 - 12 = 9 cups. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 * 3 = 12 cups in 3 hours. Carl sold 7 * 3 = 21 cups in 3 hours. Carl sold 21 - 12 = 9 cups more than Stanley in 3 hours. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> In one hour, Stanley sold 4 cups and Carl sold 7 cups. In 3 hours, Stanley would sell 4 * 3 = 12 cups. Carl would sell 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley in 3 hours. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups per hour, so in 3 hours he sold 4 * 3 = 12 cups. Carl sold 7 cups per hour, so in 3 hours he sold 7 * 3 = 21 cups. The difference is 21 - 12 = 9 cups. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups an hour for 3 hours is 4 * 3 = 12 cups. Carl sold 7 cups an hour for 3 hours is 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=21.0  reward=1.1
+<think> Emilio gave 11 gifts, Jorge gave 6 gifts, and Pedro gave 4 gifts. Add these together: 11 + 6 + 4 = 21 gifts. </think> <answer> 21 </answer>
+
+--- step 100  gold=21.0  reward=1.1
+<think> Add up the gifts from each person. 11 + 6 + 4 is equal to 21. </think> <answer> 21 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 20 more stickers than Karl, so Ryan has 25 + 20 = 45 stickers. Ben has 10 fewer stickers than Ryan, so Ben has 45 - 10 = 35 stickers. Altogether, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 20 more stickers than Karl, so he has 25 + 20 = 45 stickers. Ben has 10 fewer stickers than Ryan, so he has 45 - 10 = 35 stickers. Together, they have 25 + 45 + 35 = 105 stickers in the book. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Together, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 20 more stickers than Karl, so Ryan has 25 + 20 = 45 stickers. Ben has 10 fewer stickers than Ryan, so Ben has 45 - 10 = 35 stickers. Together, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Combined, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 20 more stickers than Karl, so Ryan has 25 + 20 = 45 stickers. Ben has 10 fewer stickers than Ryan, so Ben has 45 - 10 = 35 stickers. Altogether, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 20 more than Karl, so he has 25 + 20 = 45 stickers. Ben has 10 fewer than Ryan, so he has 45 - 10 = 35 stickers. In total, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. The total number of stickers is 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=192000000.0  reward=0.1
+<think> The total earnings from the movie's entire run is 120 * 3.5 = 420 million dollars. The production company keeps 60% of the total earnings, which is 420 * 0.6 = 252 million dollars. The profit is the amount kept by the production company, minus the cost of production, which is 252 - 60 = 192 million. </think> <answer> 192 </answer>
+
+--- step 125  gold=192000000.0  reward=0.1
+<think> The total earnings of the movie are 120 * 3.5 = 420 million. The production company gets to keep 420 * 0.60 = 252 million. If they cost 60 million making it so their profit was 220 - 60 = 160 million. </think> <answer> 160 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made half as many as Kendra, who made 6 * 2 = 12 buttons. Mari made 4 more than five times as many as Kendra, 5 * 12 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=0.1
+<think> Sue made 6/2 = 3 buttons. Kendra made 3 * 5 = 15 buttons. Mari made 4 more than five times Kendra's buttons, so 4 + 5 * 15 = 89 buttons. </think> <answer> 89 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made 6 buttons, so Kendra made 6 * 2 = 12 buttons. Mari made 5 * 12 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made half as many as Kendra, who made 6 * 2 = 12 buttons. Mari made 5 times as many as Kendra, which is 5 * 12 = 60 buttons. An additional 4 buttons were made, making it 60 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made half as many as Kendra, so Kendra made 6 * 2 = 12 buttons. Mari made 5 times as many as Kendra, so Mari made 5 * 12 = 60 buttons, and Mari made 4 more than that, so Mari made 60 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=0.1
+<think> Sue made 6 buttons, which is half of what Kendra made. So, Kendra made 6 * 2 = 12 buttons. Mari made 4 more than five times as many as Kendra. So, Mari made 5 * 12 + 4 = 60 buttons. </think> <answer> 60 </answer>
+
+--- step 150  gold=64.0  reward=0.1
+<think> John made 2 * 6 = 12 half as many as Kendra. Sue made 1 / 2 * 12 = 6. Mari made 4 + 5 * 6 = 34 buttons. </think> <answer> 34 </answer>
+
+--- step 150  gold=64.0  reward=0.1
+<think> Sue made 6 / 2 = 3 buttons. Kendra made 3 / 5 = 0.6. Mari made 4 + 5 * 0.6 = 4 + 3 = 7 buttons. </think> <answer> 7 </answer>
+
+--- step 150  gold=35.0  reward=0.1
+<think> 10 students divided into two halves is 10 / 2 = 5 students. The students making 3 artworks each makes 5 * 3 = 15 artworks. Half the students making 4 artworks each makes 5 / 2 = 2.5. The number of artworks made by the students making 4 artworks each is 2 * 4 = 8. The total number of artworks the class creates is 15 + 8 = 23. </think> <answer> 23 </answer>
+
+--- step 150  gold=35.0  reward=0.1
+<think> There are 10 students in total and 20 art kits to share. If 1/2 the students make 3 artworks each and 1/2 make 4 artworks each, then there are 10 / 2 = 5 students in each group. Each group makes a total of 3 * 1/2 or 4 * 1/2 = 1.5 artworks. Since this is a group of 5 students and they all make 1.5 artworks each, the total number of artworks is 1.5 * 5 = 7.5. </think> <answer> 7.5 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> David mows 2 hours a day for 7 days, so he mows a total of 2 * 7 = 14 hours. At a rate of $14 per hour, he made 14 * 14 = $196. He spent half of this on a pair of shoes, so he spent 196 / 2 = 98 dollars on shoes. He gave half of the remaining money to his mom, so he gave 98 / 2 = 49 dollars to his mom. Therefore, he has 196 - 98 - 49 = 49 dollars left. </think> <answer> 49 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> The total time David mowed is 2 hours/day * 7 days = 14 hours. At $14 per hour, his earnings for the week is 14 * 14 = 196 dollars. Half of this amount is 196 / 2 = 98 dollars, spent on shoes. Leaving 98 dollars remaining. He gives 98 / 2 = 49 dollars to his mom, leaving 49 dollars. </think> <answer> 49 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> First, David mowed for a total of 2 hours/day * 7 days = 14 hours. At a rate of $14/hour, he earned 14 * 14 = $196. Half of this is 196 / 2 = $98. He gave half of the remaining 98 to his mom, so he gave 98 / 2 = $49 to his mom. The remaining money is 98 - 49 = 49. </think> <answer> 49 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> David mowed for 2 hours a day for a week, for a total of 2 * 7 = 14 hours. So he made 14 * $14 = $196. He spent half of that on a pair of shoes, leaving him with $196 / 2 = $98. He gave half of that to his mom, so he's left with $98 / 2 = $49. </think> <answer> $49 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> David mowed for 2 hours a day for a week, so he mowed for 2 * 7 = 14 hours. At a rate of $14 per hour, David made 14 * 14 = 196 dollars. He spent half of this, which is 196 / 2 = 98 dollars on a pair of shoes. The remaining money is 196 - 98 = 98 dollars. He gave half of this to his mom, which is 98 / 2 = 49 dollars. So, David has 49 dollars left. </think> <answer> 49 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> The total hours mowed in a week is 2 hours/day * 7 days = 14 hours. The total money earned is 14 hours * $14/hour = $196. He spent half of it on shoes, so he spent 196 / 2 = $98. After buying shoes, he has 196 - 98 = $98. He gives half of the remaining money to his mom, which is 98 / 2 = $49. So he has 98 - 49 = $49 left. </think> <answer> $49 </answer>
+
+--- step 175  gold=49.0  reward=0.1
+<think> Total hours spent mowing a lawn is 2 hours/day * 7 days = 14 hours. Total money made is $14/hour * 14 hours = $196. He spent half the money on shoes, so he spent $196 / 2 = $98. He has half of his money left, so he has $196 / 2 = $98 remaining. </think> <answer> $98 </answer>
+
+--- step 175  gold=49.0  reward=1.1
+<think> First, calculate the total hours David mowed: 2 hours/day * 7 days = 14 hours. Now, calculate his total earning: 14 hours * $14/hour = $196. He spent half of it on a pair of shoes, so the cost was $196 / 2 = $98. He gave half of the remaining money to his mom, so he gave another $98 / 2 = $49 to his mom. Therefore, David had $196 - $98 - $49 = $49 left. </think> <answer> 49 </answer>
+
+--- step 175  gold=230.0  reward=1.1
+<think> The price of the bike, $600, minus what Maria saved, $120, equals $600 - $120 = $480. What her mother offered is $250. So she needs to earn $480 - $250 = $230. </think> <answer> $230 </answer>
+
+--- step 175  gold=230.0  reward=1.1
+<think> The retail price of the bike is $600. Maria has saved $120, and her mother gave her $250. So the total amount she already has is 120 + 250 = 370 dollars. The remaining amount she needs to earn is 600 - 370 = 230 dollars. </think> <answer> 230 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of sodas, with each pack having 12 sodas, so that's 5 * 12 = 60 sodas. He already had 10 sodas, so in total he has 60 + 10 = 70 sodas. If he finishes all the sodas in 1 week, that's 7 days. So he drinks 70 / 7 = 10 sodas a day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of sodas, each with 12 sodas: 5 * 12 = 60 sodas. He already had 10 sodas: 60 + 10 = 70 sodas. He drinks all the sodas in 1 week, and there are 7 days in a week: 70 sodas / 7 days = 10 sodas per day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of 12 sodas each, which is 5 * 12 = 60 sodas. He already had 10 sodas, so he had a total of 10 + 60 = 70 sodas. He finishes all the sodas in 1 week, meaning he drinks 70 sodas / 7 days = 10 sodas a day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James bought 5 packs * 12 sodas per pack = 60 sodas. He had 10 sodas already, so in total, he has 60 + 10 = 70 sodas. There are 7 days in a week. Therefore, he drinks 70 sodas / 7 days = 10 sodas per day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of 12 sodas each, so that's 5 * 12 = 60 sodas. He already had 10 sodas, so in total, he has 60 + 10 = 70 sodas. If he finishes all 70 sodas in 1 week, that's 7 days. So he drinks 70 / 7 = 10 sodas a day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of sodas, each consisting of 12 sodas, so he gets 5 * 12 = 60 sodas. He already had 10 sodas, so in total, he has 60 + 10 = 70 sodas. James finishes all 70 sodas in 1 week, meaning he drinks 70 sodas / 7 days = 10 sodas per day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of sodas, and each pack has 12 sodas, so 5 * 12 = 60 sodas. He also had 10 sodas already, so in total he has 60 + 10 = 70 sodas. If he finishes all the sodas in 1 week, that's 7 days. So he drinks 70 / 7 = 10 sodas a day. </think> <answer> 10 </answer>
+
+--- step 200  gold=10.0  reward=1.1
+<think> James buys 5 packs of 12 sodas, so he has 5 * 12 = 60 sodas. He had 10 sodas already, so he has a total of 60 + 10 = 70 sodas. There are 7 days in a week, so he drinks 70 sodas / 7 days = 10 sodas per day. </think> <answer> 10 </answer>
+
+--- step 200  gold=1.0  reward=1.1
+<think> Anna spent 3 packs of chewing gum x $1.00 each = $3.00. She also spent 5 chocolate bars x $1.00 each = $5.00. She spent 2 large candy canes x $0.50 each = $1.00. In total, she spent $3.00 + $5.00 + $1.00 = $9.00. She had $10.00 - $9.00 = $1.00 left. </think> <answer> $1.00 </answer>
+
+--- step 200  gold=1.0  reward=1.1
+<think> The cost of 3 packs of chewing gum is 3 * 1.00 = 3 dollars. The cost of 5 chocolate bars is 5 * 1.00 = 5 dollars. The cost of 2 large candy canes is 2 * 0.50 = 1.00 dollar. The total cost is 3 + 5 + 1 = 9 dollars. Anna had 10 - 9 = 1 dollar left. </think> <answer> 1 </answer>
+
+--- step 225  gold=18.0  reward=0.1
+<think> On Sunday, she bought 4 pints. The next day, she bought 4 * 3 = 12 pints. On Tuesday she bought 12 / 3 = 4 pints. On Wednesday she returned 4 / 2 = 2 pints. On Wednesday she had 4 + 12 - 2 = 14 pints of ice cream. </think> <answer> 14 </answer>
+
+--- step 225  gold=18.0  reward=1.1
+<think> On Sunday Alice bought 4 pints. The next day she bought three times that number, so 3 * 4 = 12 pints. On Tuesday she bought one-third of that number, 12 / 3 = 4 pints. On Wednesday she returned half of the pints she bought the day before, 4 / 2 = 2 pints. In total, she had 4 (Sunday) + 12 (Monday) + 4 (Tuesday) - 2 (Wednesday) = 18 pints. </think> <answer> 18 </answer>
+
+--- step 225  gold=18.0  reward=0.1
+<think> The next day, Alice bought 3 * 4 = 12 pints. On Tuesday, she bought 12 / 3 = 4 pints. On Wednesday, before the return, she had 4 + 12 + 4 = 20 pints. She returned half of 12, so she has 12 / 2 = 6 pints left. Therefore, the total is 20 - 6 = 14 pints. </think> <answer> 14 </answer>
+
+--- step 225  gold=18.0  reward=1.1
+<think> On Sunday, Alice bought 4 pints. On Monday, she bought 4 * 3 = 12 pints. On Tuesday, she bought 12 / 3 = 4 pints. On Wednesday, she returned 4 / 2 = 2 pints. The total pints on Wednesday is 4 (Sunday) + 12 (Monday) + 4 (Tuesday) - 2 (Wednesday) = 18 pints. </think> <answer> 18 </answer>
+
+--- step 225  gold=18.0  reward=0.1
+<think> The next day, she bought 4 * 3 = 12 pints. On Tuesday, she bought 12 / 3 = 4 pints. On Wednesday, she returned 4 / 2. So she had 4 - 2 = 2 pints left. Total was 4 + 12 + 4 + 2 = 22 personal pints left. </think> <answer> 22 </answer>
+
+--- step 225  gold=18.0  reward=0.1
+<think> On Sunday, she bought 4 pints. On Monday, she bought three times that, 4 * 3 = 12 pints. On Tuesday, she bought one-third of that, 12 / 3 = 4 pints. On Wednesday she returned half of the 4 pints from Tuesday, so she has 4 - (4 / 2) = 4 - 2 = 2 pints left on Wednesday. </think> <answer> 2 </answer>
+
+--- step 225  gold=18.0  reward=1.1
+<think> On the first day, she bought 4 pints. On the second day, she bought 3 * 4 = 12 pints. On the third day, she bought 12 / 3 = 4 pints. On the fourth day, she returned 4 / 2 = 2 pints. The total pints on Wednesday is 4 + 12 + 4 - 2 = 18. </think> <answer> 18 </answer>
+
+--- step 225  gold=18.0  reward=0.1
+<think> On Sunday, Alice bought 4 pints of strawberry ice cream. The next day she bought three times that amount, so she bought 3 * 4 = 12 pints. On the day before, she bought one third of that, which is 12 / 3 = 4 pints. On Wednesday, she returned half of the pints she bought the day before, which is 4 / 2 = 2 pints. In total, she had 4 + 12 + 4 - 2 = 16 pints of ice cream on Wednesday. </think> <answer> 16 </answer>
+
+--- step 225  gold=3.0  reward=1.1
+<think> An hour, the ants remove 4 ounces of sugar. In three hours, they remove 4 * 3 = 12 ounces of sugar. The bag holds 24 ounces, so after three hours, 24 - 12 = 12 ounces remain. Each hour, they remove 4 ounces, so they will need 12 / 4 = 3 more hours to harvest the remaining sugar. </think> <answer> 3 </answer>
+
+--- step 225  gold=3.0  reward=1.1
+<think> After the first hour, the ants remove 4 ounces, leaving 24 - 4 = 20 ounces. After the second hour, they remove another 4 ounces, leaving 20 - 4 = 16 ounces. After the third hour, they remove 4 more ounces. So after three hours, there are 16 - 4 = 12 ounces left. The ants will need another 12/4 = 3 hours to harvest the remaining sugar. </think> <answer> 3 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost for creating a movie is $2000. The cost per DVD is $6, so the profit per DVD is 2.5 * 6 - 6 = 9 dollars. James sells each DVD for 2.5 * 6 = 15 dollars. He sells 500 DVDs a day, so he earns 500 * 15 = 7500 dollars a day. He sells 5 days a week, so he earns 7500 * 5 = 37500 dollars a week. He sells 20 weeks, so he earns 37500 * 20 = 750000 dollars in 20 weeks. Subtracting the creation cost, the profit is 750000 - 2000 = 748000 dollars. </think> <answer> 748000 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost to produce one DVD is 6 dollars. Selling each DVD for 2.5 times the production cost gives a selling price of 2.5 * 6 = 15 dollars. For 500 DVDs a day, he makes 500 * 15 = 7500 dollars a day from sales. He sells 7500 * 5 = 37500 dollars a week from sales. At $2000 each, he makes a profit of 2000 - 6 = 1994 dollars on each DVD. So his profit per week is 37500 - 500 * 1994 = 230 dollars. His profit for 20 weeks is 20 * 230 = 4600 dollars. </think> <answer> 4600 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost of making the movie is $2000. Each DVD costs $6 to make. He sells each DVD for 2.5 * 6 = 15 dollars. Selling 500 movies a day for 5 days a week is 500 * 5 * 5 = 12500 movies. The revenue per movie is 15 * 12500 = 187500 dollars. His total revenue over 20 weeks is 187500 * 20 = 3750000. His total cost is $2000 + (15 * 12500) = 187500. His profit for the period is 3750000 - 187500 = 3562500. </think> <answer> 3562500 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost to create a DVD is $6. Using that cost and selling it for $2.5 * $6, James makes $15 per DVD. 500 DVDs per day are sold for $15 = $7500 per day. 20 days are in a week and he sells 5 DVDs/day, so there are 20 * 5 = 100 DVDs sold per week. That gives him $7500 * 100 = $750,000 per week. Therefore, selling all the movies over 20 weeks gives $750000 * 20 = $15,000,000 in profit. </think> <answer> 15000000 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The price of each DVD is 6 * 2.5 = $15. James sells each DVD for 15 * 5 = $75 per day. So he makes a profit of 75 - 6 = $69 per day. He sells 500 DVDs a day so his daily profit is 500 * 69 = $34,500 per day. In a week, he makes 5 * 34,500 = $172,500. In 20 weeks, he makes 172,500 * 20 = $3,450,000. </think> <answer> 3,450,000 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The selling price per DVD is 2.5 * 6 = $15. The profit per DVD is 15 - 6 = $9. He sells 500 * 5 * 20 = 50,000 DVDs in 20 weeks. Therefore, the profit is 50,000 * 9 = $450,000. </think> <answer> 450000 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost to make 1 DVD is $6. So, the selling price is 2.5 * 6 = $15 per DVD. James sells 500 DVDs a day for 5 days, so he sells 500 * 5 = 2500 DVDs in a week. In 20 weeks, he sells 2500 * 20 = 50,000 DVDs. The total selling price of the movies is 15 * 50,000 = $750,000. The total production cost is 2000 + (500 * 6 * 20) = $2000 + 60000 = $62000. The profit is 750000 - 62000 = $688000. </think> <answer> 688000 </answer>
+
+--- step 250  gold=448000.0  reward=0.1
+<think> The cost to make one DVD is $6. The selling price is 2.5 * 6 = $15. The profit per DVD is $15 - $6 = $9. In one day, James sells 500 DVD * $9 = $4500. In one week, he sells $4500 * 5 = $22,500. In 20 weeks, he sells $22,500 * 20 = $450,000. The total cost is $2000 + (500 * $6 * 5 * 20) = $2000 + $30,000 = $32,000. The profit in 20 weeks is $450,000 - $32,000 = $418,000. </think> <answer> 418000 </answer>
+
+--- step 250  gold=62.0  reward=0.1
+<think> The parking lot can hold 425 cars in total. Already, there are 23 parked cars on one level. That means, there is already 425 - 23 = 402 cars are left to fit on that level. That many more cars can fit on that level is 402. </think> <answer> 402 </answer>
+
+--- step 250  gold=62.0  reward=0.1
+<think> There is a total of 425 - 23 = 402 spots on the parkable level. So, this level has room for 402 / 5 = 80.4 spots, rounded to the nearest integer. That means one level can fit 80 more cars. </think> <answer> 80 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. San Diego is 25 degrees hotter than Miami, 90 + 25 = 115 degrees. The total temperature for the three cities is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. San Diego is 25 degrees hotter, so it's 90 + 25 = 115 degrees. The total temperature for the three cities is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. The temperature in San Diego is 90 + 25 = 115 degrees. The total temperature for the three cities is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. San Diego's temperature is 90 + 25 = 115 degrees. The total temperature for the three cities is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. The temperature in San Diego is 90 + 25 = 115 degrees. The sum of the temperatures for the three cities is 80 + 90 + 115 = 285 degrees. The average temperature of the three cities is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=0.1
+<think> In Miami, the temperature was 80 + 10 = 90 degrees. 
+San Diego had a temperature of 25 degrees warmer than Miami, which is 90 + 25 = 115 degrees. 
+The average temperature for the three cities was (80+90+115)/3 = 92 degrees. </think> <answer> 92 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. The temperature in San Diego is 90 + 25 = 115 degrees. The total temperature for all three cities is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=95.0  reward=1.1
+<think> The temperature in Miami is 80 + 10 = 90 degrees. The temperature in San Diego is 90 + 25 = 115 degrees. The sum of their temperatures is 80 + 90 + 115 = 285 degrees. The average temperature is 285 / 3 = 95 degrees. </think> <answer> 95 </answer>
+
+--- step 275  gold=36.0  reward=1.1
+<think> Lindsey saved $50 + $37 + $11 = $98 in total. Since that's more than $75, Lindsey gets a $25 bonus. So she has $98 + $25 = $123. Then she spent $87, so she has $123 – $87 = $36 left. </think> <answer> 36 </answer>
+
+--- step 275  gold=36.0  reward=1.1
+<think> Lindsey's total savings are $50 in September + $37 in October + $11 in November = $98. Since her savings are over $75, her mom gives her an extra $25, making her total savings $98 + $25 = $123. After buying the video game, Lindsey has $123 - $87 = $36 left. </think> <answer> 36 </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> A year has 12 months, so 4 years is 4 * 12 = 48 months. Their anniversary is 48 - 6 = 42 months from now. Their 2nd anniversary was 24 months ago. </think> <answer> 24 </answer>
+
+--- step 300  gold=18.0  reward=1.1
+<think> Two years ago, it was the same time as 2 * 12 = 24 months ago. Since we are looking at 6 months, the 2nd anniversary was 24 - 6 = 18 months ago. </think> <answer> 18 </answer>
+
+--- step 300  gold=18.0  reward=1.1
+<think> Create months by dividing the year by 12. 6 months into 1 year is 6/12 = 0.5 years. 4 years is 4 * 12 = 48 months. 6 months ago from the 2nd anniversary was 24 - 6 = 18 months ago. </think> <answer> 18 </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> There are 6 - 4 = 2 months until the 4th anniversary. Since every month has 30 days on plan Earth, two months is 2 * 30 = 60 days. 6 months ago was equivalent to 60 days ago. </think> <answer> 60 days ago </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> One year equals 12 months, so 4 years make 4 * 12 = 48 months. Their 4th anniversary is 48 months before the current month. From the 4th anniversary, Maria and Billy have been together for another 48 - (2 * 12) = 12 months. So they celebrated their 2nd anniversary 12 months ago. </think> <answer> 12 </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> The difference in years between the two anniversaries is 6 - 2 = 4 years. Converting this to months, 4 years is 4 * 12 = 48 months. </think> <answer> 48 </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> There are 6 months until the 4th anniversary. Two years ago, it was the 2nd anniversary, which is 6 months ago. </think> <answer> 6 </answer>
+
+--- step 300  gold=18.0  reward=0.1
+<think> 4 months ago, they was on the 2nd anniversary in 6 months + 4 months = 10 months ago. </think> <answer> 10 </answer>
+
+--- step 300  gold=9.0  reward=0.1
+<think> Since one fourth were eaten, three fourths remain. Three fourths of 12 slices is (3/4) * 12 = 9 slices. So, the number of slices kept is 12 - 9 = 3. </think> <answer> 3 </answer>
+
+--- step 300  gold=9.0  reward=0.1
+<think> A fourteenth of the cake was eaten, so 12 * 1 / 14 = 12 / 14 = 6 / 7. Thus, 1 - 6 / 7 = 1 / 7 of the cake was kept. There are 12 slices, so 12 * 1 / 7 = 12 / 7 or approximately 1.71 slices were kept. </think> <answer> 1.71 </answer>
