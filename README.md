@@ -6,6 +6,8 @@ grade-school math word problems (GSM8K). Everything ran on free Kaggle T4 GPUs.
 **Result:** GSM8K test accuracy went from **64.5% to 73.2%** (+8.7 points, 95% paired-bootstrap CI +6.4 to +11.1).
 Supervised fine-tuning (SFT) on the model's own correct answers reached 65.9%. One training run per setting.
 
+**Model:** [LoRA adapter and model card on Hugging Face](https://huggingface.co/Nevyaro/qwen2.5-1.5b-gsm8k-grpo-lora)
+
 ![Test results](results/phase6.png)
 
 ## Results
