@@ -1,0 +1,28 @@
+{
+  "n": 500,
+  "acc_strict": 0.842,
+  "ci_strict": [
+    0.81,
+    0.874
+  ],
+  "acc_lenient": 0.844,
+  "ci_lenient": [
+    0.812,
+    0.874
+  ],
+  "format_rate": 0.998,
+  "token_limit_rate": 0.002,
+  "mean_new_tokens": 110.122,
+  "run_name": "grpo_valcheck",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/input/datasets/nevyaro/grop-adapters/checkpoints/main_lr5e5/best",
+  "split": "val",
+  "prompt": "fewshot",
+  "max_new_tokens": 400,
+  "batch_size": 32,
+  "seconds": 325.5,
+  "new_tokens_per_second": 169.1,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

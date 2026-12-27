@@ -1,0 +1,27 @@
+{
+  "n": 541,
+  "acc_strict": 0.266173752310536,
+  "ci_strict": [
+    0.23105360443622922,
+    0.3031423290203327
+  ],
+  "inst_strict": 0.38369304556354916,
+  "acc_loose": 0.2920517560073937,
+  "ci_loose": [
+    0.25508317929759705,
+    0.33086876155268025
+  ],
+  "inst_loose": 0.41127098321342925,
+  "token_limit_rate": 0.17929759704251386,
+  "run_name": "sft_ifeval",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/input/datasets/nevyaro/grop-adapters/checkpoints/sft_lr5e5/best",
+  "split": "ifeval",
+  "prompt": "wrapper",
+  "max_new_tokens": 1280,
+  "batch_size": 16,
+  "seconds": 2897.4,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,28 @@
+{
+  "n": 1319,
+  "acc_strict": 0.7323730098559514,
+  "ci_strict": [
+    0.7081122062168309,
+    0.756633813495072
+  ],
+  "acc_lenient": 0.733131159969674,
+  "ci_lenient": [
+    0.7088703563305534,
+    0.7573919636087946
+  ],
+  "format_rate": 0.9984836997725549,
+  "token_limit_rate": 0.001516300227445034,
+  "mean_new_tokens": 113.61637604245641,
+  "run_name": "grpo_test_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/input/datasets/nevyaro/grop-adapters/checkpoints/main_lr5e5/best",
+  "split": "test",
+  "prompt": "fewshot",
+  "max_new_tokens": 400,
+  "batch_size": 32,
+  "seconds": 895.8,
+  "new_tokens_per_second": 167.3,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

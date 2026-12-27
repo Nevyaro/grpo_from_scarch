@@ -1,0 +1,27 @@
+{
+  "n": 500,
+  "acc_strict": 0.308,
+  "ci_strict": [
+    0.268,
+    0.348
+  ],
+  "acc_lenient": 0.326,
+  "ci_lenient": [
+    0.286,
+    0.368
+  ],
+  "format_rate": 0.792,
+  "token_limit_rate": 0.144,
+  "mean_new_tokens": 294.768,
+  "run_name": "sft_math500_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/input/datasets/nevyaro/grop-adapters/checkpoints/sft_lr5e5/best",
+  "split": "math500",
+  "prompt": "fewshot",
+  "max_new_tokens": 1024,
+  "batch_size": 16,
+  "seconds": 2229.6,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}
