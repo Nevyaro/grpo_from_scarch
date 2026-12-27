@@ -30,3 +30,12 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | 2026-12-27 | sftrs_test_fewshot | Qwen/Qwen2.5-1.5B + /kaggle/working/grpo_from_scarch/checkpoints/sftrs_lr5e5/best | test | fewshot | 1319 | 65.9 [63.3, 68.4] | 66.0 [63.5, 68.5] | 99.5 | 0.5 | greedy, max_new_tokens=400, fp16, batch 32 |
 | 2026-12-27 | sftrs_math500_fewshot | Qwen/Qwen2.5-1.5B + /kaggle/working/grpo_from_scarch/checkpoints/sftrs_lr5e5/best | math500 | fewshot | 500 | 37.2 [33.0, 41.4] | 37.6 [33.4, 41.8] | 92.0 | 6.8 | greedy, max_new_tokens=1024, fp16, batch 16, math-verify |
 | 2026-12-27 | sftrs_ifeval | Qwen/Qwen2.5-1.5B + /kaggle/working/grpo_from_scarch/checkpoints/sftrs_lr5e5/best | ifeval | wrapper | 541 | 25.1 [21.6, 28.8] | 28.3 [24.6, 32.2] | - | 15.5 | greedy, max_new_tokens=1280, fp16, batch 16, inst-level 37.3/41.4 |
+
+## Paired differences (test sets, 10,000 resamples, percentage points)
+
+| comparison | GSM8K test | MATH-500 | IFEval |
+|---|---|---|---|
+| base to GRPO | +8.7 [+6.4, +11.1] | +6.0 [+2.6, +9.4] | -1.7 [-3.7, +0.4] |
+| SFT (own correct answers) to GRPO | +7.4 [+5.1, +9.6] | +3.2 [-0.2, +6.4] | -0.7 [-2.6, +1.1] |
+
+lm-evaluation-harness, first 400 GSM8K test questions: base 60.8, GRPO 66.0.

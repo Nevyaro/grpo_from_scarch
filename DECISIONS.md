@@ -120,3 +120,9 @@ Some lost questions show short solutions that skip a step. The cause was not tes
 The first SFT run used GSM8K's human solutions, which is not what the roadmap specified. `grpo/sft_rs.py` adds the specified one:
 matched to GRPO by answers generated (9600, same 1200 questions), same LoRA, 300 updates, two learning rates, chosen on validation.
 **Order matters:** it was added AFTER the GRPO test numbers were seen. GRPO was not changed. Both SFT results are reported.
+
+## D19. Shipping (2026-12-28)
+- License of the base model checked on its Hugging Face page: Apache-2.0 (closes the D2 open item). The adapter is released under it.
+- Published: the LoRA adapter only, no merged model.
+- Weights and Biases report (in the roadmap): not set up. Training curves are in `results/runs/main_lr5e5/curves.png`.
+- Phase 7 (optional) was skipped, so there is no ablation table.
