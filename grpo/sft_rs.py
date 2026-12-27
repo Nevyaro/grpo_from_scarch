@@ -7,6 +7,7 @@ Matched to GRPO by answers generated: the same 1200 training questions (GRPO's 3
 with the same LoRA settings, once per learning rate (2e-5 and 5e-5, as GRPO had). The best
 checkpoint by validation is scored on the test sets once.
 """
+import gc
 import json
 import random
 import time
@@ -23,7 +24,7 @@ from grpo.sft import build_batch
 from grpo.train import training_rows
 from grpo.validate import validate
 
-SEED, STEPS, PER_STEP, GROUP, GEN_QUESTIONS, MICRO, VAL_EVERY = 0, 300, 4, 8, 8, 8, 50
+SEED, STEPS, PER_STEP, GROUP, GEN_QUESTIONS, MICRO, VAL_EVERY = 0, 300, 4, 8, 8, 4, 50
 LRS = {"sftrs_lr2e5": 2e-5, "sftrs_lr5e5": 5e-5}
 DATA = REPO / "results" / "runs" / "sftrs_data.jsonl"
 
@@ -67,11 +68,16 @@ def update(model, tok, optimizer, scaler, prompts, targets):
     loss_value = 0.0
     for s in range(0, len(targets), MICRO):
         ids, mask, labels = (x.to(device) for x in build_batch(tok, prompts[s:s + MICRO], targets[s:s + MICRO]))
+        # Scores over the whole vocabulary are large, so make them only where a token is learned:
+        # skip the shared prompt part, then convert only the learned positions to float32.
+        first = int((labels != -100).int().argmax(dim=1).min()) - 1  # predicts the first learned token
+        keep = ids.shape[1] - first
         with torch.autocast(device.type, dtype=torch.float16, enabled=scaler.is_enabled()):
-            logits = model(input_ids=ids, attention_mask=mask, use_cache=False).logits
+            logits = model(input_ids=ids, attention_mask=mask, use_cache=False, logits_to_keep=keep).logits
+            wanted = labels[:, first + 1:]
+            learned = wanted != -100
             loss = torch.nn.functional.cross_entropy(
-                logits[:, :-1].float().reshape(-1, logits.shape[-1]), labels[:, 1:].reshape(-1),
-                ignore_index=-100, reduction="sum") / total
+                logits[:, :-1][learned].float(), wanted[learned], reduction="sum") / total
         scaler.scale(loss).backward()
         loss_value += float(loss.detach())
     scaler.unscale_(optimizer)
@@ -82,6 +88,8 @@ def update(model, tok, optimizer, scaler, prompts, targets):
 
 
 def train(name, lr, rows, answers):
+    gc.collect()
+    torch.cuda.empty_cache()  # free the previous model
     torch.manual_seed(SEED)
     out = REPO / "results" / "runs" / name
     ckpt = REPO / "checkpoints" / name
@@ -100,8 +108,9 @@ def train(name, lr, rows, answers):
         loss = update(model, tok, optimizer, scaler, *map(list, zip(*pairs))) if pairs else None
         with open(out / "log.jsonl", "a") as f:
             f.write(json.dumps({"step": step + 1, "loss": loss, "answers": len(pairs), "seconds": round(time.time() - t0, 1)}) + "\n")
-        if (step + 1) % 25 == 0:
-            print(f"{name} step {step + 1:>4}  loss {loss}  answers {len(pairs)}", flush=True)
+        if step == 0 or (step + 1) % 25 == 0:
+            print(f"{name} step {step + 1:>4}  loss {loss}  answers {len(pairs)}  "
+                  f"peak {torch.cuda.max_memory_allocated() / 2**30:.2f}GB", flush=True)
         if (step + 1) % VAL_EVERY == 0:
             v, df = validate(model, tok, val_rows)
             v["step"] = step + 1
@@ -137,7 +146,10 @@ def main():
     import lm_eval.tasks.ifeval.utils  # noqa: F401  fail now, not hours later
 
     rows = chosen_rows()
-    generate(rows)
+    if DATA.exists() and len(DATA.read_text().splitlines()) == len(rows):
+        print(f"[gen] reusing {DATA.name}", flush=True)
+    else:
+        generate(rows)
     answers = {d["idx"]: d["answers"] for d in map(json.loads, DATA.read_text().splitlines())}
     best = {name: train(name, lr, rows, answers) for name, lr in LRS.items()}
     winner = max(best, key=best.get)
