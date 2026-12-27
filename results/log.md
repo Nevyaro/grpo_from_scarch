@@ -19,3 +19,5 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | 2026-12-26 | grpo_main_step200 | Qwen2.5-1.5B + GRPO LoRA | val | fewshot | 500 | 83.8 [80.4, 87.0] | 83.8 [80.4, 87.0] | 99.4 | 0.6 | GRPO 300 steps, 4x8, lr 2e-5, KL 0.04, seed 0; best of 6 checkpoints picked on val (optimistic); not for resume |
 | 2026-12-26 | weak_reward_step100 | Qwen2.5-1.5B + GRPO LoRA | val | fewshot | 500 | 52.0 [47.6, 56.4] | 84.0 [80.8, 87.0] | 56.0 | 12.4 | DELIBERATELY WEAK reward (gold anywhere), KL 0, lr 5e-5, 100 steps; reward-hacking demo only, not for resume |
 | 2026-12-26 | grpo_main_lr5e5_step250 | Qwen2.5-1.5B + GRPO LoRA | val | fewshot | 500 | 84.2 | - | 99.8 | - | GRPO 300 steps, lr 5e-5, KL 0.04, seed 0; best of 6 checkpoints picked on val; chosen as main; not for resume |
+| 2026-12-27 | sft_lr5e5_step250 | Qwen2.5-1.5B + SFT LoRA | val | fewshot | 500 | 71.8 | 71.8 | 99.6 | 0.2 | SFT 300 steps, lr 5e-5, seed 0; best checkpoint picked on val; not for resume |
+| 2026-12-27 | sft_lr2e5_step300 | Qwen2.5-1.5B + SFT LoRA | val | fewshot | 500 | 70.2 | 70.2 | 99.6 | 0.4 | SFT 300 steps, lr 2e-5; best was 71.0 at step 250; not for resume |

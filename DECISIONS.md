@@ -109,3 +109,9 @@ comparison with it. Whatever happens is reported, including "no exploit appeared
 Same base model, LoRA rank, training questions and order, 4 questions per step, 300 steps, validation every 50 steps, best kept.
 Two learning rates (2e-5, 5e-5), as GRPO had; the better one on validation is used. Target: the GSM8K solution in our format.
 **Not equal:** SFT reads human solutions; GRPO only reads final answers but generates 32 answers per step, so it uses far more GPU time.
+
+## D17. Frozen before the test run (2026-12-27)
+GRPO model: `main_lr5e5`, step 250 (validation 84.2). SFT model: `sft_lr5e5`, step 250 (71.8). Both chosen on validation only.
+Same prompts, token limits and greedy decoding as the base runs. No setting changes after test numbers are seen.
+**SFT observation:** both SFT runs stayed below the base model on validation (best 71.8 and 71.0 vs 75.0). Format was normal.
+Some lost questions show short solutions that skip a step. The cause was not tested.
