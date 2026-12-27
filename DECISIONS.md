@@ -115,3 +115,8 @@ GRPO model: `main_lr5e5`, step 250 (validation 84.2). SFT model: `sft_lr5e5`, st
 Same prompts, token limits and greedy decoding as the base runs. No setting changes after test numbers are seen.
 **SFT observation:** both SFT runs stayed below the base model on validation (best 71.8 and 71.0 vs 75.0). Format was normal.
 Some lost questions show short solutions that skip a step. The cause was not tested.
+
+## D18. SFT on the base model's own correct answers (2026-12-27)
+The first SFT run used GSM8K's human solutions, which is not what the roadmap specified. `grpo/sft_rs.py` adds the specified one:
+matched to GRPO by answers generated (9600, same 1200 questions), same LoRA, 300 updates, two learning rates, chosen on validation.
+**Order matters:** it was added AFTER the GRPO test numbers were seen. GRPO was not changed. Both SFT results are reported.

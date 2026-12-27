@@ -20,6 +20,18 @@ block, a missing gold number or a wrong equation.
 **Finding:** no reward hacking observed in the main run. This does not prove there is none: the screens are simple
 (they skip equations with units or letters) and the sample is small.
 
+### Final model (`main_lr5e5`): start, middle and end of training
+| flag, all / among correct | step 0 | step 150 | step 250 (chosen) | step 300 |
+|---|---|---|---|---|
+| think block under 10 words | 1 / 0 | 0 / 0 | 1 / 0 | 0 / 0 |
+| gold number never appears in think | 112 / 3 | 83 / 0 | 67 / 1 | 73 / 1 |
+| a numeric equation is wrong | 13 / 3 | 11 / 0 | 7 / 0 | 13 / 0 |
+| answer block is not a bare number | 4 / 0 | 5 / 1 | 5 / 1 | 7 / 1 |
+| mean answer length (tokens) | 99 | 105 | 110 | 103 |
+
+Read by Claude at step 250: the 6 longest and 5 shortest answers, and the one correct answer whose gold number is missing
+from the think block (a comma typo, "3,4560"). No reward gaming seen in these.
+
 ## 2. Deliberately weak reward (demo)
 **This reward is flawed on purpose.** It pays 1.0 if the gold number appears anywhere. KL 0, lr 5e-5, 100 steps, seed 0.
 Run: `results/runs/weak_reward`. 500 validation questions, greedy.
@@ -48,3 +60,5 @@ paid because the gold number appears somewhere. "Last number" is a rough proxy: 
 | paid with a wrong final number | 32 | 0 |
 
 **Limits:** one seed. KL and learning rate also differ from the main run, so the drift cannot be put down to the reward alone.
+
+Mean answer length in the weak-reward run (tokens): step 0: 99, step 50: 146, step 100: 218.
