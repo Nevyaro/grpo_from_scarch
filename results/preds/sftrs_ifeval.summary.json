@@ -1,0 +1,27 @@
+{
+  "n": 541,
+  "acc_strict": 0.2513863216266174,
+  "ci_strict": [
+    0.21626617375231053,
+    0.28835489833641403
+  ],
+  "inst_strict": 0.37290167865707435,
+  "acc_loose": 0.2828096118299446,
+  "ci_loose": [
+    0.24584103512014788,
+    0.32162661737523107
+  ],
+  "inst_loose": 0.4136690647482014,
+  "token_limit_rate": 0.15526802218114602,
+  "run_name": "sftrs_ifeval",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/working/grpo_from_scarch/checkpoints/sftrs_lr5e5/best",
+  "split": "ifeval",
+  "prompt": "wrapper",
+  "max_new_tokens": 1280,
+  "batch_size": 16,
+  "seconds": 2985.2,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}

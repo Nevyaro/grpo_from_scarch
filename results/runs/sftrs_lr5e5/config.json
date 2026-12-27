@@ -1,0 +1,7 @@
+{
+  "lr": 5e-05,
+  "steps": 300,
+  "seed": 0,
+  "generated": 9600,
+  "kept": 5216
+}

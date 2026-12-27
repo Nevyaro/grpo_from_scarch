@@ -1,0 +1,28 @@
+{
+  "n": 1319,
+  "acc_strict": 0.6588324488248674,
+  "ci_strict": [
+    0.6330553449583017,
+    0.6838514025777104
+  ],
+  "acc_lenient": 0.6603487490523123,
+  "ci_lenient": [
+    0.6345716451857468,
+    0.6853677028051555
+  ],
+  "format_rate": 0.9954510993176648,
+  "token_limit_rate": 0.004548900682335102,
+  "mean_new_tokens": 103.18119787717968,
+  "run_name": "sftrs_test_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/kaggle/working/grpo_from_scarch/checkpoints/sftrs_lr5e5/best",
+  "split": "test",
+  "prompt": "fewshot",
+  "max_new_tokens": 400,
+  "batch_size": 32,
+  "seconds": 928.4,
+  "new_tokens_per_second": 146.6,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}
