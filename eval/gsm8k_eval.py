@@ -78,7 +78,7 @@ def fmt_acc(s: dict, name: str) -> str:
 
 
 # ---------------------------------------------------------------- generation (needs GPU)
-def load_model(model_name: str):
+def load_model(model_name: str, adapter: str = None):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -87,6 +87,11 @@ def load_model(model_name: str):
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(model_name, dtype=torch.float16).to("cuda")
+    if adapter:
+        from peft import PeftModel
+
+        model = PeftModel.from_pretrained(model, adapter)
+        print(f"[eval] loaded adapter {adapter}")
     model.eval()
     return model, tok
 
@@ -150,6 +155,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="only the first N questions (smoke tests)")
     ap.add_argument("--batch-size", type=int, default=32)
     ap.add_argument("--max-new-tokens", type=int, default=400)
+    ap.add_argument("--adapter", default=None, help="folder with trained LoRA weights")
     ap.add_argument("--run-name", required=True)
     ap.add_argument("--show", type=int, default=5, help="print this many samples for hand-checking")
     ap.add_argument("--log", action="store_true", help="append a row to results/log.md")
@@ -167,7 +173,7 @@ def main():
     import torch
     import transformers
 
-    model, tok = load_model(args.model)
+    model, tok = load_model(args.model, args.adapter)
     t0 = time.time()
     results = generate_all(prompts, model, tok, args.batch_size, args.max_new_tokens)
     elapsed = time.time() - t0
@@ -178,7 +184,7 @@ def main():
     summary = summarise(df)
     summary.update(
         run_name=args.run_name,
-        model=args.model,
+        model=args.model, adapter=args.adapter,
         split=args.split,
         prompt=args.prompt,
         max_new_tokens=args.max_new_tokens,
@@ -208,7 +214,7 @@ def main():
         print(r["completion"][:700])
 
     row = (
-        f"| {date.today()} | {args.run_name} | {args.model} | {args.split} | {args.prompt} | {summary['n']} "
+        f"| {date.today()} | {args.run_name} | {args.model}{' + ' + args.adapter if args.adapter else ''} | {args.split} | {args.prompt} | {summary['n']} "
         f"| {fmt_acc(summary, 'strict')} | {fmt_acc(summary, 'lenient')} "
         f"| {pct(summary['format_rate'])} | {pct(summary['token_limit_rate'])} "
         f"| greedy, max_new_tokens={args.max_new_tokens}, fp16, batch {args.batch_size} |"

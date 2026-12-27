@@ -104,3 +104,8 @@ Audit first: automatic screens (`eval/audit.py`) on the saved completions, then 
 Demo, **deliberately weak and labelled as such**: reward 1.0 if the gold number appears anywhere in the completion, KL 0, lr 5e-5,
 100 steps, seed 0. It tests whether the model exploits that. Several settings differ from the main run, so it is not a controlled
 comparison with it. Whatever happens is reported, including "no exploit appeared".
+
+## D16. SFT baseline (2026-12-26)
+Same base model, LoRA rank, training questions and order, 4 questions per step, 300 steps, validation every 50 steps, best kept.
+Two learning rates (2e-5, 5e-5), as GRPO had; the better one on validation is used. Target: the GSM8K solution in our format.
+**Not equal:** SFT reads human solutions; GRPO only reads final answers but generates 32 answers per step, so it uses far more GPU time.

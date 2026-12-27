@@ -52,6 +52,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--max-new-tokens", type=int, default=1024)
+    ap.add_argument("--adapter", default=None, help="folder with trained LoRA weights")
     ap.add_argument("--run-name", required=True)
     ap.add_argument("--show", type=int, default=5)
     ap.add_argument("--log", action="store_true")
@@ -65,7 +66,7 @@ def main():
     import torch
     import transformers
 
-    model, tok = load_model(args.model)
+    model, tok = load_model(args.model, args.adapter)
     t0 = time.time()
     results = generate_all([build(r["question"]) for r in rows], model, tok, args.batch_size, args.max_new_tokens)
     elapsed = time.time() - t0
@@ -74,7 +75,7 @@ def main():
     df = pd.DataFrame([score_one(r, t, n, args.max_new_tokens) for r, (t, n) in zip(rows, results)])
     summary = summarise(df)
     summary.update(
-        run_name=args.run_name, model=args.model, split="math500", prompt=args.prompt,
+        run_name=args.run_name, model=args.model, adapter=args.adapter, split="math500", prompt=args.prompt,
         max_new_tokens=args.max_new_tokens, batch_size=args.batch_size, seconds=round(elapsed, 1),
         torch=torch.__version__, transformers=transformers.__version__, gpu=torch.cuda.get_device_name(0),
     )
@@ -88,7 +89,7 @@ def main():
         print(r["completion"][-500:])
 
     row = (
-        f"| {date.today()} | {args.run_name} | {args.model} | math500 | {args.prompt} | {summary['n']} "
+        f"| {date.today()} | {args.run_name} | {args.model}{' + ' + args.adapter if args.adapter else ''} | math500 | {args.prompt} | {summary['n']} "
         f"| {fmt_acc(summary, 'strict')} | {fmt_acc(summary, 'lenient')} "
         f"| {pct(summary['format_rate'])} | {pct(summary['token_limit_rate'])} "
         f"| greedy, max_new_tokens={args.max_new_tokens}, fp16, batch {args.batch_size}, math-verify |"

@@ -72,6 +72,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--max-new-tokens", type=int, default=1280)
+    ap.add_argument("--adapter", default=None, help="folder with trained LoRA weights")
     ap.add_argument("--run-name", required=True)
     ap.add_argument("--show", type=int, default=0)
     ap.add_argument("--log", action="store_true")
@@ -90,14 +91,14 @@ def main():
     import torch
     import transformers
 
-    model, tok = load_model(args.model)
+    model, tok = load_model(args.model, args.adapter)
     t0 = time.time()
     results = generate_all([build_prompt(d["prompt"]) for d in docs], model, tok, args.batch_size, args.max_new_tokens)
     elapsed = time.time() - t0
 
     df = pd.DataFrame([score_one(d, t, n, args.max_new_tokens) for d, (t, n) in zip(docs, results)])
     s = summarise(df)
-    s.update(run_name=args.run_name, model=args.model, split="ifeval", prompt="wrapper",
+    s.update(run_name=args.run_name, model=args.model, adapter=args.adapter, split="ifeval", prompt="wrapper",
              max_new_tokens=args.max_new_tokens, batch_size=args.batch_size, seconds=round(elapsed, 1),
              torch=torch.__version__, transformers=transformers.__version__, gpu=torch.cuda.get_device_name(0))
     out = REPO / "results" / "preds"
@@ -111,7 +112,7 @@ def main():
         print("SAID:", r["completion"][:400])
 
     row = (
-        f"| {date.today()} | {args.run_name} | {args.model} | ifeval | wrapper | {s['n']} "
+        f"| {date.today()} | {args.run_name} | {args.model}{' + ' + args.adapter if args.adapter else ''} | ifeval | wrapper | {s['n']} "
         f"| {fmt(s, 'strict')} | {fmt(s, 'loose')} | - | {pct(s['token_limit_rate'])} "
         f"| greedy, max_new_tokens={args.max_new_tokens}, fp16, batch {args.batch_size}, "
         f"inst-level {pct(s['inst_strict'])}/{pct(s['inst_loose'])} |"
