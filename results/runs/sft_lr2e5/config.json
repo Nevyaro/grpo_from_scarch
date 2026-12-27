@@ -1,0 +1,10 @@
+{
+  "run_name": "sft_lr2e5",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "lr": 2e-05,
+  "steps": 300,
+  "questions": 4,
+  "lora_rank": 32,
+  "val_every": 50,
+  "seed": 0
+}
