@@ -3,6 +3,7 @@
   Smoke run    : python -m grpo.train --run-name smoke --overfit 16 --steps 3
   Overfit test : python -m grpo.train --run-name overfit16 --overfit 16 --steps 50 --lr 5e-5
   Main run     : python -m grpo.train --run-name main --steps 300 --lr 2e-5 --val-every 50
+  With backup  : add --hub grpo-v2-backup (private repo). After a lost session, repeat with --resume.
 """
 import argparse
 import json
@@ -12,6 +13,7 @@ from pathlib import Path
 
 import torch
 
+from grpo.backup import Backup
 from grpo.data import REPO, load_gsm8k
 from grpo.policy import load_policy, rollout
 from grpo.prompt import build_fewshot_prompt
@@ -41,6 +43,25 @@ def pick_informative(model, tok, rows, wanted, group_size, max_new_tokens):
     return picked
 
 
+def rng_state():
+    cuda = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else []
+    return {"python": random.getstate(), "torch": torch.get_rng_state(), "cuda": cuda}
+
+
+def set_rng_state(state):
+    random.setstate(state["python"])
+    torch.set_rng_state(state["torch"])
+    if state["cuda"] and torch.cuda.is_available():
+        torch.cuda.set_rng_state_all(state["cuda"])
+
+
+def keep_up_to(path, step):
+    """Drop log rows written after the saved step, so a resumed run does not list a step twice."""
+    if path.exists():
+        rows = [line for line in path.read_text().splitlines() if json.loads(line)["step"] <= step]
+        path.write_text("".join(line + "\n" for line in rows))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run-name", required=True)
@@ -63,6 +84,7 @@ def main():
     ap.add_argument("--val-size", type=int, default=500)
     ap.add_argument("--max-hours", type=float, default=11.0, help="save and stop before the session limit")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--hub", help="name of a private Hugging Face repo to back the run up to")
     args = ap.parse_args()
 
     random.seed(args.seed)
@@ -71,7 +93,11 @@ def main():
     ckpt = REPO / "checkpoints" / args.run_name
     run.mkdir(parents=True, exist_ok=True)
 
-    state = torch.load(ckpt / "state.pt", weights_only=False) if args.resume else None
+    hub = Backup(args.hub, args.run_name) if args.hub else None
+    if args.resume and hub and not (ckpt / "state.pt").exists():
+        hub.download(ckpt, run)
+
+    state = torch.load(ckpt / "state.pt", map_location="cpu", weights_only=False) if args.resume else None
     model, tok = load_policy(args.model, args.lora_rank, adapter_dir=ckpt if args.resume else None)
     optimizer = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=args.lr, weight_decay=0.0)
     scaler = torch.amp.GradScaler("cuda")
@@ -83,6 +109,8 @@ def main():
         optimizer.load_state_dict(state["optimizer"])
         scaler.load_state_dict(state["scaler"])
         start, rows = state["step"], state["rows"]
+        for name in ("log.jsonl", "val.jsonl"):
+            keep_up_to(run / name, start)
     elif args.overfit:
         rows = pick_informative(model, tok, rows, args.overfit, args.group_size, args.max_new_tokens)
     (run / "config.json").write_text(json.dumps(vars(args), indent=2))
@@ -111,6 +139,8 @@ def main():
     if args.val_every and start == 0:
         run_validation(0)  # before any update: should match the baseline
 
+    if state and "rng" in state:
+        set_rng_state(state["rng"])  # same random draws as a run that never stopped
     began = time.time()
     for step in range(start, args.steps):
         t0 = time.time()
@@ -129,16 +159,19 @@ def main():
 
         out_of_time = time.time() - began > args.max_hours * 3600
         last = step + 1 == args.steps or out_of_time
-        if (step + 1) % args.save_every == 0 or last:
+        saved = (step + 1) % args.save_every == 0 or last
+        if saved:
             model.save_pretrained(ckpt)
             torch.save({"step": step + 1, "optimizer": optimizer.state_dict(), "scaler": scaler.state_dict(),
-                        "rows": rows}, ckpt / "state.pt")
+                        "rows": rows, "rng": rng_state()}, ckpt / "state.pt")
             with open(run / "samples.txt", "a") as f:
                 for text, gold, r in samples[:10]:
                     f.write(f"\n--- step {step + 1}  gold={gold}  reward={r}\n{text}\n")
 
         if args.val_every and ((step + 1) % args.val_every == 0 or last):
             run_validation(step + 1)
+        if hub and saved:
+            hub.upload(ckpt, run)
         if out_of_time:
             print(f"time limit reached at step {step + 1}; rerun with --resume to continue")
             break

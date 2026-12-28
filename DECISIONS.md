@@ -126,3 +126,9 @@ matched to GRPO by answers generated (9600, same 1200 questions), same LoRA, 300
 - Published: the LoRA adapter only, no merged model.
 - Weights and Biases report (in the roadmap): skipped, because account login was disabled. Training curves are in `results/runs/main_lr5e5/curves.png`.
 - Phase 7 (optional) was skipped, so there is no ablation table.
+
+## D20. V2 (2026-12-28)
+V1 updated once per batch, so the probability ratio was 1 and clipping never acted: the update was the group-standardised
+advantage gradient (REINFORCE with a group baseline) plus the KL penalty. V2 tests several updates per batch, and every
+ablation left over from V1. Choices are made on validation only; a change counts if its paired 95% interval against the
+V1 setting is above 0. Runs are backed up with `--hub` and can be resumed with `--resume`.
