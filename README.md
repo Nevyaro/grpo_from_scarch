@@ -95,7 +95,3 @@ results/    log.md, preds/ (per-question predictions), runs/ (training logs)
 data/       frozen train/validation split
 DECISIONS.md   every choice and why
 ```
-
-## How this was built
-Most of the code in this repository was written with Claude (Anthropic). I directed the work, chose and recorded the
-decisions in `DECISIONS.md`, ran every experiment on Kaggle, and every number in `results/log.md` is one I measured.
