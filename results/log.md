@@ -39,3 +39,5 @@ Accuracy is shown as `percent [95% bootstrap CI]`. "strict" = number inside `<an
 | SFT (own correct answers) to GRPO | +7.4 [+5.1, +9.6] | +3.2 [-0.2, +6.4] | -0.7 [-2.6, +1.1] |
 
 lm-evaluation-harness, first 400 GSM8K test questions: base 60.8, GRPO 66.0.
+| 2026-12-28 | base_svamp | Qwen/Qwen2.5-1.5B | svamp | fewshot | 1000 | 71.7 [68.9, 74.5] | 71.7 [68.9, 74.5] | 100.0 | 0.0 | greedy, max_new_tokens=400, fp16, batch 32 |
+| 2026-12-28 | v1_svamp | Qwen/Qwen2.5-1.5B + Nevyaro/qwen2.5-1.5b-gsm8k-grpo-lora | svamp | fewshot | 1000 | 78.2 [75.6, 80.7] | 78.2 [75.6, 80.7] | 100.0 | 0.0 | greedy, max_new_tokens=400, fp16, batch 32 |
