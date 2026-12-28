@@ -29,7 +29,7 @@ from grpo.answers import (
     is_correct,
     truncate_completion,
 )
-from grpo.data import load_gsm8k
+from grpo.data import load_gsm8k, load_svamp
 from grpo.prompt import build_fewshot_prompt, build_prompt
 
 REPO = Path(__file__).resolve().parents[1]
@@ -150,7 +150,7 @@ def generate_all(prompts, model, tok, batch_size: int, max_new_tokens: int):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen/Qwen2.5-1.5B")
-    ap.add_argument("--split", choices=["val", "test"], default="val")
+    ap.add_argument("--split", choices=["val", "test", "svamp"], default="val")
     ap.add_argument("--prompt", choices=["zero", "fewshot"], default="zero")
     ap.add_argument("--limit", type=int, default=0, help="only the first N questions (smoke tests)")
     ap.add_argument("--batch-size", type=int, default=32)
@@ -161,7 +161,7 @@ def main():
     ap.add_argument("--log", action="store_true", help="append a row to results/log.md")
     args = ap.parse_args()
 
-    rows = load_gsm8k(args.split)
+    rows = load_svamp() if args.split == "svamp" else load_gsm8k(args.split)
     if args.limit:
         rows = rows[: args.limit]
     build = build_fewshot_prompt if args.prompt == "fewshot" else build_prompt

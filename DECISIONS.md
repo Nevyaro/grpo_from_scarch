@@ -132,3 +132,13 @@ V1 updated once per batch, so the probability ratio was 1 and clipping never act
 advantage gradient (REINFORCE with a group baseline) plus the KL penalty. V2 tests several updates per batch, and every
 ablation left over from V1. Choices are made on validation only; a change counts if its paired 95% interval against the
 V1 setting is above 0. Runs are backed up with `--hub` and can be resumed with `--resume`.
+
+## D21. V2 Phase 0 gate (2026-12-28)
+`resume_b` was stopped after step 10, the session was closed, and it was resumed from the Hugging Face backup to step 20.
+KL was 0.0127 at step 10 and 0.0138 at step 11 (a lost adapter would give about 0), so training continued from the saved model.
+Exact equality after resume is tested on CPU only. Two unbroken same-seed GPU runs (`resume_a`, `resume_b`) matched for
+steps 1 to 5 and differed from step 6, so GPU runs here are not exactly repeatable (likely float16 arithmetic; not tested).
+
+## D22. V2 unseen test set (2026-12-28)
+SVAMP, all 1000 questions, from its original repository (MIT), stored in `data/svamp.json`. Same few-shot prompt, greedy,
+400 tokens, strict scoring. Base and V1 are scored once now; V2 once at the end. Never used to choose a setting.

@@ -75,3 +75,17 @@ def load_gsm8k(split: str):
         )
     print(f"[data] split={split}: {len(rows)} questions")
     return rows
+
+
+def load_svamp(path: Path = REPO / "data" / "svamp.json"):
+    """SVAMP, 1000 word problems (github.com/arkilpatel/SVAMP, MIT, see data/SVAMP_LICENSE).
+    V2's unseen test set: never used to choose a setting. Body and question are joined by one fixed rule."""
+    rows = []
+    for ex in json.loads(path.read_text()):
+        body = ex["Body"].strip()
+        if not body.endswith((".", "?", "!", ",")):
+            body += "."
+        rows.append({"idx": int(ex["ID"].split("-")[1]), "question": f"{body} {ex['Question'].strip()}",
+                     "gold": float(ex["Answer"])})
+    print(f"[data] split=svamp: {len(rows)} questions")
+    return rows
