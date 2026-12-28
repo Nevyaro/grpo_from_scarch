@@ -142,3 +142,10 @@ steps 1 to 5 and differed from step 6, so GPU runs here are not exactly repeatab
 ## D22. V2 unseen test set (2026-12-28)
 SVAMP, all 1000 questions, from its original repository (MIT), stored in `data/svamp.json`. Same few-shot prompt, greedy,
 400 tokens, strict scoring. Base and V1 are scored once now; V2 once at the end. Never used to choose a setting.
+
+## D23. V2 Phase 2 rules (2026-12-28, fixed before any Phase 2 result)
+Every experiment is run; none is skipped. Screening: 150 steps, lr 5e-5, validation at steps 50, 100 and 150.
+Reference: `main_lr5e5` (same settings, seed 0), plus one run with seed 1 to show the noise between runs.
+A change is compared with the reference by the best of its three validation checkpoints, paired question by question;
+the step 150 values are reported too. E8 also reports how many questions it generated, since it samples more.
+All runs back up to the private repo `grpo-v2-backup`.

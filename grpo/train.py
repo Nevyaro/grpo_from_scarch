@@ -78,6 +78,10 @@ def main():
                     help="gold_anywhere is deliberately weak (Phase 5 demo only)")
     ap.add_argument("--kl-weight", type=float, default=0.04)
     ap.add_argument("--updates", type=int, default=1)
+    ap.add_argument("--no-std", action="store_true", help="E3: do not divide advantages by the group spread")
+    ap.add_argument("--average", choices=["per_answer", "per_token"], default="per_answer", help="E6")
+    ap.add_argument("--clip-high", type=float, help="E7: upper clip limit, e.g. 0.28 (needs --updates 2 or more)")
+    ap.add_argument("--drop-uniform", action="store_true", help="E8: replace all-right or all-wrong questions")
     ap.add_argument("--save-every", type=int, default=25)
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--val-every", type=int, default=0, help="0 = no validation")
@@ -141,13 +145,22 @@ def main():
 
     if state and "rng" in state:
         set_rng_state(state["rng"])  # same random draws as a run that never stopped
+    cursor = state.get("cursor", start * args.questions) if state else 0  # next training question
+
+    def next_batch(n):
+        nonlocal cursor
+        batch = [rows[(cursor + i) % len(rows)] for i in range(n)]
+        cursor += n
+        return [build_fewshot_prompt(r["question"]) for r in batch], [r["gold"] for r in batch]
+
     began = time.time()
     for step in range(start, args.steps):
         t0 = time.time()
-        batch = [rows[(step * args.questions + i) % len(rows)] for i in range(args.questions)]
+        prompts, golds = next_batch(args.questions)
         stats, samples = train_step(
-            model, tok, optimizer, scaler, [build_fewshot_prompt(r["question"]) for r in batch],
-            [r["gold"] for r in batch], group_size=args.group_size, micro_batch=args.micro_batch,
+            model, tok, optimizer, scaler, prompts, golds, group_size=args.group_size, micro_batch=args.micro_batch,
+            divide_by_std=not args.no_std, average=args.average, clip_high=args.clip_high,
+            next_batch=next_batch if args.drop_uniform else None,
             max_new_tokens=args.max_new_tokens, kl_weight=args.kl_weight, updates=args.updates,
             scorer=SCORERS[args.reward])
         stats.update(step=step + 1, seconds=round(time.time() - t0, 1),
@@ -155,7 +168,7 @@ def main():
         with open(run / "log.jsonl", "a") as f:
             f.write(json.dumps(stats) + "\n")
         print("step {step:>4}  reward {reward:.3f}  correct {correct:.2f}  zero-spread {zero_spread:.2f}  "
-              "kl {kl:.4f}  ratio {ratio:.3f}  len {length:.0f}  grad {grad_norm:.3f}  {seconds}s  {peak_gb}GB".format(**stats), flush=True)
+              "kl {kl:.4f}  ratio {ratio:.3f}  clip {clip_frac:.4f}  len {length:.0f}  grad {grad_norm:.3f}  {seconds}s  {peak_gb}GB".format(**stats), flush=True)
 
         out_of_time = time.time() - began > args.max_hours * 3600
         last = step + 1 == args.steps or out_of_time
@@ -163,7 +176,7 @@ def main():
         if saved:
             model.save_pretrained(ckpt)
             torch.save({"step": step + 1, "optimizer": optimizer.state_dict(), "scaler": scaler.state_dict(),
-                        "rows": rows, "rng": rng_state()}, ckpt / "state.pt")
+                        "rows": rows, "rng": rng_state(), "cursor": cursor}, ckpt / "state.pt")
             with open(run / "samples.txt", "a") as f:
                 for text, gold, r in samples[:10]:
                     f.write(f"\n--- step {step + 1}  gold={gold}  reward={r}\n{text}\n")

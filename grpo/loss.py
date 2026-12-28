@@ -13,7 +13,7 @@ import torch
 
 
 def grpo_loss(logp_new, logp_old, logp_ref, advantages, mask, clip=0.2, kl_weight=0.04,
-              average="per_answer", normaliser=None):
+              average="per_answer", normaliser=None, clip_high=None):
     """logp_*: [answers, tokens]. advantages: [answers]. mask: 1 where the model wrote the token.
 
     `normaliser` is used with gradient accumulation: the total number of answers (per_answer) or
@@ -21,9 +21,10 @@ def grpo_loss(logp_new, logp_old, logp_ref, advantages, mask, clip=0.2, kl_weigh
     Returns (loss, stats).
     """
     mask = mask.float()
+    upper = clip if clip_high is None else clip_high  # DAPO raises only the upper limit
     ratio = torch.exp(logp_new - logp_old)
     adv = advantages[:, None]
-    objective = torch.min(ratio * adv, torch.clamp(ratio, 1 - clip, 1 + clip) * adv)
+    objective = torch.min(ratio * adv, torch.clamp(ratio, 1 - clip, 1 + upper) * adv)
     d = logp_ref - logp_new
     kl = torch.exp(d) - d - 1
     per_token = -(objective - kl_weight * kl) * mask
@@ -40,7 +41,7 @@ def grpo_loss(logp_new, logp_old, logp_ref, advantages, mask, clip=0.2, kl_weigh
         n = mask.sum().clamp(min=1)
         stats = {
             "kl": float((kl * mask).sum() / n),
-            "clip_frac": float((((ratio - 1).abs() > clip).float() * mask).sum() / n),
+            "clip_frac": float((((ratio < 1 - clip) | (ratio > 1 + upper)).float() * mask).sum() / n),
             "ratio": float((ratio * mask).sum() / n),
         }
     return loss, stats

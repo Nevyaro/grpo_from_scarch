@@ -2,6 +2,7 @@
 import os
 import shutil
 import tempfile
+import time
 from pathlib import Path
 
 
@@ -22,16 +23,27 @@ class Backup:
         self.api = HfApi(token=_token())
         self.repo = f"{self.api.whoami()['name']}/{repo_name}"
         self.run = run_name
-        self.api.create_repo(self.repo, private=True, exist_ok=True)
-        self.api.upload_file(path_or_fileobj=b"ok\n", path_in_repo=f"{run_name}/started.txt", repo_id=self.repo)
+        self._retry(lambda: self.api.create_repo(self.repo, private=True, exist_ok=True))
+        self._retry(lambda: self.api.upload_file(path_or_fileobj=b"ok\n", path_in_repo=f"{run_name}/started.txt",
+                                                 repo_id=self.repo))
+
+    def _retry(self, send, tries=5, wait=10):
+        """Two runs writing to one repo can collide; wait a little and send again."""
+        for attempt in range(1, tries + 1):
+            try:
+                return send()
+            except Exception:
+                if attempt == tries:
+                    raise
+                time.sleep(wait * attempt)
 
     def upload(self, ckpt: Path, results: Path) -> bool:
         """A failed upload is printed, not raised: training goes on and the next save tries again."""
         try:
             for folder, part in ((ckpt, "ckpt"), (results, "results")):
                 if folder.exists():
-                    self.api.upload_folder(repo_id=self.repo, folder_path=str(folder),
-                                           path_in_repo=f"{self.run}/{part}")
+                    self._retry(lambda: self.api.upload_folder(repo_id=self.repo, folder_path=str(folder),
+                                                               path_in_repo=f"{self.run}/{part}"))
             print(f"[backup] uploaded to {self.repo}/{self.run}", flush=True)
             return True
         except Exception as e:
