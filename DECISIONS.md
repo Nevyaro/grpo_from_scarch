@@ -154,3 +154,8 @@ All runs back up to the private repo `grpo-v2-backup`.
 By best checkpoint, no change's 95% interval is above 0, so there is no proven winner.
 E8 goes to 300 steps with seeds 0, 1, 2 (its step 150 interval is above 0; chosen after seeing results).
 E9 (seed 0) is extended to 300 steps (highest single checkpoint). The TRL comparison follows.
+
+## D25. Phase 3B (2026-12-29, before these results)
+TRL GRPOTrainer 1.21.0 repeats the reference setting (seed 0). Known difference: TRL divides by the
+sample standard deviation of a group (n-1); ours uses the population one (n).
+The reference also gets seeds 1 and 2 at 300 steps, to compare three seeds with E8's three.
