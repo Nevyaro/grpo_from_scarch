@@ -159,3 +159,8 @@ E9 (seed 0) is extended to 300 steps (highest single checkpoint). The TRL compar
 TRL GRPOTrainer 1.21.0 repeats the reference setting (seed 0). Known difference: TRL divides by the
 sample standard deviation of a group (n-1); ours uses the population one (n).
 The reference also gets seeds 1 and 2 at 300 steps, to compare three seeds with E8's three.
+
+## D26. Phase 4 plan (2026-12-30, before any V2 test score)
+Phase 3: E8 beats the reference on validation (three seeds each). E8 goes to the final test.
+For each E8 seed, take its best validation checkpoint. Score it on SVAMP, GSM8K test (second look),
+MATH-500 and IFEval. Report the mean of the three seeds, with paired intervals against base and V1.
