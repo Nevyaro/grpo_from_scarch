@@ -149,3 +149,8 @@ Reference: `main_lr5e5` (same settings, seed 0), plus one run with seed 1 to sho
 A change is compared with the reference by the best of its three validation checkpoints, paired question by question;
 the step 150 values are reported too. E8 also reports how many questions it generated, since it samples more.
 All runs back up to the private repo `grpo-v2-backup`.
+
+## D24. Phase 3 candidates (2026-12-29, after seeing Phase 2)
+By best checkpoint, no change's 95% interval is above 0, so there is no proven winner.
+E8 goes to 300 steps with seeds 0, 1, 2 (its step 150 interval is above 0; chosen after seeing results).
+E9 (seed 0) is extended to 300 steps (highest single checkpoint). The TRL comparison follows.
