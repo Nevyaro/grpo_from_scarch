@@ -169,3 +169,7 @@ MATH-500 and IFEval. Report the mean of the three seeds, with paired intervals a
 The three E8 seeds did not beat V1 on test: GSM8K 71.5 vs 73.2 (-1.7 [-3.4, -0.1]), no clear
 difference on SVAMP, MATH-500 and IFEval. The validation gain did not carry over.
 V1 stays the released model. No setting is changed after seeing the test scores.
+
+## D28. Faster rollouts (2026-12-30)
+vLLM with compilation on halved rollout time in a benchmark (21.8 s to 10.8 s per batch, results/vllm_bench.md).
+The training loop keeps Hugging Face generate; no training result depends on vLLM.

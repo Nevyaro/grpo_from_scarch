@@ -104,7 +104,8 @@ differed in that run. Details: [`results/reward_hacking.md`](results/reward_hack
    uses closed those two gaps.
 3. **Save work outside the session.** Upload checkpoints as training runs, not after it ends.
 
-**Next:** faster rollouts.
+**Faster rollouts:** in a benchmark, vLLM took 10.8 s per batch against 21.8 s for Hugging Face `generate`
+([`results/vllm_bench.md`](results/vllm_bench.md)). It is not yet part of the training loop.
 
 ## Reproduce
 ```bash

@@ -41,7 +41,7 @@ def run():
         prompts = json.load(f)["prompts"]
     lora = LoRARequest("v1", 1, snapshot_download(ADAPTER))
     llm = LLM(model=MODEL, dtype="float16", enable_lora=True, max_lora_rank=32, max_model_len=1536,
-              gpu_memory_utilization=0.85, enforce_eager=True)
+              gpu_memory_utilization=0.85, enforce_eager=False)
 
     def params(**kw):
         return SamplingParams(max_tokens=400, stop=STOP, include_stop_str_in_output=True, **kw)
