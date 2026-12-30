@@ -1,7 +1,7 @@
-# Kaggle already has torch and transformers; versions used are recorded in every run summary.
-# Pin exact versions when the project ships (Phase 8).
-torch
-transformers
+# torch and transformers are pinned to the versions recorded in the run summaries. Other versions were not recorded.
+# trl_compare.py used: trl==1.21.0 transformers==5.27.1 peft==0.22.0 accelerate==1.16.0
+torch==2.11.0
+transformers==5.20.2
 datasets
 numpy
 pandas
