@@ -53,6 +53,8 @@ Full tables: [`results/v2.md`](results/v2.md), rebuilt from saved files by `pyth
 
 ![V1 and V2](results/v2.png)
 
+Training curves of the saved runs: [Trackio dashboard](https://huggingface.co/spaces/Nevyaro/grpo-curves).
+
 - **Screening** ([`results/ablations.md`](results/ablations.md)): 150 steps, one seed per change. By best checkpoint,
   no change was clearly better than the V1 setting.
 - **Several updates per batch:** with 2 and 4 updates, clipping acted on 0.2% and 3.4% of tokens on average. Best
@@ -110,6 +112,7 @@ pip install -r requirements.txt
 python -m pytest -q                      # no GPU needed
 python -m eval.phase6_report             # rebuilds the V1 table and plot from saved predictions
 python -m eval.v2_report                 # rebuilds the V2 table and plot
+python -m eval.publish_curves            # training curves in Trackio (needs: pip install trackio==0.47.1)
 python -m grpo.train --run-name my_run --steps 300 --lr 5e-5 --val-every 50   # T4, several hours
 python -m eval.gsm8k_eval --split test --prompt fewshot --run-name my_test --adapter checkpoints/my_run/best
 ```
