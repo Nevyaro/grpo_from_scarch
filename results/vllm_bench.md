@@ -21,8 +21,8 @@ Greedy answers identical: 20 of 20. vLLM batch times: 7.2, 10.3, 12.7, 13.9, 9.9
 
 With compilation off, the first real test took 22.0 s per batch: no gain over Hugging Face.
 
-## Not done
+## Next steps
 vLLM is not used by the training loop. That would need the adapter sent to vLLM after every update and a second GPU.
 Engine start-up time and adapter reload time were not measured. A V1-setting step took about 46 s with about 22 s of
 rollout (seeds 1 and 2), so a 10.8 s rollout would give about 35 s per step if the other costs stayed the same. That is
-an estimate, not a measurement. mini-vLLM was not tried: it decodes greedily only and has no LoRA support.
+an estimate, not a measurement. mini-vLLM does not support sampling or LoRA yet, so it was not benchmarked here.

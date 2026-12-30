@@ -56,8 +56,8 @@ print(tok.decode(out[0, x.input_ids.shape[1]:], skip_special_tokens=True))
 ```
 
 ## Limitations
-This adapter is one training run. Trained only on grade-school math word problems. It can give wrong reasoning and
-wrong answers. PPO-style clipping never acted (one update per batch). Not evaluated for safety.
+The released adapter comes from a single training run. Trained only on grade-school math word problems. It can give wrong reasoning and
+wrong answers. It uses one update per batch, so PPO-style clipping is inactive. Not evaluated for safety.
 
 ## License
 The base model is released under Apache-2.0. GSM8K is the training dataset.

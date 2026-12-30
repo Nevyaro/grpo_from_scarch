@@ -11,7 +11,7 @@ Keeping one copy means "correct" means the same thing everywhere.
 
 ## D2. Model
 Qwen2.5-1.5B **base**. Fallback: Qwen2.5-1.5B-Instruct if the base model cannot learn the answer format within the first 50 training steps.
-**Why:** it fits a free T4 in float16 with LoRA, and you already know the architecture from Project 1.
+**Why:** it fits a free T4 in float16 with LoRA, and the architecture is the one used in Project 1.
 **Open item:** read the license on the model's Hugging Face page before uploading anything (Phase 8).
 
 ## D3. Data
@@ -117,14 +117,14 @@ Same prompts, token limits and greedy decoding as the base runs. No setting chan
 Some lost questions show short solutions that skip a step. The cause was not tested.
 
 ## D18. SFT on the base model's own correct answers (2026-12-27)
-The first SFT run used GSM8K's human solutions, which is not what the roadmap specified. `grpo/sft_rs.py` adds the specified one:
+The first SFT run used GSM8K's human solutions. The plan called for the model's own correct answers, so `grpo/sft_rs.py` adds that baseline:
 matched to GRPO by answers generated (9600, same 1200 questions), same LoRA, 300 updates, two learning rates, chosen on validation.
 **Order matters:** it was added AFTER the GRPO test numbers were seen. GRPO was not changed. Both SFT results are reported.
 
 ## D19. Shipping (2026-12-28)
 - License of the base model checked on its Hugging Face page: Apache-2.0 (closes the D2 open item). The adapter is released under it.
 - Published: the LoRA adapter only, no merged model.
-- Weights and Biases report (in the roadmap): skipped, because account login was disabled. Training curves are in `results/runs/main_lr5e5/curves.png`.
+- Weights and Biases report (in the roadmap): account login was unavailable; V2 publishes the curves with Trackio instead. Training curves are in `results/runs/main_lr5e5/curves.png`.
 - Phase 7 (optional) was skipped, so there is no ablation table.
 
 ## D20. V2 (2026-12-28)

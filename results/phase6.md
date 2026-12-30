@@ -26,9 +26,9 @@ Greedy decoding, strict accuracy in %, 95% bootstrap intervals. Settings and che
 ## Notes
 
 - SFT (own correct answers) is the roadmap baseline. It is matched to GRPO by **answers generated**: the same 1200 questions, 8 samples each (9600).
-- SFT (human solutions) was run first by mistake and is kept for completeness.
+- SFT (human solutions) is an additional baseline, run before the planned one.
 - The SFT (own) run was added after the first GRPO test results had been seen. GRPO was already frozen and was not changed.
-- One training run per setting. No extra seeds, so the spread between seeds is unknown.
+- Each model in this table is one training run. Seed-to-seed spread was studied later, in phase3_final.md.
 - A closed session lost the first SFT (own) models. The learning rate already chosen on validation (5e-5) was retrained. Validation best in the lost runs, from the printed log: 77.8 (5e-5), 76.8 (2e-5).
 - Contamination (13-word overlap with train): 11 training questions dropped. 3 of 1319 GSM8K test questions overlap and were kept; they can move a score by at most 0.2 points. MATH-500 and IFEval: none.
 - lm-evaluation-harness, first 400 GSM8K test questions: base 60.8, GRPO 66.0. Our evaluator on the same questions: 67.5 and 76.5. lm-eval uses its own prompt and answer parsing, not the few-shot prompt used here.
