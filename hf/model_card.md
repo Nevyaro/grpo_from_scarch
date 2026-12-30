@@ -24,6 +24,12 @@ on GSM8K with an exact-match reward. Code, predictions and limits: https://githu
 | GSM8K test | 64.5 | 73.2 | +8.7 [+6.4, +11.1] |
 | MATH-500 | 34.4 | 40.4 | +6.0 [+2.6, +9.4] |
 | IFEval | 26.1 | 24.4 | -1.7 [-3.7, +0.4] (no clear change) |
+| SVAMP | 71.7 | 78.2 | +6.5 [+4.1, +8.9] |
+
+## Later experiments
+A follow-up (replacing questions whose sampled answers were all right or all wrong; 3 seeds) raised best-checkpoint
+validation accuracy from 83.6 to 85.7 (3 seeds each) but did not beat this adapter on test (GSM8K 71.5 against 73.2).
+This adapter therefore remains the released one. Details are in the code repository under `results/v2.md`.
 
 ## Settings
 LoRA rank 32, 300 steps, 4 questions x 8 answers, temperature 1.0, learning rate 5e-5, KL weight 0.04, one update per
@@ -50,7 +56,7 @@ print(tok.decode(out[0, x.input_ids.shape[1]:], skip_special_tokens=True))
 ```
 
 ## Limitations
-One training run (no seed spread). Trained only on grade-school math word problems. It can give wrong reasoning and
+This adapter is one training run. Trained only on grade-school math word problems. It can give wrong reasoning and
 wrong answers. PPO-style clipping never acted (one update per batch). Not evaluated for safety.
 
 ## License
