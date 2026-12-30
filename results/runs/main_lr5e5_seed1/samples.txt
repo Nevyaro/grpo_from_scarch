@@ -1,0 +1,360 @@
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 3 * 2 = 6 bottle caps. And Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Billie has 2 bottle caps. Janine has 3 times as many, so Janine has 3 * 2 = 6 bottle caps. Sammy has 2 more bottle caps than Janine, so Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 2 * 3 = 6 bottle caps. With 2 more, Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 3 times as many bottle caps as Billie, so Janine has 3 * 2 = 6 bottle caps. Sammy has 2 more bottle caps than Janine, so Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 3 times as many as Billie. So Janine has 3 * 2 = 6 caps. Sammy has 2 more than Janine, so Sammy has 2 + 6 = 8 caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Billie has 2 bottle caps. Janine has 3 * 2 = 6 bottle caps. Sammy has 2 + 6 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 3 * 2 = 6 bottle caps. Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> Janine has 3 * 2 = 6 bottle caps. Sammy has 6 + 2 = 8 bottle caps. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> The total sleep for the week is 8 + 7 + 8 + 10 + 7 = 40 hours. The average is 40 / 5 (days) = 8 hours per night. </think> <answer> 8 </answer>
+
+--- step 25  gold=8.0  reward=1.1
+<think> The total number of hours Harry sleeps from Monday to Friday is 8 + 7 + 8 + 10 + 7 = 40 hours. Since there are 5 nights, the average is 40 / 5 = 8 hours. </think> <answer> 8 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> Two years ago, she tried 100 / 4 = 25 flavors. Last year, she tried double that, 25 * 2 = 50 flavors. So far, she has tried 25 + 50 = 75 flavors. To try all 100 flavors, she needs to try 100 - 75 = 25 more. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> Two years ago, Gretchen tried 100 / 4 = 25 flavors. Last year, she tried double that amount, 25 * 2 = 50 flavors. In total, she tried 25 + 50 = 75 flavors in the two years. To have tried all 100 flavors, she will need to try 100 - 75 = 25 more. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> Two years ago, Gretchen tried 1/4 of the flavors, which is 100 / 4 = 25 flavors. Last year, she tried double that amount, which is 25 * 2 = 50 flavors. So far, she has tried 25 + 50 = 75 flavors. To try all 100 flavors, she still needs to try 100 - 75 = 25 more flavors. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> 1/4 of 100 is 100 / 4 = 25 flavors. Last year she tried double that amount, so 25 * 2 = 50 flavors. Total, she's tried 25 + 50 = 75 flavors. To try all 100 flavors, she needs to try 100 - 75 = 25 more flavors this year. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> Two years ago, she tried 1/4 of the flavors, which is 100 / 4 = 25 flavors. Last year, she doubled that amount, which is 25 * 2 = 50 flavors. In total, she has tried 25 + 50 = 75 flavors. To have tried all 100 flavors, she needs to try 100 - 75 = 25 more flavors this year. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> She tried 1/4 of the 100 flavors 2 years ago, so she tried 100 / 4 = 25 flavors then.  Last year she tried double that amount, so she tried 25 * 2 = 50 flavors.  This year she needs to try the remaining flavors, 100 - 25 - 50 = 25 flavors. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=1.1
+<think> Two years ago, she tried 1/4 of the flavors, 100 / 4 = 25 flavors. Last year, she doubled that, 25 * 2 = 50 flavors. In total, she tried 25 + 50 = 75 flavors. To try all 100 flavors this year, she needs to try 100 - 75 = 25 more flavors. </think> <answer> 25 </answer>
+
+--- step 50  gold=25.0  reward=0.1
+<think> 1/4 of 100 is 100 / 4 = 25 flavors. She tried that amount 2 years ago, totaling 25 * 2 = 50 flavors. She tried double that amount last year, which is 25 * 2 * 2 = 100 flavors. The total amounts she has tried so far is 50 + 100 = 150 flavors. To have tried all 100 flavors, she needs to try 100 - 150 = -50 flavors more. Since this can't be negative for something she has already tried, she must have already tried all 100 flavors and won't need any more. </think> <answer> 0 </answer>
+
+--- step 50  gold=22.0  reward=1.1
+<think> Lisa uses 30 pieces of pepperoni. Twice as many as pepperoni is 30 * 2 = 60 pieces of ham. There are 12 more pieces of sausage than pepperoni, so 30 + 12 = 42 pieces of sausage. In total, there are 30 + 60 + 42 = 132 pieces of meat on the pizza. If there are 6 slices, then each slice has 132 / 6 = 22 pieces of meat. </think> <answer> 22 </answer>
+
+--- step 50  gold=22.0  reward=1.1
+<think> Lisa uses 30 pieces of pepperoni. The ham uses twice as many, 30 * 2 = 60 pieces. The sausage uses 30 + 12 = 42 pieces. Altogether, she uses 30 + 60 + 42 = 132 pieces of meat. For 6 slices, each slice gets 132 / 6 = 22 pieces of meat. </think> <answer> 22 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls, 10 packs of yellow balls, and 8 packs of green balls. That's 3 + 10 + 8 = 21 types of balls. Each package has 19 balls, so she bought a total of 21 * 19 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls times 19 balls per pack is 3 * 19 = 57 red balls. She also bought 10 packs of yellow balls times 19 balls per pack is 10 * 19 = 190 yellow balls. Lastly, she bought 8 packs of green balls times 19 balls per pack is 8 * 19 = 152 green balls. In all, she bought 57 + 190 + 152 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls: 3 * 19 = 57 red balls. She bought 10 packs of yellow balls: 10 * 19 = 190 yellow balls. And 8 packs of green balls: 8 * 19 = 152 green balls. In total, she bought 57 + 190 + 152 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 * 19 = 57 red balls. She also bought 10 * 19 = 190 yellow balls. And she bought 8 * 19 = 152 green balls. Therefore, in total, she bought 57 + 190 + 152 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls (3 * 19) = 57 red balls. She bought 10 packs of yellow balls (10 * 19) = 190 yellow balls. She bought 8 packs of green balls (8 * 19) = 152 green balls. In total, Julia bought 57 + 190 + 152 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls, 10 packs of yellow balls, and 8 packs of green balls. That's a total of 3 + 10 + 8 = 21 packs. Each pack has 19 balls, so in total, she bought 21 * 19 = 399 balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=399.0  reward=0.1
+<think> Julia bought 3 packs of red balls * 19 balls = 57 red balls. She bought 8 packs of green balls * 19 balls = 152 green balls. She bought 6 packs of yellow balls * 19 balls = 114 yellow balls. In total, she bought 57 + 152 + 114 = 323 balls. </think> <answer> 323 </answer>
+
+--- step 75  gold=399.0  reward=1.1
+<think> Julia bought 3 packs of red balls, 10 packs of yellow balls, and 8 packs of green balls. There were 19 balls in each package. So, the total number of red balls is 3 * 19 = 57. The total number of yellow balls is 10 * 19 = 190. And the total number of green balls is 8 * 19 = 152. Adding them all together, there are a total of 57 + 190 + 152 = 399 balls in the 3 packs of red balls, 10 packs of yellow balls, and 8 packs of green balls. </think> <answer> 399 </answer>
+
+--- step 75  gold=6.0  reward=1.1
+<think> In the first hour, she walked 2 kilometers. In the second hour, she walked twice that amount, so 2 * 2 = 4 kilometers. The total distance walked in two hours is 2 + 4 = 6 kilometers. </think> <answer> 6 </answer>
+
+--- step 75  gold=6.0  reward=1.1
+<think> In the second hour, Hazel walked twice the distance she walked in the first hour, so she walked 2 kilometers * 2 = 4 kilometers. In total, for 2 hours, Hazel walked 2 kilometers + 4 kilometers = 6 kilometers. </think> <answer> 6 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> She returned $10 per month for 6 months, for a total of 10 * 6 = $60. She still owes half, which is 60 / 2 = $30. There are 4 months remaining, so for those 4 months, she would owe 30 * 4 = $120. </think> <answer> $120 </answer>
+
+--- step 100  gold=20.0  reward=1.1
+<think> She returned half of the money which is 60 dollars (6 x 10). So far, she paid 60 dollars. In 4 months, there will be 4 * 10 = 40 dollars back. So, the amount still owing is 60 - 40 = 20 dollars. </think> <answer> 20 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> She returned half the money she borrowed, meaning she still owes 50% of the total. Six months ago, she owed 240 / 2 = 120 dollars. Adding $10 per month for 6 months gives 10 * 6 = 60 dollars. Total is 120 + 60 = 180 dollars. 4 months from now, she will owe 180 / 2 = 90 dollars. </think> <answer> 90 </answer>
+
+--- step 100  gold=20.0  reward=1.1
+<think> She has returned 6 * 10 = 60 dollars so far. She will still owe 120 - 60 = 60 dollars. After 4 months, she has returned 4 * 10 = 40 dollars. She has 60 - 40 = 20 dollars still left. </think> <answer> 20 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> To find the total amount borrowed, she returned half so she still owes $10 * 2 = $20. There were 6 months earlier, so there are 6 + 4 = 10 months remaining. She will repay $10 each month so in 10 months she will pay $10 * 10 = $100. Thus, she will still owe her brother $20 - $100 = $-80. The negative sign shows she will make a repayment and not owe money. </think> <answer> -$80 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> Shara has been returning $10 per month for 6 months, which is 10 * 6 = 60 dollars. She has returned half of what she borrowed, so she borrowed 60 * 2 = 120 dollars. There are 4 months left, so she'll return an additional 10 * 4 = 40 dollars. She owes 120 - 40 = 80 dollars. </think> <answer> 80 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> Let's say Shara borrowed X dollars. In 6 months, she returned $10 * 6 = $60. After 6 months, she paid half of $X, which is $X / 2. So, X - $X / 2 = $60, which simplifies to X / 2 = $60, and solving for X gives X = $120. Now, in 4 months, she'll have paid 4 * $10 = $40. So, she has $120 - $40 = $80 left to pay. </think> <answer> $80 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> So far, she has paid 6 months at $10 per month, for a total of 6 * 10 = $60. Half of what she owes is half of $60, which is $60 / 2 = $30. So she still owes $60 - $30 = $30. Since there are four months from now, she will have to pay 4 * 10 = $40. So an additional $40 - $30 = $10 will be owed from four months from now. </think> <answer> $10 </answer>
+
+--- step 100  gold=15600.0  reward=0.1
+<think> The left-handed mice cost 30% more than $120, so 30% of $120 is 0.30 * $120 = $36. So left-handed mice cost $120 + $36 = $156. He sells 25 mouses a day, so he sells 25 * 7 = 175 mouses in a week. If he sells 175 left-handed mouses in a week, he makes 175 * $156 = $27,700. </think> <answer> $27,700 </answer>
+
+--- step 100  gold=15600.0  reward=1.1
+<think> The left-handed mice are 30% more expensive than normal mice, so they cost 120 * 1.3 = $156 each. Ned sells 25 left-handed mice per day, so in a normal day, he makes 25 * 156 = $3900. Since his store is closed on 3 days a week (Sunday, Thursday, and Friday), he only sells mice for 4 days. So in a week, he makes 4 * 3900 = $15600. </think> <answer> 15600 </answer>
+
+--- step 125  gold=1340.0  reward=0.1
+<think> The vaccines cost 45 * 10 = $450. The doctor's visit is $250, so without insurance it would be 250. Insurance covers 80% of it so 250 * 0.8 = $200 is covered and the uninsured part is 250 - 200 = $50. So the total medical cost is 450 + 50 = $500. The trip itself costs $1200. So in total, Tom will need to pay 1200 + 500 = $1700. </think> <answer> 1700 </answer>
+
+--- step 125  gold=1340.0  reward=0.1
+<think> The vaccines cost 10 * $45 = $450. The doctor's visit costs $250. Adding the trip, the total medical bills are $250 + $450 = $700. Insurance covers 80% of these bills, so insurance covers 700 * 0.8 = $560. The total amount his insurance will pay is $560. The cost of the trip is $1200. Subtracting the insurance coverage from the trip cost, he has to pay $1200 - $560 = $640. </think> <answer> 640 </answer>
+
+--- step 125  gold=1340.0  reward=1.1
+<think> The vaccines cost 45 * 10 = $450. Adding the doctor's visit, the total medical bills are 450 + 250 = 700 dollars. His insurance covers 80% of these bills, so he has to pay 20%: .20 * 700 = 140 dollars. The trip costs $1200. So, in total, he pays 1200 + 140 = $1340. </think> <answer> 1340 </answer>
+
+--- step 125  gold=1340.0  reward=1.1
+<think> The vaccines cost 10 * $45 = $450. The doctor's visit costs $250. Adding these up, the total medical cost is $450 + $250 = $700. Insurance covers 80% of the cost, so Tom still needs to pay 20% of $700, which is 0.2 * $700 = $140. The trip costs $1200. Adding all the costs together, the total cost is $140 + $1200 = $1340. </think> <answer> 1340 </answer>
+
+--- step 125  gold=1340.0  reward=0.1
+<think> The cost of the vaccines is 10 * $45 = $450. The cost of the doctor's visit is $250. The total medical bills are $450 + $250 = $700. Insurance covers 80% of these bills, so they pay 80% of $700 = $560. The trip itself costs $1200. The total cost is $560 + $1200 = $1760. </think> <answer> $1760 </answer>
+
+--- step 125  gold=1340.0  reward=1.1
+<think> The total cost for the vaccines and the doctor's visit is (10 * $45) + $250 = $450 + $250 = $700. Insurance covers 80% of that, meaning 20% is Tom's share, which is $700 * 0.20 = $140. Adding the cost of the trip, the total is $1200 + $140 = $1340. </think> <answer> $1340 </answer>
+
+--- step 125  gold=1340.0  reward=1.1
+<think> The cost of the vaccines is 10 * $45 = $450. Adding the doctor's visit, the total medical cost is $450 + $250 = $700. Insurance covers 80% of the medical cost, so the uncovered medical cost is 20% of $700, which is $700 * 0.20 = $140. The total cost is then $1200 (trip) + $140 (medical) = $1340. </think> <answer> 1340 </answer>
+
+--- step 125  gold=1340.0  reward=1.1
+<think> The cost of the vaccines is 10 * $45 = $450. The cost of the visit is $250. The total medical cost is $450 + $250 = $700. Insurance covers 80% of these expenses, so Tom will pay 20% of the cost. 20% of $700 is 0.20 * $700 = $140. The trip itself costs $1200. The total cost to Tom is $140 + $1200 = $1340. </think> <answer> 1340 </answer>
+
+--- step 125  gold=29.0  reward=1.1
+<think> She needs 12 basil leaves and that's twice as many as sage leaves. So the number of sage leaves is 12 / 2 = 6. She needs 5 fewer sage leaves than verbena leaves. So the number of verbena leaves is 6 + 5 = 11. To find the total, add up basil, sage, and verbena leaves: 12 + 6 + 11 = 29. </think> <answer> 29 </answer>
+
+--- step 125  gold=29.0  reward=1.1
+<think> The problem states that Sabrina needs twice as many basil leaves as sage leaves. Since there are 12 basil leaves, there are 12 / 2 = 6 sage leaves. It's also given that she needs 5 fewer sage leaves than verbena leaves. With 6 sage leaves, there are 6 + 5 = 11 verbena leaves. To find the total number of leaves she needs, we add 12 basil leaves, 6 sage leaves, and 11 verbena leaves. 12 + 6 + 11 = 29 leaves. </think> <answer> 29 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny bought 20 * 5 = 100 pens. She gave 40% * 100 = 40 pens to her friends. That leaves 100 - 40 = 60 pens. She gave one-fourth of what's left to her classmates, so that's 60 / 4 = 15 pens. The pens left for Lenny are 60 - 15 = 45. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny had 20 * 5 = 100 pens. She gave away 40 / 100 * 100 = 40 pens to her friends, leaving 100 - 40 = 60 pens. She then gave away 1 / 4 * 60 = 15 pens to her classmates, leaving 60 - 15 = 45 pens for Lenny. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny bought 20 * 5 = 100 pens. She gave away 100 * 0.40 = 40 pens. She has 100 - 40 = 60 pens left. She gives a quarter of the remaining amount to her classmates, so 60 * 0.25 = 15 pens. The number of pens left for Lenny is 60 - 15 = 45. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny bought 20 boxes * 5 pens per box = 100 pens. She gave 40% of 100 pens to her friends, which is 100 * 0.4 = 40 pens. The remaining pens is 100 - 40 = 60.</p> <p>Lenny gave the rest to her classmates, which is 60 * 1/4 = 15 pens.</p> <p>In total Lenny has 60 - 15 = 45 pens left. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny bought 20 * 5 = 100 pens. She gave away 100 * 0.4 = 40 pens. That means she has 100 - 40 = 60 left. She then gave away 60 * 1/4 = 15 pens. Therefore, 60 - 15 = 45 pens are left for Lenny. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny bought 20 * 5 = 100 pens. She gave 40% of them, which is 100 * 0.4 = 40 pens to her close friends. That leaves 100 - 40 = 60 pens. She then gave one-fourth of what's left to her classmates, which is 60 / 4 = 15 pens. Therefore, Lenny has 60 - 15 = 45 pens left. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny has 20 * 5 = 100 pens. She gives away 100 * 0.40 = 40 pens. That leaves 100 - 40 = 60 pens. She gives away 60 / 4 = 15 pens to her classmates. Only 60 - 15 = 45 pens remain for Lenny. </think> <answer> 45 </answer>
+
+--- step 150  gold=45.0  reward=1.1
+<think> Lenny had 20 boxes * 5 pens per box = 100 pens. She gave 40% of 100, or 40 / 100 * 100 = 40 pens. That leaves 60 pens. She then gave one-fourth of 60, or 60 / 4 = 15 pens, which leaves 60 - 15 = 45 pens. </think> <answer> 45 </answer>
+
+--- step 150  gold=56.0  reward=0.1
+<think> There are 96 * 2/3 = 64 boys at camp. The remaining girls are 96 - 64 = 32. Of the 64 boys, 64 * 1/2 = 32 boys want to toast marshmallows. Of the 32 girls, 32 * 1/4 = 8 girls want to toast marshmallows. Total marshmallows needed are 32 + 8 = 40. </think> <answer> 40 </answer>
+
+--- step 150  gold=56.0  reward=1.1
+<think> The number of campers who are boys is 96 * 2/3 = 64. The number of campers who are girls is 96 * 1/3 = 32. Fifty percent of the boys want to toast marshmallows, which is 64 * 1/2 = 32 boys. Seventy-five percent of the girls want to toast marshmallows, which is 32 * 3/4 = 24 girls. In total, 32 + 24 = 56 campers want to toast marshmallows. They need 56 marshmallows. </think> <answer> 56 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert's earnings are 8 * 18 = $144. Tory's earnings are 7 * 20 = $140. Bert earned $144 - $140 = $4 more than Tory. </think> <answer> 4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earns 8 * 18 = 144 dollars. Tory earns 7 * 20 = 140 dollars. Bert earned 144 - 140 = 4 dollars more than Tory. </think> <answer> 4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * $18 = $144. Tory earned 7 * $20 = $140. Bert earned $144 - $140 = $4 more than Tory. </think> <answer> $4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * $18 = $144. Tory earned 7 * $20 = $140. Bert earned $144 - $140 = $4 more. </think> <answer> $4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * 18 = 144 dollars. Tory earned 7 * 20 = 140 dollars. The difference is 144 - 140 = 4 dollars. </think> <answer> 4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * 18 = $144. Tory earned 7 * 20 = $140. Bert earned $144 - $140 = $4 more than Tory. </think> <answer> 4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * 18 = $144 for the toy phones. Tory earned 7 * 20 = $140 for the toy guns. Bert earned $144 - $140 = $4 more than Tory. </think> <answer> 4 </answer>
+
+--- step 175  gold=4.0  reward=1.1
+<think> Bert earned 8 * 18 = 144 dollars. Tory earned 7 * 20 = 140 dollars. The difference is 144 - 140 = 4 dollars. </think> <answer> 4 </answer>
+
+--- step 175  gold=20.0  reward=1.1
+<think> Let's use M as the number of toys Mandy has. Anna has 3M toys and Amanda has 3M + 2 toys. Together, they have M + 3M + 2 + 3M = 7M + 2 toys. We know the total is 142, so 7M + 2 = 142. Subtract 2 from both sides to get 7M = 140. Divide both sides by 7 to get M = 20. Mandy has 20 toys. </think> <answer> 20 </answer>
+
+--- step 175  gold=20.0  reward=1.1
+<think> Let's use M for the number of toys Mandy has. Since Anna has 3 times as many toys as Mandy, Anna has 3M toys. And since she also has 2 fewer toys than Amanda, Amanda has 3M + 2 toys. The total number of toys is 142, so M + 3M + 3M + 2 = 142. This simplifies to 7M + 2 = 142. Subtract 2 from both sides to get 7M = 140. Divide both sides by 7 to get M = 20. Mandy has 20 toys. </think> <answer> 20 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> First, find the distance Bob traveled during the first part of the trip: 1.5 hour * 60 mph = 90 miles. Next, find the distance Bob traveled during the second part of the trip: 2 hour * 45 mph = 90 miles. Add each distance to find total distance: 90 miles + 90 miles = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> First, we'll find how far Bob drove in the first part: 1.5 hours at 60 mph, which equals 1.5 * 60 = 90 miles. Then, we'll find how far he drove in the second part: 2 hours at 45 mph, which equals 2 * 45 = 90 miles. The total distance he drove is 90 + 90 = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> In the first part, Bob drove for 1.5 hours at 60 mph, so he traveled 1.5 * 60 = 90 miles. Then in the second part, he drove for 2 hours at 45 mph, so he traveled 2 * 45 = 90 miles. Together, he traveled 90 + 90 = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> First, Bob traveled 60 miles per hour * 1.5 hours = 90 miles in the first part. Then, Bob traveled 45 miles per hour * 2 hours = 90 miles in the second part. In total, Bob traveled 90 miles in the first part + 90 miles in the second part = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> For the first part, Bob traveled for 1.5 hours at 60 mph, so he traveled 1.5 * 60 = 90 miles. For the second part, Bob traveled for 2 hours at 45 mph, so he traveled 2 * 45 = 90 miles. In total, Bob traveled 90 + 90 = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> Bob drives 1.5 hours * 60 mph = 90 miles on the first segment. He drives another 2 hours * 45 mph = 90 miles on the second segment. So, Bob travels a total of 90 miles + 90 miles = 180 miles in 3.5 hours. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> First, we find the distance traveled in the first part: 1.5 hours * 60 mph = 90 miles. Then, we find the distance traveled in the second part: 2 hours * 45 mph = 90 miles. Adding both distances together, Bob traveled 90 + 90 = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=180.0  reward=1.1
+<think> For the first part, Bob drove at 60 mph for 1.5 hours, so he traveled 60 * 1.5 = 90 miles. For the second part, he drove at 45 mph for 2 hours, so he traveled 45 * 2 = 90 miles. In total, he traveled 90 + 90 = 180 miles. </think> <answer> 180 </answer>
+
+--- step 200  gold=36.0  reward=1.1
+<think> Each chicken lays 3 eggs a day, so all 4 chickens lay 3 * 4 = 12 eggs a day. In 3 days, Eric will have 12 * 3 = 36 eggs. </think> <answer> 36 </answer>
+
+--- step 200  gold=36.0  reward=1.1
+<think> Each chicken lays 3 eggs per day, so 4 chickens lay 4 * 3 = 12 eggs per day. After 3 days, Eric will have collected 12 * 3 = 36 eggs. </think> <answer> 36 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha originally had 18 crayons. She lost half of them, so she has 18 / 2 = 9 crayons left. She then bought a new set of 20 crayons, for a total of 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha had 18 crayons and lost half, so she had 18 / 2 = 9 crayons left. Then she bought 20 more, so she has 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha lost half of her 18 crayons, so she lost 18 / 2 = 9 crayons. She now has 18 - 9 = 9 crayons left. She then bought a new set of 20, so she now has 9 + 20 = 29 crayons in total. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha lost half of her crayons, which is 18 / 2 = 9 crayons. After losing them, she has 18 - 9 = 9 crayons left. Then she buys 20 new crayons. So now Martha has 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha lost half of her crayons, so she has 18 / 2 = 9 crayons left. After buying 20 new ones, she has 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha lost half of her crayons, so she has 18 / 2 = 9 crayons left. After buying 20 new crayons, she has 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> Martha lost half of her crayons, so she has 18 / 2 = 9 crayons left. She bought 20 new crayons, so she has 9 + 20 = 29 crayons in total. </think> <answer> 29 </answer>
+
+--- step 225  gold=29.0  reward=1.1
+<think> After losing half, Martha has 18 / 2 = 9 crayons. After buying 20 more, she has 9 + 20 = 29 crayons. </think> <answer> 29 </answer>
+
+--- step 225  gold=750.0  reward=1.1
+<think> Nathan writes 25 letters per hour. Jacob writes twice that rate, so 25 * 2 = 50 letters per hour. Together, they write 25 + 50 = 75 letters per hour. In 10 hours, they write 75 * 10 = 750 letters. </think> <answer> 750 </answer>
+
+--- step 225  gold=750.0  reward=1.1
+<think> Nathan writes 25 letters per hour. Jacob writes twice as fast, so Jacob writes 25 * 2 = 50 letters per hour. Together, they write 25 + 50 = 75 letters per hour. Over 10 hours, they write 75 * 10 = 750 letters. </think> <answer> 750 </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> She sold the phone for 55 dollars less than initial cost which is 300 - 255 = 45 dollars. This is 45 / 300 = 0.15 or 15% of the initial cost. </think> <answer> 15% </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The original cost was $300, but she sold it for $255. The loss is $300 - $255 = $45. The percentage lost is ($45 / $300) * 100 = 15%. </think> <answer> 15% </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The initial cost was $300 and she sold it for $255, so she lost $300 - $255 = $45. The percentage loss is $45 / $300 = 0.15 or 15%. </think> <answer> 15% </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The Smartphone's initial cost minus the sale price is $300 - $255 = $45. To find the percentage, $45 divided by $300 equals 0.15, which is 15 percent. </think> <answer> 15 percent </answer>
+
+--- step 250  gold=15.0  reward=0.1
+<think> Matilda sold the smartphone for $255, which is 25% of the initial cost ($300). If the initial cost was $300 and she sold for $255, she lost $300 - $255 = $45. She lost 45% of the initial cost. </think> <answer> 45 </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The difference between the purchase price and the selling price is $300 - $255 = $45. To find the percentage lost, divide the loss by the initial cost and multiply by 100. ($45 / $300) * 100 = 15%. </think> <answer> 15 </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The difference between the selling price and the purchase price is $300 - $255 = $45. The percentage lost is $45 / $300 = 0.15 or 15%. </think> <answer> 15 </answer>
+
+--- step 250  gold=15.0  reward=1.1
+<think> The loss is the difference between the initial cost and the selling price, $300 - $255 = $45. To find the percentage loss, divide the loss by the initial cost and multiply by 100, (45 / 300) * 100 = 15%. </think> <answer> 15 </answer>
+
+--- step 250  gold=45.0  reward=1.1
+<think> Clara starts with 100 stickers. She gives away 10 stickers, leaving her with 100 - 10 = 90 stickers. She then gives half to her best friends, so she gives away 90 / 2 = 45 stickers. This leaves her with 90 - 45 = 45 stickers. </think> <answer> 45 </answer>
+
+--- step 250  gold=45.0  reward=1.1
+<think> Clara gives away 10 stickers, leaving her with 100 - 10 = 90 stickers. She then gives half of the remaining stickers to her friends, which is 90 / 2 = 45 stickers. So Clara is left with 90 - 45 = 45 stickers. </think> <answer> 45 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> The number of zebras is three times the number of foxes, so there are 15 * 3 = 45 zebras. The total number of animals at this point is 20 cows + 15 foxes + 45 zebras = 80 animals. To find the number of sheep to add for 100 animals, we need 100 - 80 = 20 more sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> Mr. Bodhi has 15 foxes, and there are three times as many zebras, so there are 15 * 3 = 45 zebras. In total, he has 20 cows + 15 foxes + 45 zebras = 80 animals. To reach a total of 100 animals, he needs to add 100 - 80 = 20 sheep to the yacht. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> Mr. Bodhi has 15 foxes, three times as many zebras as foxes so he has 15 * 3 = 45 zebras. So total number of animals is 20 cows + 15 foxes + 45 zebras = 80 animals. A sail worthy yacht needs 100 animals, so he needs to add 100 - 80 = 20 sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> The foxes are 15, and the zebras are 3 times that amount, so 15 * 3 = 45 zebras. The total number of cows and foxes and zebras are 20 + 15 + 45 = 80. To get to 100, Mr. Bodhi needs to add 100 - 80 = 20 sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=0.1
+<think> Mr. Bodhi has 15 foxes. And three times as many zebras as foxes means he has 3 * 15 = 45 zebras. The total number of foxes and zebras is 15 + 45 = 60. To reach a total of 100 animals, he needs to add 100 - 60 = 40 sheep to the yacht. </think> <answer> 40 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> Mr. Bodhi has 15 foxes and three times as many zebras, so he has 15 * 3 = 45 zebras. In total, he has 20 cows + 15 foxes + 45 zebras = 80 animals already. To reach a total of 100 animals, he needs to add 100 - 80 = 20 sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> Mr. Bodhi has 15 foxes. He also has three times more zebras, which is 3 * 15 = 45 zebras. The total number of foxes and zebras is 15 + 45 = 60 animals. The initial total number of animals is 20 cows + 60 foxes and zebras = 80 animals. To reach a total of 100 animals, he needs to add 100 - 80 = 20 sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=20.0  reward=1.1
+<think> The number of zebras can be found by multiplying the number of foxes by 3. 15 * 3 = 45 zebras. The total number of cows, foxes, and zebras is 20 + 15 + 45 = 80 animals. To accommodate the 100, Mr. Bodhi needs to add 100 - 80 = 20 sheep. </think> <answer> 20 </answer>
+
+--- step 275  gold=37.0  reward=1.1
+<think> On the first turn, Susan moves forward eight spaces. <break> On the second turn, she moves two spaces forward and then moves back five spaces. That's 2 - 5 = -3 spaces. <break> On the third turn, she moves forward six spaces. Add the moves and that's 8 + (-3) + 6 = 11 spaces. <break> To reach the end, Susan has to move 48 - 11 = 37 spaces. </think> <answer> 37 </answer>
+
+--- step 275  gold=37.0  reward=0.1
+<think> On the first turn, Susan moves forward eight spaces. On the second turn, she moves two spaces forward but then moves backwards five spaces. That means she moves from 8 + 2 = 10 spaces. After that, she moves forward six spaces, landing at 10 + 6 = 16 spaces. </think> <answer> 16 </answer>
+
+--- step 300  gold=100.0  reward=0.1
+<think> The bride and groom invited 20 * 2 = 40 couples from each side. That's a total of 40 + 40 = 80 couples. So, there are 80 * 2 = 160 invited people. That means there are 180 - 160 = 20 friends at the reception. </think> <answer> 20 </answer>
+
+--- step 300  gold=100.0  reward=1.1
+<think> Each couple from the bride's side invited 20 people means 20 * 2 = 40 people. Each couple from the groom's side also invited 20 people. That makes another 40 people. Together, these 40 + 40 = 80 family members. The reception had 180 people in total, so the number of friends is 180 - 80 = 100. </think> <answer> 100 </answer>
+
+--- step 300  gold=100.0  reward=1.1
+<think> The bride and groom each invited 20 couples, so together they invited 20 + 20 = 40 couples. These couples total 40 * 2 = 80 people. Adding their own party brings the total to 180 - 80 = 100 people. Therefore, 100 people were friends. </think> <answer> 100 </answer>
+
+--- step 300  gold=100.0  reward=1.1
+<think> The bride and groom each invited 20 couples, so that's 20 * 2 = 40 people. With both the bride and groom, there are 40 * 2 = 80 people. The wedding reception had 180 people total, so there are 180 - 80 = 100 friends. </think> <answer> 100 </answer>
+
+--- step 300  gold=100.0  reward=1.1
+<think> The bride and groom each invited 20 couples, so 20 * 2 = 40 couples in total. That counts 40 * 2 = 80 guests. Welcome and host families bring an equal number of guests, so 80 / 2 = 40 guests were brought. So, 180 - 80 = 100 guests were friends. </think> <answer> 100 </answer>
+
+--- step 300  gold=100.0  reward=0.1
+<think> The bride and groom each invited 20 couples, which is 20 * 2 = 40 people. Together, they invited 40 # 40 = 80 people. The total number of people and their respective attendees is 80 + 180 = 260. Subtracting this from the total leads to 260 - 180 = 80 friends. </think> <answer> 80 </answer>
+
+--- step 300  gold=100.0  reward=0.1
+<think> The bride and groom invited a total of 20 * 2 = 40 couples from their side of the family. There were 40 * 2 = 80 guests invited from their family. The total number of guests invited from their side of the family is 80 + 80 = 160 from their family and friends. The total number of people was 180, so the number of friends who attended is 180 - 160 = 20 friends. </think> <answer> 20 </answer>
+
+--- step 300  gold=100.0  reward=1.1
+<think> Each couple from the bride and groom's side invited 20 guests, so the total for their side is 20 * 2 = 40 guests. Adding 40 guests from each side makes 40 + 40 = 80 friends. The total number of guests is 180, so the number of friends is 180 - 80 = 100 guests. </think> <answer> 100 </answer>
+
+--- step 300  gold=13.0  reward=0.1
+<think> Each week, Jeanette juggling 2 more objects than the week before. Week 1: 3 objects. Week 2: 3 + 2 = 5 objects. Week 3: 5 + 2 = 7 objects. Week 4: 7 + 2 = 9 objects. Week 5: 9 + 2 = 11 objects. In total, Jeanette can juggle 3 + 5 + 7 + 9 + 11 = 35 objects. </think> <answer> 35 </answer>
+
+--- step 300  gold=13.0  reward=1.1
+<think> She starts with 3 objects, and each subsequent week she adds 2 more objects. After 5 weeks, she will have added 2 * 5 = 10 objects. So, she can juggle 3 + 10 = 13 objects in total. </think> <answer> 13 </answer>

@@ -1,0 +1,184 @@
+
+--- step 25  gold=20.0  reward=0.1
+<think> Daniel has 15 russian dolls at the normal price of $4 each, so he has 15 * 4 = 60 dollars. At the discounted price of $3, he can buy 60 / 3 = 20 more dolls. Adding to his 15 first-dollars russian dolls, he gets 15 + 20 = 35 russian dolls. </think> <answer> 35 </answer>
+
+--- step 25  gold=20.0  reward=0.1
+<think> Daniel's savings can buy 15 * 4 = 60 dollars before the price drop. With the price drop to $3, his savings can buy 60 / 3 = 20 dollars. Given his usual price, he can buy 20 / 4 = 5 Russian dolls. </think> <answer> 5 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> He saves enough to buy 15 * 4 = 60 dollars. At $3 each, he can buy 60 / 3 = 20 Russian dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel initially saves enough to buy 15 dolls at $4 each, which is 15 * 4 = 60 dollars. When the price drops to $3 each, the number he can buy is 60 / 3 = 20 dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel saves enough to buy 15 vodka chillers at $4 each, so he saved 15 * 4 = 60 dollars. Now, at $3 each, 60 dollars can buy 60 / 3 = 20 vodka chillers. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel saves enough money for 15 dolls at $4 each, which is 15 * 4 = $60. With the discount, each doll is now $3. The number he can buy now is 60 / 3 = 20 dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Given the original price is $4 per doll and he saves enough for 15, he saves 15 * 4 = 60 dollars. The new price is $3 per doll, so 60 divided by 3 is 20 dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=20.0  reward=1.1
+<think> Daniel saved enough money for 15 dolls * $4 per doll = $60. At the discounted price, each doll costs $3. With $60, he can now buy $60 / $3 per doll = 20 dolls. </think> <answer> 20 </answer>
+
+--- step 25  gold=400.0  reward=1.1
+<think> Two-thirds of 300 animals are cats and 1/3 are dogs. 1/3 of 300 is 300 / 3 = 100 dogs. Dogs have 4 legs each, so the total number of dog legs is 100 * 4 = 400 legs. </think> <answer> 400 </answer>
+
+--- step 25  gold=400.0  reward=1.1
+<think> Two-thirds of 300 is 2/3 * 300 = 200 animals. The rest are dogs, which is 300 - 200 = 100 dogs. Each dog has 4 legs, so dogs have 100 * 4 = 400 legs. </think> <answer> 400 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years old. Ral is twice as old, so his current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri is currently 16 - 3 = 13 years old. Ral is twice as old as Suri, so Ral is 13 * 2 = 26 years old. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Since Ral is twice as old as Suri, his current age is 2 * 13 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's age in 3 years is 16. So, her current age is 16 - 3 = 13 years old. Ral's age is twice Suri's age, so Ral's current age is 13 * 2 = 26 years old. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Ral is twice as old as Suri, so Ral's current age is 2 * 13 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> If Suri's age in 3 years is 16, then her current age is 16 - 3 = 13 years. Since Ral is twice as old as Suri, Ral's current age is 2 * 13 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Since Ral is twice as old as Suri, Ral's current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=26.0  reward=1.1
+<think> Suri's current age is 16 - 3 = 13 years. Ral is twice as old as Suri, so Ral's current age is 13 * 2 = 26 years. </think> <answer> 26 </answer>
+
+--- step 50  gold=21000.0  reward=0.1
+<think> In the first wave, there were 300 infections per day. In the second wave, the number was 300 * 4 = 1200 infections per day. There are 14 days in two weeks. So, the total number of infections was 1200 * 14 = 16,800 infections. </think> <answer> 16800 </answer>
+
+--- step 50  gold=21000.0  reward=1.1
+<think> The increase in infections per day is 4 * 300 = 1200 infections. So, the total number of infections during the second wave in one day is 300 + 1200 = 1500 infections. There are 14 days in two weeks, so the total number of infections is 1500 * 14 = 21,000 infections. </think> <answer> 21,000 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket has 12 bananas + 4 apples = 16 fruits. The red basket holds half as many fruits, so it has 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas and 4 apples, for a total of 16 fruits. The red basket holds half as many fruits as the blue basket, so it holds 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 + 4 = 16 fruits. The red basket contains 1/2 * 16 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples = 16 fruits. The red basket holds half this amount, so it has 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket has a total of 12 bananas + 4 apples = 16 fruits. Since the red basket holds half as many fruits as the blue basket, it holds 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> There are 12 bananas and 4 apples in the blue basket, 12 + 4 = 16 fruits. The red basket holds half as many fruits as the blue basket, so 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 bananas + 4 apples = 16 fruits. The red basket holds half of that, so it holds 16 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=8.0  reward=1.1
+<think> The blue basket holds 12 + 4 = 16 fruits. The red basket then holds 16 * 1 / 2 = 8 fruits. </think> <answer> 8 </answer>
+
+--- step 75  gold=308.0  reward=0.1
+<think> There are 35 children + 5 volunteer chaperones + 1 teacher = 41 people in total. Including the three additional orders, there are 41 * 3 = 123 lunches ordered. At $7 each, the cost of all the lunches is 123 * 7 = 861. </think> <answer> 861 </answer>
+
+--- step 75  gold=308.0  reward=1.1
+<think> The total number of people is 35 children + 5 chaperones + 1 teacher + 3 additional lunches = 44 sack lunches. Each sack lunch costs $7, so all the lunches for the field trip cost 44 * 7 = 308 dollars. </think> <answer> 308 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> In one hour, Carl sold 7 cups and Stanley sold 4 cups. The difference is 7 - 4 = 3 cups per hour. Over 3 hours, Carl sold 3 * 3 = 9 cups more than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups per hour for 3 hours is 4 * 3 = 12 cups. Carl sold 7 cups per hour for 3 hours is 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley in 3 hours. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Together, they sell 4 + 7 = 11 cups per hour. In 3 hours, Stanley sells 4 * 3 = 12 cups. Carl sells 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 cups * 3 hours = 12 cups. Carl sold 7 cups * 3 hours = 21 cups. The difference is 21 - 12 = 9 cups more sold by Carl. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sells 4 cups per hour, so in 3 hours he sells 4 * 3 = 12 cups. Carl sells 7 cups per hour, so in 3 hours he sells 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sells 4 cups an hour * 3 hours = 12 cups in total. Carl sells 7 cups an hour * 3 hours = 21 cups in total. Carl sold 21 cups - 12 cups = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sells 4 cups an hour, so in 3 hours, he sells 4 * 3 = 12 cups. Carl sells 7 cups an hour in 3 hours, so he sells 7 * 3 = 21 cups. Carl sold 21 - 12 = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=9.0  reward=1.1
+<think> Stanley sold 4 * 3 = 12 cups in 3 hours. Carl sold 7 * 3 = 21 cups in 3 hours. Carl sold 21 - 12 = 9 more cups than Stanley. </think> <answer> 9 </answer>
+
+--- step 100  gold=21.0  reward=1.1
+<think> Emilio's gifts plus Jorge's equals 11 + 6 = 17 gifts. Add Pedro's gifts for a total of 17 + 4 = 21 gifts. </think> <answer> 21 </answer>
+
+--- step 100  gold=21.0  reward=1.1
+<think> Emilio and Jorge together gave 11 + 6 = 17 gifts. Adding Pedro's gifts, the total is 17 + 4 = 21 gifts. </think> <answer> 21 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 20 more than Karl, so he has 25 + 20 = 45 stickers. Ben has 10 fewer than Ryan, so he has 45 - 10 = 35 stickers. In total, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 20 more, so Ryan has 25 + 20 = 45 stickers. Ben has 10 fewer, so Ben has 45 - 10 = 35 stickers. Combined, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Adding them together, they have 25 + 45 + 35 = 105 stickers altogether. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Together, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Together they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. Altogether, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> 
+Karl has 25 stickers. 
+Ryan has 20 more stickers than Karl, so he has 25 + 20 = 45 stickers. 
+Ben has 10 fewer stickers than Ryan, so he has 45 - 10 = 35 stickers. 
+Together, they have 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=105.0  reward=1.1
+<think> Karl has 25 stickers. Ryan has 25 + 20 = 45 stickers. Ben has 45 - 10 = 35 stickers. The total is 25 + 45 + 35 = 105 stickers. </think> <answer> 105 </answer>
+
+--- step 125  gold=192000000.0  reward=0.1
+<think> The movie makes 3.5 * 120 = 420 million in the entire run. So the box office profit is 420 - 120 = 300 million. The production cost is 60 million. The profit is 300 - 60 = 240 million. </think> <answer> 240 </answer>
+
+--- step 125  gold=192000000.0  reward=0.1
+<think> During its entire run, the movie made 120 * 3.5 = 420 million dollars. The production company got to keep 420 * 0.6 = 252 million dollars. The profit is 252 - 60 = 192 million dollars. </think> <answer> 192 </answer>
+
+--- step 150  gold=64.0  reward=0.1
+<think> Sue made half as many as Kendra, and Sue made 6 buttons. So Kendra made 6 * 2 = 12 buttons. Five times as many as Kendra is 12 * 5 = 60 buttons. Mari made 4 more than five times as many as Kendra, so Mari made 60 * 5 + 4 = 304 buttons. </think> <answer> 304 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> First, we need to find out how many buttons Kendra made. Since Sue made 6 buttons and that's half as many as Kendra, Kendra made 6 * 2 = 12 buttons. Mari made 4 more than five times as many as Kendra. Five times as many as Kendra is 12 * 5 = 60, and adding 4 more makes it 60 + 4 = 64 buttons. Therefore, Mari made 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made 6 buttons, and she made half as many as Kendra. That means Kendra made 6 * 2 = 12 buttons. Mari made 4 more than five times as many decorated buttons as Kendra. So Mari made 4 + 5 * 12 = 4 + 60 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made 6 buttons and she made half of what Kendra made, so Kendra made 6 * 2 = 12 buttons. Five times Kendra's buttons plus 4 is the number Mari made, so it's 12 * 5 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made half as many as Kendra, so Kendra made 6 * 2 = 12 buttons. Five times as many as Kendra is 12 * 5 = 60 buttons. Mari made 4 more than five times as many as Kendra is 60 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made half as many as Kendra, which equals 6 / 0.5 = 12 buttons. Five times as many as Kendra equals 12 * 5 = 60 buttons. Mari made 4 more than five times as many, a total of 60 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made 6 buttons, which is half as many as Kendra. Therefore, Kendra made 6 * 2 = 12 buttons. Five times as many buttons as Kendra is 12 * 5 = 60 buttons. Mari made 4 more than five times as many buttons as Kendra, which is 4 + 60 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=64.0  reward=1.1
+<think> Sue made 6 buttons, which is half as many as Kendra, so Kendra made 6 * 2 = 12 buttons. Mari made 4 more than five times as many as Kendra, which is (5 * 12) + 4 = 60 + 4 = 64 buttons. </think> <answer> 64 </answer>
+
+--- step 150  gold=35.0  reward=1.1
+<think> There are 20 / 2 = 10 students in the class. Half the students make 3, so 10 / 2 = 5 students make 3 artworks, so 5 * 3 = 15 artworks. The other half makes 4 artworks, so 5 * 4 = 20 artworks. In total, the class creates 15 + 20 = 35 artworks. </think> <answer> 35 </answer>
+
+--- step 150  gold=35.0  reward=1.1
+<think> There are 5 students making 3 artworks each and 5 making 4 artworks each. The total number of artworks is 5 * 3 + 5 * 4 = 15 + 20 = 35 artworks. </think> <answer> 35 </answer>

@@ -1,0 +1,10 @@
+{
+  "run_name": "trl_ref",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "steps": 300,
+  "save_every": 25,
+  "val_every": 50,
+  "val_size": 500,
+  "seed": 0,
+  "hub": "grpo-v2-backup"
+}

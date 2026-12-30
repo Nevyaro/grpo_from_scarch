@@ -1,0 +1,206 @@
+
+--- step 25  gold=36.0  reward=0.1
+<think> After a week, Betty eats 7 * 3 = 21 cookies. She also eats 7 * 1 = 7 brownies. On the first day, she starts with 60 cookies and 10 brownies. After a week, she has 60 - 21 = 39 cookies left and 10 - 7 = 3 brownies left. </think> <answer> 32 </answer>
+
+--- step 25  gold=36.0  reward=1.1
+<think> Betty eats 3 cookies a day, so in a week, she eats 3 * 7 = 21 cookies. After a week, she has 60 - 21 = 39 cookies left. Eating 1 brownie a day in a week means she eats 1 * 7 = 7 brownies. After a week, she has 10 - 7 = 3 brownies left. Finally, she has 39 - 3 = 36 more cookies than brownies. </think> <answer> 36 </answer>
+
+--- step 25  gold=36.0  reward=1.1
+<think> Betty eats 3 cookies a day and there are 7 days in a week, so she eats 3 * 7 = 21 cookies in a week. She starts with 60 cookies, so after a week, she has 60 - 21 = 39 cookies left. She eats 1 brownie a day for 7 days, so she eats 1 * 7 = 7 brownies in a week. She starts with 10 brownies, so after a week, she has 10 - 7 = 3 brownies left. She has 39 cookies and 3 brownies left after a week, so she has 39 - 3 = 36 more cookies than brownies. </think> <answer> 36 </answer>
+
+--- step 25  gold=36.0  reward=1.1
+<think> Betty eats 3 cookies every day, so after a week (7 days), she will eat 3 * 7 = 21 cookies. She also eats 1 brownie each day, so in a week, she will eat 1 * 7 = 7 brownies. After a week, she will have 60 - 21 = 39 cookies left. She will have 10 - 7 = 3 brownies left. The difference is 39 - 3 = 36 cookies. </think> <answer> 36 </answer>
+
+--- step 25  gold=18.0  reward=0.1
+<think> Let'S denote the amount of strawberry jelly sold as S. The grape jelly sold 6 jars * 2 = 12 jars. The raspberry jelly sold 12 jars / 3 = 4 jars. The amount of raspberry jelly is equal to the amount of grape jelly: S = 4 jars. Grape jelly + Strawberry = 6 + S. 4 jars + Str = 6 jars, so S = 6 jars - 4 jars = 2 jars. </think> <answer> 2 </answer>
+
+--- step 25  gold=18.0  reward=0.0
+<think> Let's denote the number of jars sold of each juice as follows: s for strawberry, g for grape, r for raspberry, and p for plum. From the given information, we can set up the following equations:
+
+s = 2 * g (grape jelly twice as much as strawberry jelly)
+r = 2 * p (raspberry jelly twice as much as plum jelly)
+r = 1/3 * g (raspberry jelly sells a third as much as the grape jelly)
+p = 6 (they sold 6 jars of plum jelly today)
+
+We also know that the total number of jars sold is the sum of all four types, so s + g + r + p = 72.
+
+Now, let's substitute r and p in terms of g and s:
+
+r = 2 * 6 (plum jelly sold twice as much as raspberry jelly)
+r = 2 * (1/3 * g) (raspberry jelly equals one third of grape jelly sold)
+
+Since r = 12 and r = 2/3 * g, we can solve for g:
+
+12 = 2/3 * g
+g = 12 * 3/2
+g = 18
+
+Now we can find s:
+
+s = 2 * g
+s = 2 * 18
+s = 36
+
+So, they sold 36 jars of strawberry jelly today.
+
+--- step 25  gold=18.0  reward=0.1
+<think> Let's say they sold 'x' jars of strawberry jelly. Grape jelly sold 2x jars, plum jelly sold x jars, and raspberry jelly sold 2/3 * 2x = 4/3 * x jars. We know they sold 6 jars of plum jelly, so x = 6. Let's say they sold y jars of strawberry jelly. Then the total number of jars sold is 6 + y + 6 + 4y = 24. Combining like terms, we get 5y + 12 = 24. Subtracting 12 from both sides, we get 5y = 12. Dividing by 5, we get y = 12 / 5 = 2.4 jars. They sold 2.4 jars of strawberry jelly. </think> <answer> 2.4 </answer>
+
+--- step 25  gold=18.0  reward=1.1
+<think> If they sold 6 jars of plum jelly, and raspberry jelly sells twice as much as plum jelly, then raspberry jelly sold 6 * 2 = 12 jars today. Since the raspberry jelly sells a third as much as the grape jelly, then grape jelly sold 12 * 3 = 36 jars. Since they sell grape jelly twice as much as strawberry jelly, then strawberry jelly sold 36 / 2 = 18 jars. </think> <answer> 18 </answer>
+
+--- step 25  gold=30.0  reward=1.1
+<think> Lyn donates $240 a year. 1/3 goes to the community pantry project, which is 240 * 1/3 = 80 dollars. 1/2 goes to the local crisis fund, which is 240 * 1/2 = 120 dollars. The remaining amount is 240 - 80 - 120 = 40 dollars. 1/4 of the remaining goes to livelihood project funds, which is 40 * 1/4 = 10 dollars. The rest goes to the contingency fund, which is 40 - 10 = 30 dollars. </think> <answer> 30 </answer>
+
+--- step 25  gold=30.0  reward=1.1
+<think> Lyn donates $240 yearly. The first portion goes to the community pantry project, which is 1/3 of the total, which is $240 * 1/3 = $80. The second portion goes to the local crisis fund, which is 1/2 of the total, which is $240 * 1/2 = $120. Subtracting the pantry and crisis fund contributions, there is $240 - $80 - $120 = $40 remaining. The third portion goes to livelihood project funds, which is 1/4 of the remaining amount, which is $40 * 1/4 = $10. The remaining amount after these three categories is $40 - $10 = $30. </think> <answer> $30 </answer>
+
+--- step 50  gold=16.0  reward=1.1
+<think> Selene buys three sandwiches and a can of fruit juice worth 3 * 2 + 2 = 8 dollars. Tanya buys two hamburgers and two cans of fruit juice worth 2 * 2 + 2 * 2 = 8 dollars. Together, they spend 8 + 8 = 16 dollars. </think> <answer> 16 </answer>
+
+--- step 50  gold=16.0  reward=1.1
+<think> Selene spends 3 * 2 + 1 * 2 = $8. Tanya spends 2 * 2 + 2 * 2 = $8. Together, they spend 8 + 8 = $16. </think> <answer> 16 </answer>
+
+--- step 50  gold=16.0  reward=0.1
+<think> Selene buys 3 sandwiches at $2 each, so she spends 3 * 2 = $6. She also buys a can of fruit juice at $2. Tanya buys 2 hamburgers at $2 each, spending 2 * 2 = $4. She also buys 2 cans of fruit juice at $2 each, spending 2 * 2 = $4. Combined, they spend 6 + 2 + 4 + 2 = $14. </think> <answer> $14 </answer>
+
+--- step 50  gold=16.0  reward=1.1
+<think> A sandwich costs $2, so three sandwiches cost 3 * 2 = 6 dollars. A can of fruit juice costs $2, so two cans cost 2 * 2 = 4 dollars. Selene spends 6 + 2 = 8 dollars. A hamburger costs $2, so two hamburgers cost 2 * 2 = 4 dollars. Two cans cost 2 * 2 = 4 dollars. Tanya spends 4 + 4 = 8 dollars. Together, they spend 8 + 8 = 16 dollars. </think> <answer> 16 </answer>
+
+--- step 50  gold=1152.0  reward=1.1
+<think> First, we convert everything to inches: Sara's birdhouse is 12 inches wide, 24 inches tall, and 24 inches deep. Jake's birdhouse is 16 inches wide, 20 inches tall, and 18 inches deep. The volume of Sara's birdhouse is 12 * 24 * 24 = 6912 cubic inches. The volume of Jake's birdhouse is 16 * 20 * 18 = 5760 cubic inches. The difference in volume is 6912 - 5760 = 1152 cubic inches. </think> <answer> 1152 </answer>
+
+--- step 50  gold=1152.0  reward=0.1
+<think> 1 foot is equal to 12 inches. So the first birdhouse is 1 * 12 = 12 inches wide. The second birdhouse is 16 / 12 = 1.33 inches wide. The first birdhouse is 2 * 12 = 24 inches tall. The second birdhouse is 20 / 12 = 1.67 inches tall. The first birdhouse is 2 * 12 * 12 = 288 cubic inches. The second birdhouse is 1.67 * 1.33 * 18 * 18 = 786.5 cubic inches. The difference in volume is 288 - 786.5 = -498.5 cubic inches. </think> <answer> -498.5 </answer>
+
+--- step 50  gold=1152.0  reward=0.1
+<think> 1 foot is equal to 12 inches, so the first birdhouse is 1 * 12 = 12 inches wide, 2 * 12 = 24 inches tall, and 2 * 12 = 24 inches deep. The volume is 12 * 24 * 24 = 6,912 cubic inches. The second birdhouse is 16 / 12 = 1.33 inches wide, 20 / 12 = 1.67 inches tall, and 18 / 12 = 1.5 inches deep. The volume is 1.33 * 1.67 * 1.5 = 3.37 cubic inches. The difference in volume is 6,912 - 3.37 = 6,908.63 cubic inches. </think> <answer> 6,908.63 </answer>
+
+--- step 50  gold=1152.0  reward=1.1
+<think> Sara's birdhouse is 12 inches wide, 24 inches tall and 24 inches deep. The volume is 12 * 24 * 24 = 6912 cubic inches. Jake's birdhouse is 16 * 20 * 18 = 5760 cubic inches. The difference in volume is 6912 - 5760 = 1152 cubic inches. </think> <answer> 1152 </answer>
+
+--- step 50  gold=156.0  reward=0.1
+<think> The buses held 15 people each, so there are 15 / 15 = 1 bus. The taxis were twice as many as the trucks, meaning there were 12 * 2 = 24 taxis. Some motorbikes held 1 person each, so if there were 18 motorbikes, they held 18 * 1 = 18 passengers. The cars held 3 people each, so if there were 30 cars, they held 30 * 3 = 90 passengers. Now add up all the passengers: 15 (buses) + 12 (trucks) + 24 (taxis) + 18 (motorbikes) + 90 (cars) = 169 passengers. </think> <answer> 169 </answer>
+
+--- step 50  gold=156.0  reward=0.1
+<think> James has seen 12 trucks, so in total, 12 * 2 = 24 people. The buses have 15 people each, so 2 * 15 = 30 people. The taxis have 2 people each, so 1 * 2 = 2 people. The cars have 3 people each, so 30 * 3 = 90 people. Adding these together, James has seen 24 + 30 + 2 + 90 = 146 passengers today. </think> <answer> 146 </answer>
+
+--- step 75  gold=18.0  reward=1.1
+<think> The total number of desserts is 42 + 63 + 21 = 126 desserts. There are 7 people, so each person gets 126 / 7 = 18 desserts. </think> <answer> 18 </answer>
+
+--- step 75  gold=18.0  reward=1.1
+<think> The total desserts are 42 cookies + 63 pieces of candy + 21 brownies = 126 desserts. Each person gets 126 / 7 = 18 desserts. </think> <answer> 18 </answer>
+
+--- step 75  gold=18.0  reward=1.1
+<think> Pat has a total of 42 cookies + 63 pieces of candy + 21 brownies = 126 desserts. There are 7 people in her family, so each person will get 126 desserts / 7 people = 18 desserts. </think> <answer> 18 </answer>
+
+--- step 75  gold=18.0  reward=1.1
+<think> The total number of desserts is 42 cookies + 63 pieces of candy + 21 brownies = 126 desserts. Divided among 7 people, each person will get 126 / 7 = 18 desserts. </think> <answer> 18 </answer>
+
+--- step 75  gold=70.0  reward=1.1
+<think> The total score needed for the class to achieve an average of 85 is 85 * 10 = 850 points. The total score from the 92 and 80 students is 92 * 5 + 80 * 4 = 880 points. The last student needs to score at least 850 - 880 = 70 points to make the teacher happy. </think> <answer> 70 </answer>
+
+--- step 75  gold=70.0  reward=1.1
+<think> The current total score is (5 * 92) + (4 * 80) = 460 + 320 = 780. To average at least 85, the total score should be 85 * 10 = 850. The last student would have to score at least 850 - 780 = 70. </think> <answer> 70 </answer>
+
+--- step 75  gold=70.0  reward=1.1
+<think> The total points for the group with scores of 92 are 5 * 92 = 460 points. The total points for the group with scores of 80 are 4 * 80 = 320 points. So, the class total would be 780. To achieve an average of at least 85, the class total should be at least 85 * 10 = 850 points. So, the last student would have to score 850 - 780 = 70 points. </think> <answer> 70 </answer>
+
+--- step 75  gold=70.0  reward=1.1
+<think> The total score for the 5 students who scored 92 is 5 * 92 = 460. The total score for the 4 students who scored 80 is 4 * 80 = 320. Together, that is 460 + 320 = 780. To achieve an average of 85, the total score needs to be 10 * 85 = 850. So, the last student would need to score 850 - 780 = 70. </think> <answer> 70 </answer>
+
+--- step 75  gold=2.0  reward=0.0
+<think> Canada is 1.5 times bigger than the United States, so the size of Canada is 1.5 times the size of the United States. Russia is 1/3 bigger than Canada, so its size is 1.5 * (1 + 1/3). To find out how many times bigger Russia is than the United States, we divide Russia's size by the United States's size. </think> <answer> 2
+
+--- step 75  gold=2.0  reward=0.1
+<think> Canada is 1.5 times bigger than the United States, so using this, Russia is 1.5 * (1.5) = 2.25 times bigger than the United States. </think> <answer> 2.25 </answer>
+
+--- step 100  gold=1210.0  reward=1.1
+<think> The total calories in the block is 110 * 16 = 1760 calories. Rick has eaten 5 servings, so there are 16 - 5 = 11 servings remaining. The remaining calories are 11 * 110 = 1210 calories. </think> <answer> 1210 </answer>
+
+--- step 100  gold=1210.0  reward=1.1
+<think> There are 110 * 16 = 1,760 calories in a block of cheese. Rick has eaten 5 servings, so there are 16 - 5 = 11 servings remaining. There are 110 * 11 = 1,210 calories remaining in the block. </think> <answer> 1,210 </answer>
+
+--- step 100  gold=1210.0  reward=1.1
+<think> Each block has 16 servings, so there are 110 * 16 = 1760 calories in total. Rick has already eaten 5 servings, so there are 110 * 5 = 550 calories consumed. The remaining calories are 1760 - 550 = 1210 calories. </think> <answer> 1210 </answer>
+
+--- step 100  gold=1210.0  reward=1.1
+<think> The total calories in the block is 110 * 16 = 1760 calories. Rick has already eaten 5 servings, which is 5 * 110 = 550 calories. The remaining calories are 1760 - 550 = 1210 calories. </think> <answer> 1210 </answer>
+
+--- step 100  gold=20.0  reward=1.1
+<think> Each chicken lays 6 eggs a week, so 10 chickens lay 6 * 10 = 60 eggs a week. There are 12 eggs in a dozen, so 60 eggs are 60 / 12 = 5 dozen. In one week, she makes $10, so in two weeks she makes $10 * 2 = $20. </think> <answer> 20 </answer>
+
+--- step 100  gold=20.0  reward=1.1
+<think> 10 chickens lay 6 eggs each per week, so there are 10 * 6 = 60 eggs in a week. There are 12 in a dozen, so there are 60 / 12 = 5 dozen eggs in a week. Jane sells the eggs for $2 per dozen, so she makes 5 * 2 = $10 in a week. In two weeks, she will make 10 * 2 = $20. </think> <answer> 20 </answer>
+
+--- step 100  gold=20.0  reward=1.1
+<think> Each chicken lays 6 eggs per week, so 10 chickens will lay 10 * 6 = 60 eggs per week. A dozen equals 12 eggs, so 60 eggs is equivalent to 60 / 12 = 5 dozens of eggs. Jane can sell these 5 dozens for $2, so she will make 5 * $2 = $10 per week. Over 2 weeks, she will make 2 * $10 = $20. </think> <answer> $20 </answer>
+
+--- step 100  gold=20.0  reward=0.1
+<think> Each chicken lays 6 eggs per week, so 10 chickens lay 10 * 6 = 60 eggs per week. These 60 eggs make a dozen, so she has 60 dozen eggs per week. She sells these eggs for $2 per dozen, so she makes 60 * 2 = $120 per week. In two weeks, she will make $120 * 2 = $240. </think> <answer> 240 </answer>
+
+--- step 100  gold=1.0  reward=1.1
+<think> At the end of the last training, Jon can throw a ball at 80 * 1.2 = 96 miles per hour. He went through training for 4 weeks * 4 weeks = 16 weeks in total. He gained 96 - 80 = 16 miles per hour. So, he gained 16 / 16 = 1 mile per hour per week. </think> <answer> 1 </answer>
+
+--- step 100  gold=1.0  reward=1.1
+<think> Jon's training period is 4 weeks x 4 weeks = 16 weeks. His new fastball speed is 80 + (80 * 0.2) = 96 mph. The speed gain over 16 weeks is 96 - 80 = 16 mph. Therefore, he gained 16 / 16 = 1 mph per week. </think> <answer> 1 </answer>
+
+--- step 125  gold=72.0  reward=1.1
+<think> James scores 4 touchdowns per game, and each touchdown is worth 6 points, so he scores 4 * 6 = 24 points per game. There are 15 games in the season, so he scores 24 * 15 = 360 points from touchdowns. Additionally, he scores 2 points for 6 2 point conversions, so he scores 2 * 6 = 12 points for 2 point conversions. Therefore, James scores a total of 360 + 12 = 372 points in the season. The old record was 300 points during the season. So, he beats the old record by 372 - 300 = 72 points. </think> <answer> 72 </answer>
+
+--- step 125  gold=72.0  reward=1.1
+<think> For touchdowns, James scores 4 touchdowns per game, so for 15 games, he scores 4 * 15 = 60 touchdowns. Each touchdown is worth 6 points, so he scores 60 * 6 = 360 points from touchdowns. Additionally, he scores 2 point conversions 6 times, totaling 2 * 6 = 12 points. Thus, he scores a total of 360 + 12 = 372 points. The old record was 300 points, so James beat the old record by 372 - 300 = 72 points. </think> <answer> 72 </answer>
+
+--- step 125  gold=72.0  reward=1.1
+<think> James scores 4 touchdowns per game, so he scores 4 * 6 = 24 points per game. With 15 games, he scores 24 * 15 = 360 points from touchdowns. He also scores 2 point conversions 6 times, which adds 6 * 2 = 12 points. In total, he scores 360 + 12 = 372 points. The old record was 300 points, so James beat it by 372 - 300 = 72 points. </think> <answer> 72 </answer>
+
+--- step 125  gold=72.0  reward=1.1
+<think> James scores 4 touchdowns per game, and each touchdown is worth 6 points, so he scores 4 * 6 = 24 points per game. There are 15 games in the season, so James scores 24 * 15 = 360 points from touchdowns. Additionally, he scores 2 point conversions 6 times, which gives him 2 * 6 = 12 points. Therefore, James scores a total of 360 + 12 = 372 points during the season. The old record was 300 points, so James beat the record by 372 - 300 = 72 points. </think> <answer> 72 </answer>
+
+--- step 125  gold=8.0  reward=1.1
+<think> A 24-pack makes 24 bottles. On the first day, they drank 1/3, so 1/3 * 24 = 8 bottles. That leaves 24 - 8 = 16 bottles. On the second day, they drank 1/2 of what was left, so 1/2 * 16 = 8 bottles. After 2 days, they have 16 - 8 = 8 bottles of water remaining. </think> <answer> 8 </answer>
+
+--- step 125  gold=8.0  reward=1.1
+<think> The family drank 1/3 of 24, which is 24 / 3 = 8 bottles. After the first day, there are 24 - 8 = 16 bottles left. On the second day, they drank 1/2 of the remaining 16, which is 16 / 2 = 8 bottles. So after 2 days, there are 16 - 8 = 8 bottles left. </think> <answer> 8 </answer>
+
+--- step 125  gold=8.0  reward=1.1
+<think> The family drank 1/3 of the 24 bottles, so 24 * 1/3 = 8 bottles were drunk on the first day. This leaves 24 - 8 = 16 bottles. On the second day, they drank 1/2 of the remaining 16 bottles, so 16 * 1/2 = 8 bottles were drunk. After the second day, 16 - 8 = 8 bottles remain. </think> <answer> 8 </answer>
+
+--- step 125  gold=8.0  reward=1.1
+<think> A 24 pack of bottled water divided by 3 is 24 / 3 = 8 bottles. Since they drank 1/3 of the total, there are 24 - 8 = 16 bottles left. After the first day, they drank 1/2 of 16, which is 16 / 2 = 8 bottles. Subtracting these 8 from 16 leaves 16 - 8 = 8 bottles remaining. </think> <answer> 8 </answer>
+
+--- step 125  gold=50.0  reward=1.1
+<think> Tim sleeps 6 hours a day for 5 days, so he sleeps 6 * 5 = 30 hours in those 5 days. For the other 2 days, he sleeps 10 hours a day, so he sleeps 10 * 2 = 20 hours in those 2 days. In total, he sleeps 30 + 20 = 50 hours. </think> <answer> 50 </answer>
+
+--- step 125  gold=50.0  reward=1.1
+<think> Tim sleeps 6 * 5 = 30 hours for the first 5 days. For the other 2 days, he sleeps 10 * 2 = 20 hours. In total, he sleeps 30 + 20 = 50 hours. </think> <answer> 50 </answer>
+
+--- step 150  gold=7.0  reward=1.1
+<think> 1/3 of 42 is 42 / 3 = 14 schools. She applied to 14 schools. Of those 14 schools, 1/2 got her accepted, so 14 * 1/2 = 7 schools were accepted. </think> <answer> 7 </answer>
+
+--- step 150  gold=7.0  reward=1.1
+<think> Mandy applied to 42 / 3 = 14 schools. She got into half of those, so 14 / 2 = 7 schools. </think> <answer> 7 </answer>
+
+--- step 150  gold=7.0  reward=1.1
+<think> Mandy applied to 42 / 3 = 14 schools. She got into 14 / 2 = 7 schools. </think> <answer> 7 </answer>
+
+--- step 150  gold=7.0  reward=1.1
+<think> 1/3 of 42 is 42 / 3 = 14 schools where she applied. She got accepted to half of those, so it is 14 / 2 = 7 schools. </think> <answer> 7 </answer>
+
+--- step 150  gold=288.0  reward=1.1
+<think> Since she spends 1/5 of her time watching TV, the remaining time is 1 - 1/5 = 4/5. She then spends 1/4 of this left time studying. 4/5 * 1/4 = 1/5 of the total day is spent studying. There are 86400 seconds in a day, so 86400 * 1/5 = 17280 seconds is the time spent studying in a day. Since there are 60 seconds in a minute, she spends 17280 / 60 = 288 minutes studying each day. </think> <answer> 288 </answer>
+
+--- step 150  gold=288.0  reward=1.1
+<think> 24 hours make a day. So, in a day, there are 24 * 60 = 1440 minutes. Mia spent 1/5 of her day watching TV, which is 1440 * (1/5) = 288 minutes. Now, 1440 - 288 = 1152 minutes are left. 1/4 of the time left is 1152 / 4 = 288 minutes. So, Mia spent 288 minutes on studying. </think> <answer> 288 </answer>
+
+--- step 150  gold=288.0  reward=0.1
+<think> First, she spent 1/5 of her day watching TV, which is 1 * 12 = 12 hours. Two-thirds time is 12 / 2 = 6 hours left. One-fourth of this time is 6 / 4 = 1.5 hours. To convert 1.5 hours to minutes, you multiply by 60, which is 1.5 * 60 = 90 minutes. So she studied for 90 minutes each day. </think> <answer> 90 </answer>
+
+--- step 150  gold=288.0  reward=1.1
+<think> There are 24 hours in a day, and 1/5 of that is 24 * 1/5 = 4.8 hours. That leaves 24 - 4.8 = 19.2 hours. There are 60 minutes in an hour, so 19.2 hours is 19.2 * 60 = 1152 minutes. 1/4 of that time is 1152 * 1/4 = 288 minutes. So she studies 288 minutes each day. </think> <answer> 288 </answer>
+
+--- step 150  gold=138.0  reward=0.1
+<think> Madeline needs a total of 1200 + 400 + 200 + 60 + 200 = $2260 for this month. At $15 per hour, it will take 2260 / 15 = 149.33 hours. Rounding up, she will need to work 150 hours this month. </think> <answer> 150 </answer>
+
+--- step 150  gold=138.0  reward=1.1
+<think> Madeline needs $1200 for rent + $400 for groceries + $200 for medical expenses + $60 for utilities + $200 for saving is $1200 + $400 + $200 + $60 + $200 = $2060. She makes $15 per hour, so she needs to work 2060 / 15 = 137.33 hours. Since she can’t work a fraction of an hour, Madeline will need to work 138 hours this month. </think> <answer> 138 </answer>

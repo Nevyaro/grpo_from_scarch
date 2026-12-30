@@ -164,3 +164,8 @@ The reference also gets seeds 1 and 2 at 300 steps, to compare three seeds with 
 Phase 3: E8 beats the reference on validation (three seeds each). E8 goes to the final test.
 For each E8 seed, take its best validation checkpoint. Score it on SVAMP, GSM8K test (second look),
 MATH-500 and IFEval. Report the mean of the three seeds, with paired intervals against base and V1.
+
+## D27. Phase 4 result (2026-12-30)
+The three E8 seeds did not beat V1 on test: GSM8K 71.5 vs 73.2 (-1.7 [-3.4, -0.1]), no clear
+difference on SVAMP, MATH-500 and IFEval. The validation gain did not carry over.
+V1 stays the released model. No setting is changed after seeing the test scores.

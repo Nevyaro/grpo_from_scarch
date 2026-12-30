@@ -1,0 +1,368 @@
+
+--- step 25  gold=396.0  reward=1.1
+<think> June has 30 days, with 8 weekend days, leaving 30 - 8 = 22 weekdays. Vivian plays 10 songs per day on weekdays, so she plays a total of 10 * 22 = 220 songs in June. Clara plays 2 fewer songs each day, so she plays 10 - 2 = 8 songs per day on weekdays. She plays 8 * 22 = 176 songs in June. Together, the total number of songs they both listened to in June is 220 + 176 = 396 songs. </think> <answer> 396 </answer>
+
+--- step 25  gold=396.0  reward=0.1
+<think> There are 30 days in June, hence 30 - 8 = 22 days. Vivian listened to 30 * 10 = 300 songs. Clara listened to 22 * (10 - 2) = 196 songs. Together, they listened to 300 + 196 = 496 songs. </think> <answer> 496 </answer>
+
+--- step 25  gold=396.0  reward=1.1
+<think> June has 30 days. There were 30 - 8 = 22 weekdays in June. Vivian plays 10 songs every weekday, so she listens to 10 * 22 = 220 songs in total. Clara plays 2 fewer songs each day, so she plays 10 - 2 = 8 songs per weekday. In total, Clara listens to 8 * 22 = 176 songs in June. The total number of songs they both listened to is 220 + 176 = 396 songs. </think> <answer> 396 </answer>
+
+--- step 25  gold=396.0  reward=1.1
+<think> There are 30 days in June, and 8 weekend days, so 30 - 8 = 22 days are weekdays. Vivian plays 10 songs every weekday, so she plays 22 * 10 = 220 weekday songs. Clara plays 2 fewer songs each day than Vivian, so she plays 10 - 2 = 8 songs each weekday. Clara plays 8 songs every weekday, and there are 22 weekdays, so she plays 22 * 8 = 176 weekday songs. Together, they play 220 + 176 = 396 weekday songs. The answer is 396. </think> <answer> 396 </answer>
+
+--- step 25  gold=396.0  reward=1.1
+<think> There are 30 days in June, with 8 weekend days missing, so there are 30 - 8 = 22 weekdays. Vivian listens to 10 songs every weekday, which is a total of 10 * 22 = 220 songs. Clara listens to 2 fewer songs each day, so she listens to 10 - 2 = 8 songs every weekday. Clara completes 8 * 22 = 176 songs in June. Together, they listen to 220 + 176 = 396 songs in June. </think> <answer> 396 </answer>
+
+--- step 25  gold=396.0  reward=0.1
+<think> Vivian plays 10 songs per day, so in a week she plays 10 * 7 = 70 songs. Clara plays 2 fewer songs per day, so she plays 10 - 2 = 8 songs per day. In a week, she plays 8 * 7 = 56 songs. The total number of songs the both played in June is the number of songs that Vivian played in June plus the number of songs that Clara played in June, which equals 70 + 56 = 126 songs. The total number of songs they both listened to in that month is 126 songs. </think> <answer> 126 </answer>
+
+--- step 25  gold=396.0  reward=1.1
+<think> There are 30 days in June, so 30 - 8 = 22 days they played songs. Vivian plays 10 songs per day, so in 22 days she plays 10 * 22 = 220 songs. Clara plays 10 - 2 = 8 songs per day. In 22 days, Clara plays 8 * 22 = 176 songs. Together, they played 220 + 176 = 396 songs in June. </think> <answer> 396 </answer>
+
+--- step 25  gold=396.0  reward=0.1
+<think> June has 30 days, and 8 of them were weekends. That means it was 30 - 8 = 22 days having the weekdays. If Vivian plays 10 songs each day during the weekdays, she plays 10 * 22 = 220 songs. Clara plays 2 fewer songs each day, so she plays 10 - 2 = 8 songs per day during the weekdays. She plays a total of 8 * 22 = 176 songs during the weekdays. Together, they play 220 + 176 = 396 songs during the weekdays in June. There were 8 days in June played for the weekend. So they played a total of 8 * 10 = 80 songs during the weekend. The total number of songs they listened to in June is 396 + 80 = 476 songs. </think> <answer> 476 </answer>
+
+--- step 25  gold=1860.0  reward=1.1
+<think> Let's say the number of guests wanting chicken is x. Then the number of guests wanting steak is 3x. Together, that's 4x guests. Since there are 80 guests total, 4x = 80. Therefore, x = 80 / 4 = 20. So there are 20 x's wanting chicken and 60 x's wanting steak. The total cost for chicken is 20 x $18 = $360. The total cost for steak is 60 x $25 = $1500. The total catering budget is $360 + $1500 = $1860. </think> <answer> 1860 </answer>
+
+--- step 25  gold=1860.0  reward=1.1
+<think> Jenny has 80 guests in total. Let's assume x is the number of guests who want chicken. Since 3 times as many want steak, the number of guests wanting steak is 3x. So, x + 3x = 80 -> 4x = 80 -> x = 20. Therefore, there are 20 guests wanting chicken and 60 guests wanting steak. The total cost for chicken would be 20 * $18 = $360, and the total cost for steak would be 60 * $25 = $1500. The total catering budget would be $360 + $1500 = $1860. </think> <answer> $1860 </answer>
+
+--- step 50  gold=20.0  reward=1.1
+<think> There are 5 people planting the flowers in total. If they planted 200 flowers over 2 days, each person planted 200 / 5 = 40 flowers. Since they planted for 2 days, James planted 40 / 2 = 20 flowers each day. </think> <answer> 20 </answer>
+
+--- step 50  gold=20.0  reward=1.1
+<think> James and his 4 friends planted 200 flowers together in 2 days. Therefore, they planted 200 / 2 = 100 flowers per day. Since they all planted the same number of flowers, and there are 5 people planting flowers, each person planted 100 / 5 = 20 flowers per day. </think> <answer> 20 </answer>
+
+--- step 50  gold=20.0  reward=0.1
+<think> The total number of people planting flowers is 5 (James and 4 friends). So, each person planted 200 flowers / 5 people = 40 flowers. In 2 days, James planted 40 flowers/day * 2 days = 80 flowers. </think> <answer> 80 </answer>
+
+--- step 50  gold=20.0  reward=1.1
+<think> James and his 4 friends made a total of 1 + 1 + 1 + 1 + 1 = 5 people who planted flowers. Together, they planted a total of 200 flowers in 2 days. The number of flowers each person planted per day is 200 / (5 x 2) = 20 flowers. </think> <answer> 20 </answer>
+
+--- step 50  gold=20.0  reward=0.1
+<think> There are 1 + 4 = 5 people planting flowers. They planted a total of 200 flowers in 2 days. So they each planted 200 / 5 = 40 flowers per day. Since there are 3 days in each of the 2 days (Monday and Wednesday or Monday and Tuesday), they each planted 40 / 3 = 13.33 flowers per day. </think> <answer> 13.33 </answer>
+
+--- step 50  gold=20.0  reward=1.1
+<think> James and his 4 friends made 1 + 4 = 5 people in total. So, they planted 200 flowers / 5 people = 40 flowers per person. Since James planted the same number of flowers, he planted 40 flowers / 2 days = 20 flowers per day. </think> <answer> 20 </answer>
+
+--- step 50  gold=20.0  reward=1.1
+<think> James and his 4 friends are a total of 5 people. They planted 200 flowers in 2 days, so they planted 200 / 2 = 100 flowers per day. Since there are 5 people, each person planted 100 / 5 = 20 flowers per day. James planted 20 flowers in a day. </think> <answer> 20 </answer>
+
+--- step 50  gold=20.0  reward=0.1
+<think> The total number of people planting flowers is James + 4 friends = 1 + 4 - 1 = 4 people. Together, they planted 200 flowers in 2 days. So, they planted 200 / 2 = 100 flowers per day. Since there are 4 people, they planted 100 / 4 = 25 flowers per person per day. James planted 25 flowers in a day. </think> <answer> 25 </answer>
+
+--- step 50  gold=140.0  reward=1.1
+<think> The shoe discount is 40 percent off, so each pair is 50 * 0.40 = $20 cheaper. Therefore, the price of each pair after the discount is 50 - 20 = $30. Daniela buys 2 pairs, so the total price for the shoes is 2 * 30 = $60. The dress has a 20 percent off, so the price after the discount is 100 * 0.20 = $20 cheaper. Therefore, the price of the dress is 100 - 20 = $80. Daniela buys a dress, so she spends $80 on it. The total amount Daniela spends is 60 + 80 = $140. </think> <answer> 140 </answer>
+
+--- step 50  gold=140.0  reward=1.1
+<think> The original price of each pair of shoes is $50. With a 40 percent discount, each pair of shoes is now 50 * (1 - 0.4) = 30 dollars. Since she buys 2 pairs, the total cost is 2 * 30 = 60 dollars. The dress has an 20 percent discount at $100, so the cost is 100 * (1 - 0.2) = 80 dollars. Overall, she spends 60 + 80 = 140 dollars. </think> <answer> 140 </answer>
+
+--- step 75  gold=6.0  reward=0.1
+<think> Alexa spent 1/4 of the time it took Ethan to learn the tricks, so Ethan took 12 tricks * 4 = 48 days to learn. Alexa's vacation took 1 week and 2 days, which is 7 + 2 = 9 days. Since Alexa spent 1/4 of Ethan's time, Ethan took 9 * 4 = 36 days. Joey spent half as much time as Ethan doing the tricks, so Joey took 36 / 2 = 18 days. Joey learned swimming in those 18 days. </think> <answer> 18 days </answer>
+
+--- step 75  gold=6.0  reward=0.1
+<think> Alexa spent 3/4ths of the time Ethan spent learning the tricks, which is (3/4) * 12 = 9 days. Joey spent half as much time as Ethan learning to swim, which is 9 / 2 = 4.5 days. Alexa stayed for a week and 2 days, which is 1 * 7 + 2 = 9 days. Since Alexa stayed 9 days, Joey spent the same time learning to swim, which is 4.5 days. </think> <answer> 4.5 </answer>
+
+--- step 75  gold=6.0  reward=1.1
+<think> The time Alexa spent on vacation is 7 days and 2 days, which is 7 + 2 = 9 days. This is 3/4ths of the time it took Ethan to learn 12 tricks. So, Ethan's time is 9 / 3/4 = 9 / 0.75 = 12 days to learn 12 tricks. Joey spent half as much time as Ethan to learn swimming. So, Joey spent 12 / 2 = 6 days to learn swimming. </think> <answer> 6 </answer>
+
+--- step 75  gold=6.0  reward=0.1
+<think> Alexa spent 7 + 2 = 9 days on vacation. She was there for 3/4ths, so this is 3/4 * 9 = 6.25 days. Which means she spent 6.25 days learning the fencing tricks. Ethan spent the same time, 6.25 days. Joey spent half this time, 6.25 / 2 = 3.125 days. So it takes Joey 3.125 days to learn to swim. </think> <answer> 3.125 </answer>
+
+--- step 75  gold=6.0  reward=1.1
+<think> Alexa's vacation lasted 7 + 2 = 9 days. It took Ethan 9 / (3 / 4) = 9 / (3 * 1/4) = 9 / (3 * 1/4) = 9 * (4/3) = 12 days. Since Joey spent half this time learning to swim, Joey spent 12 / 2 = 6 days learning to swim. </think> <answer> 6 </answer>
+
+--- step 75  gold=6.0  reward=0.1
+<think> Alexa spent 7 * 2 = 14 days on vacation. She was on vacation for 3/4ths of the time it took Ethan to learn 12 tricks, so that would be 14 / (3/4) = 14 * (4/3) = 19.33 days. Joey spent half as much time as Ethan, so that would be 19.33 / 2 = 9.6667, which we can round to 9.67 days. So, it took Joey 9.67 days to learn swimming. </think> <answer> 9.67 </answer>
+
+--- step 75  gold=6.0  reward=1.1
+<think> Alexa's vacation time is 3/4ths of Ethan's learning time. Let's call Ethan's learning time E days. So, Alexa's vacation time = 3/4 * E days = 3E/4 days. We know that Alexa spent 7 days and 2 days on vacation. So, 3E/4 = 9 days. Multiplying both sides by 4/3 gives E = 12 days. Joey spent half of this time learning to swim. So, Joey spent 12 / 2 = 6 days learning to swim. </think> <answer> 6 </answer>
+
+--- step 75  gold=6.0  reward=0.1
+<think> Alexa spent 3/4ths of the time it took Ethan to learn 12 fencing tricks. This means Alexa spent 3/4 * 12 = 9 days. Joey spent half as much time as Ethan, which is 9 / 2 = 4.5 days. Alexa spent a week and 2 days, which is 7 + 2 = 9 days. So, Joey learned swimming in 9 / 4.5 = 2 days. </think> <answer> 2 </answer>
+
+--- step 75  gold=57.0  reward=1.1
+<think> The mom dog eats 1.5 cups of food, three times a day, so she consumes 1.5 * 3 = 4.5 cups of food per day. Over 6 days, she will consume 4.5 * 6 = 27 cups of food. 
+Each puppy eats 0.5 cups of food, twice a day, so each puppy consumes 0.5 * 2 = 1 cup of food per day. With 5 puppies, the total food consumed by the puppies per day is 1 * 5 = 5 cups of food. Over 6 days, the puppies will consume 5 * 6 = 30 cups of food.
+Adding the food for both the mom dog and the puppies, Joy will need 27 + 30 = 57 cups of food for the next 6 days. </think> <answer> 57 </answer>
+
+--- step 75  gold=57.0  reward=1.1
+<think> The mom dog eats 1.5 cups of food, three times a day, which is a total of 1.5 * 3 = 4.5 cups per day. Over 6 days, she will need 4.5 * 6 = 27 cups. Each of the 5 puppies eats 1/2 cup of food, twice a day, which is a total of 1/2 * 2 = 1 cup per day per puppy. Over 6 days, each puppy will need 1 * 6 = 6 cups. With 5 puppies, that is a total of 5 * 6 = 30 cups. Altogether, there will be 27 + 30 = 57 cups of food needed for the next 6 days. </think> <answer> 57 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The total number of pages in the stack is 12 * 80 = 960 pages. With 6 books, the average number of pages in each book is 960 / 6 = 160 pages. </think> <answer> 160 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The stack is 12 inches thick and 80 pages per inch, so it has 12 * 80 = 960 pages. There are 6 books, so each book has 960 / 6 = 160 pages on average. </think> <answer> 160 </answer>
+
+--- step 100  gold=160.0  reward=0.1
+<think> 12 inches thick divided by 80 pages per inch is 12 / 80 = 0.15 books per page. With 6 books, each book would be 0.15 / 6 = 0.025 inch thick on average. Each book has 0.025 * 80 = 2 pages on average. </think> <answer> 2 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The stack of books is 12 inches thick. Since 80 pages make one inch, there are 12 * 80 = 960 pages in the stack. If Jack has 6 books, the average number of pages per book is 960 / 6 = 160 pages. </think> <answer> 160 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The stack is 12 inches thick and each inch has 80 pages, so there are 12 * 80 = 960 pages in total. Jack has 6 books, so each book has an average of 960 / 6 = 160 pages. </think> <answer> 160 </answer>
+
+--- step 100  gold=160.0  reward=0.1
+<think> The stack is 12 inches thick and that's 1 inch per 80 pages, so there are 12 / 80 = 0.15 books per page. Since Jack has 6 books, each one has 0.15 / 6 = 0.025 books per page. On average, each book has 0.025 * 80 = 2 pages. </think> <answer> 2 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The total number of pages is 12 inches * 80 pages / inch = 960 pages. Since he has 6 books, each one has 960 pages / 6 = 160 pages. </think> <answer> 160 </answer>
+
+--- step 100  gold=160.0  reward=1.1
+<think> The stack is 12 inches thick. If 80 pages = 1 inch, then 12 inches = 12 * 80 = 960 pages. There are 6 books. Each book has an average of 960 / 6 = 160 pages. </think> <answer> 160 </answer>
+
+--- step 100  gold=3.0  reward=0.1
+<think> First, we find the number of sandstone layers: 25 - 5 - 5 = 15 layers. Half of these are sandstone, leaving 15 / 2 = 7.5. Since we can't have half a layer, we round down to 7 layers. Remaining: 15 - 7 = 8 layers. Four of these are quartz, leaving 8 - 4 = 4 layers. Half of these are shale, leaving 4 / 2 = 2 layers. The rest must be different kinds of rock: 4 - 2 = 2 kinds. </think> <answer> 2 </answer>
+
+--- step 100  gold=3.0  reward=1.1
+<think> There are 25 - 5 = 20 layers that are not limestone. Half of these are sandstone, so there are 20 / 2 = 10 sandstone layers. Four of these are quartz, leaving 10 - 4 = 6 layers. Half of these are shale, so there are 6 / 2 = 3 shale layers. The rest are different kinds of rock, so there are 6 - 3 = 3 different kinds of rock that make up only one layer. </think> <answer> 3 </answer>
+
+--- step 125  gold=210.0  reward=0.1
+<think> With each treatment, the number of fleas is halved. After 4 treatments, 14 fleas are left. So, the number of fleas after 3 treatments would be 14 * 2 = 28 fleas. Similarly, after 2 treatments, it would be 28 * 2 = 56 fleas. After 1 treatment, it would be 56 * 2 = 112 fleas. And after the first treatment, the dog had 112 fleas. The difference is 112 - 14 = 98 fleas. </think> <answer> 98 </answer>
+
+--- step 125  gold=210.0  reward=0.1
+<think> After each treatment, the dog has half as many fleas as it had before. After four treatments, the dog has 14 fleas left. This means that before the treatments, the dog had 14 * 2 * 2 * 2 * 2 = 256 fleas. So before the treatments there were 256 - 14 = 242 more fleas than after. </think> <answer> 242 </answer>
+
+--- step 125  gold=210.0  reward=1.1
+<think> Four treatments result in half as many fleas every time, so multiplying 14 by two divides the number of fleas in half three times. 14 * 2 = 28 fleas after the first treatment. 28 * 2 = 56 fleas after the second treatment. 56 * 2 = 112 fleas after the third treatment. 112 * 2 = 224 fleas after the fourth treatment. The dog had 224 - 14 = 210 more fleas before the flea treatments than after. </think> <answer> 210 </answer>
+
+--- step 125  gold=210.0  reward=0.1
+<think> After the first treatment, the dog has 14 / 2 = 7 fleas left. After the second treatment, the dog has 7 / 2 = 3.5, which rounds down to 3 fleas left. After the third treatment, the dog has 3 / 2 = 1.5, which rounds down to 1 flea left. After the fourth treatment, the dog has 1 / 2 = 0.5, which rounds down to 0 fleas remaining. The dog had 7 - 0 = 7 more fleas before the treatments than after. </think> <answer> 7 </answer>
+
+--- step 125  gold=210.0  reward=0.1
+<think> After one treatment, the dog's fleas are 2 * 14 = 28 fleas. After two treatments, the dog has 2 * 14 / 2 = 14 fleas. After three treatments, the dog has 2 * 14 / 2 / 2 = 7 fleas. After four treatments, the dog has 2 * 14 / 2 / 2 / 2 = 3.5 fleas (if we assume a non-integer number of fleas that results from rounding). Since we cannot have partial fleas, we round down to 3 fleas after four treatments. So the dog had 14 - 3 = 11 fleas before the treatments. The difference is 14 - 11 = 3 fleas. </think> <answer> 3 </answer>
+
+--- step 125  gold=210.0  reward=1.1
+<think> After four treatments, the dog has 14 fleas left. Before the treatments, there would be 14 * 2^4 = 14 * 16 = 224 fleas. There were 224 - 14 = 210 more fleas before the treatments. </think> <answer> 210 </answer>
+
+--- step 125  gold=210.0  reward=1.1
+<think> After each treatment, the number of fleas is cut in half. Four treatments will mean half is taken four times: 2^4 = 16. After all 4 treatments, there are 14 fleas, so before the treatments there were 14 * 16 = 224 fleas. Thus the difference before and after was 224 - 14 = 210 fleas. </think> <answer> 210 </answer>
+
+--- step 125  gold=210.0  reward=0.1
+<think> After four fifths, the dog has 14 fleas. Five fifths is 14 * (5/4) = 35/2 = 17.5. Since fleas can't be half, we round to the nearest whole number, 18 fleas. Before the treatments, the dog had 18 * (2/5) = 36/5 = 7.2, or 7 full treatments. (Since fleas can't be half, we round to the nearest whole number, 8). Thus, the answer is 8 - 14 = -6. </think> <answer> -6 </answer>
+
+--- step 125  gold=502.0  reward=0.1
+<think> On Saturday they sold 37 books, leaving them with 743 - 37 = 706 books. Online sales were 128, leaving 706 - 128 = 578 books. On Sunday, in-store sales were twice as many as Saturday, so they sold 37 * 2 = 74. Online sales were 128 + 34 = 162 books. This means 743 - 74 - 162 = 447 books are left. They received a shipment of 160 books. 447 + 160 = 607 books are in total now. </think> <answer> 607 </answer>
+
+--- step 125  gold=502.0  reward=0.1
+<think> First, we subtract the in-store and online sales from the initial inventory: 743 - 37 - 128 = 578 books. Then, we calculate the in-store sales on Sunday: 2 * 37 = 74 books. Finally, we add the online sales on Sunday and the new shipment, and subtract it from the current inventory: 578 + 74 + 160 - 0 = 812 books. </think> <answer> 812 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> Each house’s commission is 2% of the sale price. The first house’s commission is 2% of 157,000, which is 0.02 * 157,000 = $3,140. The second house’s commission is 0.02 * 499,000 = $9,980. The third house’s commission is 0.02 * 125,000 = $2,500. The total commission is 3,140 + 9,980 + 2,500 = $15,620. </think> <answer> 15620 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> Brian’s commission on the first house is 157,000 * 0.02 = 3,140 dollars. On the second house, it is 499,000 * 0.02 = 9,980 dollars. On the third house, it is 125,000 * 0.02 = 2,500 dollars. The total commission is 3,140 + 9,980 + 2,500 = 15,620 dollars. </think> <answer> 15620 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> The first house earns a commission of $157,000 * 0.02 = $3,140. The second house earns a commission of $499,000 * 0.02 = $9,980. The third house earns a commission of $125,000 * 0.02 = $2,500. In total, Brian earns $3,140 + $9,980 + $2,500 = $15,620 for the three sales. </think> <answer> 15620 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> Brian makes a 2% commission on each sale. On the first house, he earns 2% of $157,000, which is 0.02 * $157,000 = $3,140. On the second house, he earns 2% of $499,000, which is 0.02 * $499,000 = $9,980. On the third house, he earns 2% of $125,000, which is 0.02 * $125,000 = $2,500. The total commission is $3,140 + $9,980 + $2,500 = $15,620. </think> <answer> 15620 </answer>
+
+--- step 150  gold=15620.0  reward=0.1
+<think> Brian’s commission on the first house is $157,000 * 0.02 = $3,140. He has a 2% commission on each house sold, so he has a total of 2 * $3,140 = $6,280 on these sales. On the second house, his commission is $499,000 * 0.02 = $9,980. He has another 2% commission on that house, so he has $9,980. And on the third house, his commission is $125,000 * 0.02 = $2,500. He has a total of $9,980 + $2,500 = $12,480. So, Brian’s total commission is $12,480. </think> <answer> 12480 </answer>
+
+--- step 150  gold=15620.0  reward=0.1
+<think> Brian makes a 2% commission on each sale. So, for each house, he makes 2 / 100 * $157,000 = $3,140. He sold three houses, so his total commission is 3 * $3,140 = $9,420. </think> <answer> 9420 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> The first house sold for 157,000 and Brian's commission is 157,000 * 0.02 = 3,140 dollars. The second house sold for 499,000 and Brian's commission is 499,000 * 0.02 = 9,980 dollars. The third house sold for 125,000 and Brian's commission is 125,000 * 0.02 = 2,500 dollars. His total commission is 3,140 + 9,980 + 2,500 = 15,620 dollars. </think> <answer> 15620 </answer>
+
+--- step 150  gold=15620.0  reward=1.1
+<think> Brian's commission percentage is 2%. He had three sales: $157,000, $499,000, and $125,000. That's a total of 157,000 + 499,000 + 125,000 = 781,000. 2% of 781,000 is 2 / 100 * 781,000 = 15,620. </think> <answer> 15620 </answer>
+
+--- step 150  gold=34.0  reward=0.1
+<think> The first floor has 2 units. The other floors have 5 units per floor, for a total of 5 * (4-1) = 5 * 3 = 15 units. Thus, Mr. Resty has 2 + 15 = 17 units. </think> <answer> 17 </answer>
+
+--- step 150  gold=34.0  reward=0.1
+<think> The first floor has 2 apartment units. There are 4 - 1 = 3 floors with 5 apartment units each. Total number of units on the remaining floors is 3 * 5 = 15. Total apartment units in both buildings = 2 * 4 + 15 = 8 + 15 = 23 units. </think> <answer> 23 units </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> First, find out how much money Jericho has by dividing 60 by 2, which gives 60 / 2 = 30 dollars. He owes Annika $14, so that leaves him with 30 - 14 = 16 dollars. He also owes Manny half of what he owes Annika. Half of $14 is $14 / 2 = 7 dollars, so he owes Manny $7. After paying Manny, he has 16 - 7 = 9 dollars left. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice the money Jericho has is 60. We divide 60 by 2 to find the actual amount, which is 60 / 2 = 30 dollars. Jericho owes Annika $14 and also owes half as much to Manny, so he owes Manny 14 / 2 = 7 dollars. The total money he owes is 14 + 7 = 21 dollars. After paying off his debts, Jericho has 30 - 21 = 9 dollars left. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice of what Jericho has is 60. So, Jericho has 60 / 2 = 30 dollars. Jericho owes Annika 14 dollars and half as much to Manny, so Manny owes 14 / 2 = 7 dollars. The total debt is 14 + 7 = 21 dollars. After paying off his debts, Jericho will be left with 30 - 21 = 9 dollars. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice the money Jericho has is 60, so he has 60 / 2 = 30 dollars. Jericho owes Annika $14, and he owes Manny half as much, which is 14 / 2 = 7 dollars. The total debt is 14 + 7 = 21 dollars. Subtracting his debts from his money gives 30 - 21 = 9 dollars left. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice the money Jericho has is 60, so Jericho has 60 / 2 = 30 dollars. He owes Annika $14 and half as much to Manny, which means Manny is owed $14 / 2 = $7. The total he owes is 14 + 7 = 21 dollars. After paying off his debts, Jericho will be left with 30 - 21 = 9 dollars. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=0.1
+<think> Jericho has 60 / 2 = 30 dollars. He owes Annika $14, so he will pay Manny 14 / 2 = 7 dollars. After paying Annika and Manny, he has 30 - 14 - 7 = 11 dollars left. </think> <answer> 11 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice the money Jericho has is 60, so he has 60 / 2 = 30 dollars. He owes 14 to Annika and half that amount to Manny, which is 14 / 2 = 7 dollars. The total debt is 14 + 7 = 21 dollars. After paying off his debts, he will be left with 30 - 21 = 9 dollars. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Twice the money Jericho has is 60. So, Jericho has 60 / 2 = 30 dollars. He owes Annika $14, so he owes half of that to Manny, which is $14 / 2 = $7. Total debts are 14 + 7 = 21 dollars. Subtracting debts from the money he has gives 30 - 21 = 9 dollars left. </think> <answer> 9 </answer>
+
+--- step 175  gold=9.0  reward=1.1
+<think> Rob takes 1 hour to get to the national park. Mark takes three times as long, so he takes 1 * 3 = 3 hours. If Rob leaves at 11 a.m., he arrives at 11 + 1 = 12 p.m. Mark needs to leave 3 - 1 = 2 hours earlier. Therefore, Mark should leave at 11 - 2 = 9 a.m. </think> <answer> 9 am </answer>
+
+--- step 175  gold=9.0  reward=0.1
+<think> Rob takes 1 hour to get to the national park. Mark takes 1 * 3 = 3 hours. If Rob leaves at 11 a.m., he will arrive at the national park at 11 + 1 = 12 p.m. For Mark to arrive at the same time, he needs to leave 3 hours earlier, so he should leave at 11 - 3 = 8 a.m. </think> <answer> 8 a.m. </answer>
+
+--- step 200  gold=820.0  reward=1.1
+<think> The speed limit is 30 miles per hour, and Mark was going 75 miles per hour, so he was going 75 - 30 = 45 miles per hour over the limit. This results in a base fine of 50 + (45 * 2) = 50 + 90 = 140 dollars. This fine is doubled because he was in a school zone, so the fine is 140 * 2 = 280 dollars. Court costs are $300 and lawyer fees are 80 * 3 = 240 dollars. So, the total Mark owes is 280 + 300 + 240 = 820 dollars. </think> <answer> 820 </answer>
+
+--- step 200  gold=820.0  reward=1.1
+<think> The speed limit is 30 miles per hour, and Mark was going 75 miles per hour, so he was going 75 - 30 = 45 miles per hour over the speed limit. The base fine is $50, and the fine increases by $2 for each additional mile per hour over the limit, so the fine was 50 + (45 * 2) = $140. The fine is doubled because he was in a school zone, so his fine is 140 * 2 = $280. Additionally, Mark has to pay $300 in court costs, and 80 dollars per hour for three hours of work with his lawyer means he has to pay 80 * 3 = 240 dollars on his lawyer. The total amount that Mark owes is 280 + 300 + 240 = $820. </think> <answer> 820 </answer>
+
+--- step 200  gold=820.0  reward=1.1
+<think> The speed limit is 30 miles per hour. Mark was going 75 miles per hour, so he was going 75 - 30 = 45 miles per hour over the limit. The fine for being over the speed limit is $50 + $2 * 45 = $50 + $90 = $140. The fine is doubled because he was in a school zone, so the fine is 2 * $140 = $280. Mark has to pay $300 in court costs. His lawyer worked for him for 3 hours, so his lawyer's fee is 3 * $80 = $240. The total amount Mark has to pay is $280 + $300 + $240 = $820. </think> <answer> $820 </answer>
+
+--- step 200  gold=820.0  reward=0.1
+<think> The base fine for speeding is $50. He was going 75 mph in a 30 mph zone, so he was going 75 - 30 = 45 mph over the speed limit. The fine for each mph over the speed limit is $2, so the fine is 45 * $2 = $90. The fine is doubled because he was in a school zone, so it becomes $90 * 2 = $180. Adding in the court costs of $300 and his lawyer's fees of $80 * 3 = $240, the total debt Mark must pay is $180 + $300 + $240 = $720. </think> <answer> 720 </answer>
+
+--- step 200  gold=820.0  reward=0.1
+<think> To find the base fine, it's 50 dollars. He was 75 mph but the speed limit was 30, so that's 75 - 30 = 45 over the limit. That multiplies the base fine by 45, giving 50 * 45 = 2250 dollars. The judge then doubles this amount, getting 2250 * 2 = 4500 dollars. He also added court costs of 300 dollars, making the total 4500 + 300 = 4800 dollars. Finally, the lawyer charges him 80 dollars per hour for three hours, so that's 80 * 3 = 240 dollars. Adding the lawyer's fees gives 4800 + 240 = 5040 dollars. </think> <answer> 5040 </answer>
+
+--- step 200  gold=820.0  reward=1.1
+<think> First, we find 75 miles per hour - 30 miles per hour = 45 miles per hour over the speed limit. The fine increases by $2, so it becomes 50 + 2 * 45 = 50 + 90 = 140. The fine is doubled for being in a school zone, so it is 140 * 2 = 280. Mark has to pay $300 for court costs and $80/hour for 3 hours of work, so that's 80 * 3 = $240. His total debt is the fine of $280, plus the court fees of $300, plus his lawyer fees of $240. So, that's 280 + 300 + 240 = $820. </think> <answer> $820 </answer>
+
+--- step 200  gold=820.0  reward=0.1
+<think> First, we find how many miles over the speed limit he was. 75 mph - 30 mph = 45 mph over. The fine is increased by $2 for each mph over the speed limit, so that's 45 * 2 = $90. The base fine is $50 and that is doubled because he was in a school zone, so that's 50 * 2 = $100. The court costs are $300 and the lawyer charges $80 * 3 = $240. That's 300 + 240 = $540. Everything adds up to 100 + 100 + 540 = $740. </think> <answer> 740 </answer>
+
+--- step 200  gold=820.0  reward=0.1
+<think> The normal fine for speeding is $50. Mark was going 75 mph - 30 mph = 45 mph over the speed limit. So the fine for going over the limit is 45 * $2 = $90. The overall fine is $50 + $90 = $140. Because Mark was in a school zone, the fine is doubled which makes it $140 * 2 = $280. Mark's lawyer charged $80 * 3 = $240. So, the total owed is 280 + 240 = $520. </think> <answer> 520 </answer>
+
+--- step 200  gold=225.0  reward=0.1
+<think> Wanda brings 90 pieces of bread, which means she brought 90 / 3 = 30 treats. Wanda brings half as many treats as Jane, so Jane brings 30 * 2 = 60 treats. Jane brings 75% as many pieces of bread as treats, so she brings 30 * 0.75 = 22.5 breads. Wanda and Jane together bring 90 + 30 + 60 + 22.5 = 182.5 pieces of bread and treats. </think> <answer> 182.5 </answer>
+
+--- step 200  gold=225.0  reward=0.1
+<think> If Wanda brings 90 pieces of bread, she is three times as many pieces of bread as treats, so Wanda brought 90 / 3 = 30 treats. Wanda brings half as many treats as Jane, so Jane brought 30 * 2 = 60 treats. Jane brings 75% as many treats as Wanda, so Jane brought 75 / 100 * 30 = 22.5 treats. The total number of treats Jane and Wanda brought is 60 + 22.5 = 82.5 treats. Jane brings 90 pieces of bread, so in total, Jane and Wanda brought 90 + 60 = 150 pieces of bread. The total number of pieces of bread and treats they brought to the zoo is 150 + 82.5 = 232.5. </think> <answer> 232.5 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> Luke needs to fill 4 bottles. To fill one bottle, he needs 85 stars. So for 4 bottles, he needs 4 * 85 = 340 stars. He has already made 33 stars, so he needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> Luke needs 85 paper stars per bottle. There are 4 bottles, so he needs a total of 85 * 4 = 340 stars. Luke has already made 33 stars, so he still needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=0.1
+<think> Luke needs a total of 85 stars to fill one jar. He has already made 33 stars. So far, Luke has filled 85 - 33 = 52 stars. Luke needs to fill 4 more bottles, which means he still needs 52 * 4 = 208 more stars. </think> <answer> 208 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> The total number of stars needed to fill 4 bottles is 85 * 4 = 340 stars. Luke already made 33 stars. So, he needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> There are 4 bottles to fill, so Luke needs 85 * 4 = 340 stars. Luke has 33 stars, so he needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> Luke needs 85 stars per jar and he needs to fill 4 bottles. So, he needs 85 * 4 = 340 stars. He has already made 33 stars, so he needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> There are 85 stars needed per jar, and Luke needs to fill 4 jars. That's 85 * 4 = 340 stars. Luke has already made 33 stars, so he needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=307.0  reward=1.1
+<think> Luke needs a total of 85 stars per jar * 4 jars = 340 stars. He has already made 33 stars. Therefore, Luke needs to make 340 - 33 = 307 more stars. </think> <answer> 307 </answer>
+
+--- step 225  gold=600.0  reward=0.1
+<think> Let's call the amount of money Frank initially had X. 1/5 of X is X / 5. After buying groceries, he has X - X/5. Next, he spends 1/4 of the remaining money, which is (1/4)(X - X/5) = (1/4)(4X/5) = X/5. After buying the magazine, he has X - X/5 = 4X/5 left. We know that 4X/5 = $360. To find X, we multiply both sides by 5/4, giving us X = $360 * 5 / 4 = $450. </think> <answer> $450 </answer>
+
+--- step 225  gold=600.0  reward=1.1
+<think> Let's denote the initial amount of money Frank had as X. Frank spent 1/5 of it, leaving him with X - (1/5 * X) = 4/5 * X. He then spent 1/4 of the remaining money, so he spent (1/4 * 4/5 * X) = 1/5 * X. This means he had 4/5 * X - 1/5 * X = 3/5 * X left. We know that 3/5 * X = $360. To find X, we divide both sides by 3/5: X = $360 / (3/5) = $360 * (5/3) = $600. </think> <answer> 600 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Kayla picked 20 apples. Caleb picked 20 - 5 = 15 apples. Suraya picked 15 + 12 = 27 apples. Suraya picked 27 - 20 = 7 more apples than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Caleb picked 20 - 5 = 15 apples. Suraya picked 12 + 15 = 27 apples. Kayla picked 20 apples. Suraya picked 27 - 20 = 7 apples more than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Kayla picked 20 apples. Caleb picked 20 - 5 = 15 apples. Suraya picked 15 + 12 = 27 apples. Suraya picked 27 - 20 = 7 more apples than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Caleb picked 20 - 5 = 15 apples. Suraya picked 12 + 15 = 27 apples. Suraya picked 27 - 20 = 7 apples more than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Kayla picked 20 apples. Caleb picked 20 - 5 = 15 apples. Suraya picked 15 + 12 = 27 apples. Suraya picked 27 - 20 = 7 more apples than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Kayla picked 20 apples. Caleb picked 20 - 5 = 15 apples. Suraya picked 12 more than Caleb, so 15 + 12 = 27 apples. Suraya picked 27 - 20 = 7 more apples than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=1.1
+<think> Caleb picked 20 - 5 = 15 apples. Suraya picked 12 more than Caleb, so she picked 15 + 12 = 27 apples. Suraya picked 27 - 20 = 7 more apples than Kayla. </think> <answer> 7 </answer>
+
+--- step 250  gold=7.0  reward=0.1
+<think> Kayla picked 20 apples. Caleb picked 20 - 5 = 15 apples. Suraya picked 15 + 12 = 27 apples. Kayla picked 20 - 5 = 15 apples. Suraya picked 27 - 15 = 12 more apples than Kayla. </think> <answer> 12 </answer>
+
+--- step 250  gold=56.0  reward=0.1
+<think> Brendan works a total of 2 * 8 + 1 * 12 = 22 hours. His regular wage is 6 * 22 = 132 dollars. His tips total 12 * 22 * 3/1 = 792 dollars. He reports 792 / 3 = 264 dollars in tips. Therefore, his total income is 132 + 264 = 396 dollars. Due to the 20% tax rate, he pays 396 * 0.2 = 79.20 dollars. </think> <answer> 79.20 </answer>
+
+--- step 250  gold=56.0  reward=0.1
+<think> Brendan works 2 * 8 = 16 hours in 8-hour shifts. He also works 12 hours in a 12-hour shift, making a total of 16 + 12 = 28 hours. He makes $6 * 28 = 168 dollars a week from his job. Adding his tips, the total income is 168 + (12 * 1/3 * 28) = 168 + 112 = $280. 20% of his income is 280 * 0.2 = $56. But he only reports 1/3rd of his tips to the IRS, so he reports 112 * (1/3) = 37.33 dollars in tips. This means he pays 56 - 37.33 = $18.67 in taxes each week. </think> <answer> 18.67 </answer>
+
+--- step 275  gold=100.0  reward=0.1
+<think> Ryan finished 2100 pages in a week. So, he read an average of 2100 / 7 = 300 pages per day. His brother got 1 book each day that was 200 pages. So, he read an average of 200 / 7 = 28.57 pages per day. To find the difference, subtract 28.57 from 300 to get 300 - 28.57 = 271.43 pages per day. </think> <answer> 271.43 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan read a total of 2100 pages in 7 days. So he read 2100 / 7 = 300 pages per day. His brother, who got 1 book per day that was 200 pages each, read 200 pages per day. So his brother read 200 pages per day. The difference is 300 - 200 = 100 pages. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan's brother got one book each day, which he read at a rate of 200 pages a day. After a week (7 days), he read 200 * 7 = 1400 pages. Together, Ryan and his brother read 2100 + 1400 = 3500 pages in a week. Ryan read for 7 days doing 2100 / 7 = 300 pages a day. His brother read for 7 days doing 1400 / 7 = 200 pages a day. The difference is 300 - 200 = 100 pages per day. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan read 2100 pages in a week with 7 days, so he read 2100 / 7 = 300 pages per day. His brother got one book each day for 7 days, so he read 200 pages per day. The difference is 300 - 200 = 100 pages per day. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan's brother got 7 books, each 200 pages, for a total of 7 * 200 = 1400 pages. Ryan got 2100 pages in total. The average daily page reading for Ryan is 2100 / 7 = 300 pages. For his brother, it's 1400 / 7 = 200 pages. So, Ryan read on average 300 - 200 = 100 more pages per day compared to his brother. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan read 2100 total pages in 7 days. That's 2100 / 7 = 300 pages per day. His brother gets 1 book a day that is 200 pages each. That's 200 pages per day. Comparing their rates, Ryan reads 300 - 200 = 100 pages more per day than his brother. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> 
+
+Ryan's brother gets a new book every week, so he reads 200 pages per day for 7 days each week. That's 200 * 7 = 1400 pages each week. 
+
+Ryan got 5 books for a total of 2100 pages. So he read 2100 / 7 = 300 pages each week. 
+
+To find the difference in average pages read per day, subtract Ryan's reading from his brother's reading: 1400 - 300 = 1100 pages each week. The brother reads 1400 / 7 = 200 pages each day. Subtract Ryan's daily reading: 200 - 300 = -100. This means Ryan's brother read 100 more pages per day than Ryan. </think> <answer> 100 </answer>
+
+--- step 275  gold=100.0  reward=1.1
+<think> Ryan read a total of 2100 pages in 7 days. That means he read 2100 / 7 = 300 pages per day. His brother read 200 pages per day for 7 days, so he read 200 * 7 = 1400 pages in total. Ryan read 300 - 1400 / 7 = 300 - 200 = 100 more pages per day than his brother. </think> <answer> 100 </answer>
+
+--- step 275  gold=10.0  reward=1.1
+<think> Dante takes 15 minutes to go to Hidden Lake. He then spends 7 minutes returning to the Park Office. So he has been gone for 15 + 7 = 22 minutes by the time he arrives back at the Park Office. If we know he has been gone for 32 minutes altogether, then the time spent on the walk to the restaurant from the Park Office is 32 - 22 = 10 minutes. </think> <answer> 10 </answer>
+
+--- step 275  gold=10.0  reward=0.1
+<think> Dante walks from the Park Office to Hidden Lake in 15 minutes. His return walk from Hidden Lake to the Park Office takes 7 minutes. This means he spends a total of 15 + 7 = 22 minutes on those trips. He has been gone altogether for 32 minutes. So the time spent on the trips from the Park Office to Hidden Lake is 32 - 22 = 10 minutes. If 15 minutes were taken to go and 7 minutes were taken to walk back, then the walk from the Park Office to Hidden Lake must take 15 - 7 = 8 minutes. Since half of that time was spent on the trip to Hidden Lake and half on the trip back, that means the one way walk to Hidden Lake takes 8 / 2 = 4 minutes. </think> <answer> 4 </answer>
+
+--- step 300  gold=1440.0  reward=1.1
+<think> The wheel makes 6 turns every 30 seconds, so it makes 6 / 30 = 0.2 turns per second. There are 60 seconds in a minute, so the wheel makes 0.2 * 60 = 12 turns per minute. There are 60 minutes in an hour, so the wheel makes 12 * 60 = 720 turns per hour. In two hours, the wheel makes 720 * 2 = 1440 turns. </think> <answer> 1440 </answer>
+
+--- step 300  gold=1440.0  reward=0.1
+<think> The wheel makes 6 turns every 30 seconds, so it makes 6 / 30 = 1/5 turns per second. There are 60 seconds in a minute, so it makes 1/5 * 60 = 12 turns per minute. In two hours, there are 2 * 60 * 60 = 7200 seconds. So it makes 12 * 7200 = 86400 turns. </think> <answer> 86400 </answer>
+
+--- step 300  gold=1440.0  reward=0.1
+<think> The wheel turns 6 times every 30 seconds. Which means in one minute it turns 6 / 30 = 0.2 times. In one hour, it will turn 0.2 * 60 = 12 times. In two hours, it will turn 12 * 2 = 24 turns. </think> <answer> 24 </answer>
+
+--- step 300  gold=1440.0  reward=1.1
+<think> The wheel makes 6 turns every 30 seconds. So, it makes 6 * 2 = 12 turns per minute. In one hour, there are 60 minutes, so it makes 12 * 60 = 720 turns per hour. In two hours, it will make 720 * 2 = 1440 turns. </think> <answer> 1440 </answer>
+
+--- step 300  gold=1440.0  reward=1.1
+<think> Every 30 seconds, the wheel makes 6 turns. There are 60 seconds in a minute. So, in one minute, the wheel makes 6 / 30 * 60 = 12 turns. There are 60 minutes in an hour so a full hour would be 12 * 60 = 720 turns. Two hours would then equate to 720 * 2 = 1440 turns. </think> <answer> 1440 </answer>
+
+--- step 300  gold=1440.0  reward=0.1
+<think> The wheel makes 6 turns every 30 seconds. There are 60 seconds in a minute and 60 minutes in an hour, so there are 60 * 60 = 3600 seconds in an hour. Since the wheel makes 6 turns in 30 seconds, it makes 3600 / 30 = 120 turns per hour. In two hours, it makes 120 * 2 = 240 turns. </think> <answer> 240 </answer>
+
+--- step 300  gold=1440.0  reward=0.1
+<think> One hour has 60 minutes, so two hours has 60 * 2 = 120 minutes. Three minutes have 30 seconds, so to go from 30 seconds to 120 minutes is 120 / 30 = 4 times. Making 6 * 4 = 24 turns. </think> <answer> 24 </answer>
+
+--- step 300  gold=1440.0  reward=1.1
+<think> First, find the number of turns per second. There are 6 turns in 30 seconds, so it makes 6 / 30 = 0.2 turns per second. In two hours, there are 2 hours * 60 minutes/hour * 60 seconds/minute = 7200 seconds. The wheel makes 0.2 * 7200 = 1440 turns. </think> <answer> 1440 </answer>
+
+--- step 300  gold=165.0  reward=0.1
+<think> Paul arrived at 8:25 a.m. Amoura arrived 30 minutes later, so she arrived at 8:25 + 30 = 8:55 a.m. Ingrid was three times later than Amoura, so she arrived 3 * 30 = 90 minutes later. Ingrid arrived at 8:55 + 90 = 9:45 a.m. The party started at 8:00 a.m., so Ingrid was 9:45 - 8:00 = 1 hour and 45 minutes late. Convert hours to minutes, 60 minutes/hour * 1 hour = 60 minutes, and add the 45 minutes to get 60 + 45 = 105 minutes. </think> <answer> 105 </answer>
+
+--- step 300  gold=165.0  reward=0.1
+<think> Paul arrived at 8:25 a.m. Ingrid was three times later than Amoura, who arrived at 8:25 - 30 = 8:55 a.m. Ingrid was 8:55 a.m + 3 * 30 minutes = 9:25 a.m. away. From 8:00 a.m. to 9:25 a.m. is 9:25 - 8:00 = 1:25 minutes. </think> <answer> 25 </answer>

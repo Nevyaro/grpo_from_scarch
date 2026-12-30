@@ -1,0 +1,4 @@
+{"n": 500, "acc": 0.736, "format": 1.0, "base_acc": 0.75, "diff": -0.014, "diff_lo": -0.05, "diff_hi": 0.024, "step": 0}
+{"n": 500, "acc": 0.818, "format": 1.0, "base_acc": 0.75, "diff": 0.068, "diff_lo": 0.034, "diff_hi": 0.102, "step": 50}
+{"n": 500, "acc": 0.802, "format": 0.998, "base_acc": 0.75, "diff": 0.052, "diff_lo": 0.018, "diff_hi": 0.08604999999999927, "step": 100}
+{"n": 500, "acc": 0.802, "format": 1.0, "base_acc": 0.75, "diff": 0.052, "diff_lo": 0.016, "diff_hi": 0.088, "step": 150}

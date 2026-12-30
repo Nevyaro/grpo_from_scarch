@@ -1,0 +1,27 @@
+{
+  "n": 500,
+  "acc_strict": 0.414,
+  "ci_strict": [
+    0.372,
+    0.458
+  ],
+  "acc_lenient": 0.416,
+  "ci_lenient": [
+    0.374,
+    0.46
+  ],
+  "format_rate": 0.91,
+  "token_limit_rate": 0.078,
+  "mean_new_tokens": 271.648,
+  "run_name": "v2_seed2_math500_fewshot",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "adapter": "/root/.cache/huggingface/hub/models--Nevyaro--grpo-v2-backup/snapshots/56ff14cdfa4b48fa5e23541c546767151b397244/e8_dropuniform_seed2/ckpt/best",
+  "split": "math500",
+  "prompt": "fewshot",
+  "max_new_tokens": 1024,
+  "batch_size": 16,
+  "seconds": 1935.6,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "Tesla T4"
+}
